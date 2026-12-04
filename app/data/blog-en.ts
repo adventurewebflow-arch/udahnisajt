@@ -14,6 +14,8 @@ export interface BlogPostEN {
   metadataTitle?: string;
   metadataDescription?: string;
   images?: { src: string; alt: string }[];
+  faqs?: { q: string; a: string }[];
+  ogImage?: string;
 }
 
 export const blogPostsEN: BlogPostEN[] = [
@@ -900,6 +902,87 @@ export const blogPostsEN: BlogPostEN[] = [
 <p>They did not come here because it is easy to get here. They came because it is worth it.</p>
 
 <p>And that, in the end, is the only travel guide that ever makes sense.</p>`,
+  },
+  {
+    id: "13",
+    slug: "tara-canyon-bosnia-vranovina",
+    title: "Tara Canyon from Bosnia: Vranovina, the Village on the Edge of Europe's Deepest Canyon",
+    metadataTitle: "Tara Canyon from Bosnia: Vranovina Viewpoint Guide | Udahni Avanturu",
+    metadataDescription:
+      "Europe's deepest canyon from the Bosnian side. How to reach Vranovina above the Tara Canyon near Foča, what you'll see and when to go.",
+    excerpt:
+      "Most photos of the Tara Canyon you'll find online are taken in Montenegro. But on the Bosnian side, above Foča, there is a small village called Vranovina, where the meadows end at the canyon's edge.",
+    author: "Udahni Avanturu",
+    date: "2026-12-04",
+    image: "/images/blog/vranovina/vranovina-kanjon-tare-planinar-na-ivici.webp",
+    coverImage: "/images/blog/vranovina/vranovina-kanjon-tare-planinar-na-ivici.webp",
+    imageAlt: "Hiker on the edge of the Tara Canyon above Vranovina, Bosnia, with Maglić behind",
+    coverAlt: "Hiker on the edge of the Tara Canyon above Vranovina, Bosnia, with Maglić behind",
+    ogImage: "/images/og/blog/vranovina-kanjon-tare-og.jpg",
+    tags: ["tara canyon", "tara river canyon", "tara canyon bosnia", "deepest canyon in europe", "tara canyon viewpoint", "vranovina", "foča"],
+    images: [
+      { src: "/images/blog/vranovina/kanjon-tare-v-procjep-vranovina.webp", alt: "Deep V-shaped gorge of the Tara River Canyon seen from Vranovina" },
+      { src: "/images/blog/vranovina/vranovina-selo-drvene-kuce-snijeg.webp", alt: "Old wooden houses of Vranovina village in snow above the Tara Canyon" },
+      { src: "/images/blog/vranovina/pogled-vranovina-kanjon-tare-maglic-volujak.webp", alt: "View from Vranovina across the Tara Canyon to Maglić and Volujak" },
+      { src: "/images/blog/vranovina/magla-preko-ivice-kanjona-tare.webp", alt: "Fog spilling over the edge of the Tara Canyon on a winter morning" },
+      { src: "/images/blog/vranovina/borova-suma-magla-kanjon-tare.webp", alt: "Snow-covered pine forest in fog on the slopes of the Tara Canyon" },
+      { src: "/images/blog/vranovina/setnja-livadama-do-ivice-kanjona-tare.webp", alt: "Walking across the meadows to the Tara Canyon edge near Vranovina" },
+      { src: "/images/blog/vranovina/planinar-ivica-kanjona-tare-snijeg.webp", alt: "Hiker crouching on the snowy edge of the Tara Canyon above Vranovina" },
+    ],
+    faqs: [
+      { q: "How deep is the Tara Canyon?", a: "Up to around 1,300 m, which makes it the deepest canyon in Europe. Below Vranovina, on the Bosnian side, it is close to a kilometer deep." },
+      { q: "Can you see the Tara Canyon from Bosnia?", a: "Yes. The last 36 km of the canyon form the border between Bosnia and Herzegovina and Montenegro. From Vranovina, above Foča, you stand directly on the edge." },
+      { q: "How do I get to Vranovina?", a: "It's 45 to 50 km from Foča: about 20 km of asphalt, then a gravel road. A 4x4 is recommended. From the parking spot it's a 20-minute walk to the edge." },
+      { q: "How far is Vranovina from Sarajevo?", a: "About 3.5 hours by car." },
+      { q: "Can I visit Vranovina with a guide?", a: "Yes. Udahni Avanturu runs day trips to Vranovina for groups of at least 4 people, at €65 per person." },
+    ],
+    content: `
+<p>Most photos of the Tara Canyon you'll find online are taken in Montenegro, from the Đurđevića Tara bridge or near Žabljak. But the canyon doesn't end there. Its last stretch runs along the border between Montenegro and Bosnia and Herzegovina, and on the Bosnian side, above Foča, there is a small village called Vranovina. The houses stand on meadows that end at the canyon's edge.</p>
+
+<p>We went up after the first snow of the season. This is what we found and what you need to know if you want to go.</p>
+
+<h2>The Tara Canyon: the facts</h2>
+
+<p>The Tara River Canyon is about 82 km long and up to around 1,300 m deep, which makes it the deepest canyon in Europe. Most of it lies in Montenegro, inside Durmitor National Park, a UNESCO World Heritage Site. The last 36 km of the canyon form the border between Montenegro and Bosnia and Herzegovina. Near Hum, the Tara meets the Piva river and together they become the Drina.</p>
+
+<p>In 2022 the Bosnian part of the Tara was declared a protected area, a nature park managed from Foča. The section below Vranovina is part of it.</p>
+
+<h2>Vranovina: a village on the edge</h2>
+
+<p>Vranovina is a scattering of old wooden houses on open meadows above the canyon. Around ten people live in the area year-round, most of them elderly. In summer, families come back to the villages and stay in their old houses for a while.</p>
+
+<p>There is no viewpoint platform, no railing and no sign. From the place where you leave the car, it's about a 20-minute walk across meadows to the edge. Then the ground simply stops, and the canyon opens below you.</p>
+
+<h2>What you see from the edge</h2>
+
+<p>Below you is the Tara Canyon, close to a kilometer deep at this point. On the other side, you look straight at Maglić, the highest mountain in Bosnia and Herzegovina, with Volujak next to it, and the peaks of Durmitor further away, including Bobotov Kuk.</p>
+
+<p>On the morning we were there, fog lay inside the canyon and spilled over the edge, while the peaks above stayed in clear sky. You can't see the river from most of the edge. You only know it's down there.</p>
+
+<h2>Wildlife around Vranovina</h2>
+
+<p>The fresh snow was full of animal tracks. On the way up we saw roe deer, and a chamois on the rocks below the edge. The study prepared for the protected area lists bears, wolves and chamois in the forests of the canyon, and traces of lynx were also found.</p>
+
+<p>This is wild country. If you go on your own, keep your distance from animals and don't leave food behind.</p>
+
+<h2>How to get to Vranovina</h2>
+
+<p>Vranovina is about 3.5 hours by car from Sarajevo. From Foča it's 45 to 50 km. The first 20 km are on asphalt and the rest is a gravel road. A 4x4 vehicle is recommended, especially after rain or snow. From where you park, it's a 20-minute walk across the meadows to the canyon edge.</p>
+
+<p>There is no public transport and no marked trail. If you don't know the area, it's easier to go with someone who does.</p>
+
+<h2>When to go</h2>
+
+<p>In summer the gravel road is easiest and the villages have more people in them. In winter the views are at their clearest, and on cold mornings the canyon often fills with fog, but the road needs a 4x4 and some experience on snow. Whatever the season, start early: the light over the canyon is best in the morning.</p>
+
+<h2>Day trip to Vranovina with Udahni Avanturu</h2>
+
+<p>We organize guided day trips to Vranovina from Foča. The trip runs for groups of at least 4 people, at €65 per person.</p>
+
+<p>To book, message us on <a href="https://wa.me/38765797200" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 underline">WhatsApp</a> or send an enquiry through the <a href="/en#contact" class="text-emerald-400 hover:text-emerald-300 underline">contact form</a>.</p>
+
+<p>If you're staying longer in the area, Vranovina combines well with <a href="/en/tours/rafting-tarom-na-nas-nacin" class="text-emerald-400 hover:text-emerald-300 underline">rafting on the Tara</a>, <a href="/en/maglic-hike" class="text-emerald-400 hover:text-emerald-300 underline">a hike to Maglić</a> or a day in <a href="/en/sutjeska-national-park" class="text-emerald-400 hover:text-emerald-300 underline">Sutjeska National Park</a>.</p>
+`,
   },
 ];
 

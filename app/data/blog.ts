@@ -14,9 +14,92 @@ export interface BlogPost {
   metadataTitle?: string;
   metadataDescription?: string;
   images?: { src: string; alt: string }[];
+  faqs?: { q: string; a: string }[];
+  ogImage?: string;
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    id: "13",
+    slug: "vranovina-kanjon-tare",
+    title: "Vranovina: selo na ivici kanjona Tare, najdubljeg kanjona Evrope",
+    metadataTitle: "Vranovina: vidikovac nad kanjonom Tare | Udahni Avanturu",
+    metadataDescription:
+      "Vranovina je selo na ivici kanjona Tare, najdubljeg kanjona Evrope. Kako doći iz Foče, šta se vidi i kada ići.",
+    excerpt:
+      "Većina slika kanjona Tare na internetu snimljena je u Crnoj Gori. Ali na bosanskoj strani, iznad Foče, nalazi se malo selo Vranovina, gdje se livade završavaju na samoj ivici kanjona.",
+    author: "Udahni Avanturu",
+    date: "2026-12-04",
+    image: "/images/blog/vranovina/vranovina-kanjon-tare-planinar-na-ivici.webp",
+    coverImage: "/images/blog/vranovina/vranovina-kanjon-tare-planinar-na-ivici.webp",
+    imageAlt: "Planinar na ivici kanjona Tare iznad Vranovine, BiH, u pozadini Maglić",
+    coverAlt: "Planinar na ivici kanjona Tare iznad Vranovine, BiH, u pozadini Maglić",
+    ogImage: "/images/og/blog/vranovina-kanjon-tare-og.jpg",
+    tags: ["vranovina", "kanjon reke tare", "kanjon Tare", "najdublji kanjon u Evropi", "Foča"],
+    images: [
+      { src: "/images/blog/vranovina/kanjon-tare-v-procjep-vranovina.webp", alt: "Duboki procjep u obliku slova V kanjona rijeke Tare, pogled sa Vranovine" },
+      { src: "/images/blog/vranovina/vranovina-selo-drvene-kuce-snijeg.webp", alt: "Stare drvene kuće sela Vranovina u snijegu iznad kanjona Tare" },
+      { src: "/images/blog/vranovina/pogled-vranovina-kanjon-tare-maglic-volujak.webp", alt: "Pogled sa Vranovine preko kanjona Tare na Maglić i Volujak" },
+      { src: "/images/blog/vranovina/magla-preko-ivice-kanjona-tare.webp", alt: "Magla se preliva preko ivice kanjona Tare jednog zimskog jutra" },
+      { src: "/images/blog/vranovina/borova-suma-magla-kanjon-tare.webp", alt: "Borova šuma pod snijegom u magli na padinama kanjona Tare" },
+      { src: "/images/blog/vranovina/setnja-livadama-do-ivice-kanjona-tare.webp", alt: "Šetnja livadama do ivice kanjona Tare kod Vranovine" },
+      { src: "/images/blog/vranovina/planinar-ivica-kanjona-tare-snijeg.webp", alt: "Planinar na zaleđenoj ivici kanjona Tare iznad Vranovine" },
+    ],
+    faqs: [
+      { q: "Koliko je dubok kanjon Tare?", a: "Do oko 1.300 m, što ga čini najdubljim kanjonom u Evropi. Ispod Vranovine, na bosanskoj strani, dubok je skoro kilometar." },
+      { q: "Može li se kanjon Tare vidjeti iz Bosne?", a: "Može. Zadnja 36 km kanjona su granica između Bosne i Hercegovine i Crne Gore. Iz Vranovine, iznad Foče, stojiš direktno na ivici." },
+      { q: "Kako doći do Vranovine?", a: "Od Foče je 45 do 50 km: oko 20 km asfalta, pa makadam. Preporučuje se terensko vozilo. Od parkinga ima dvadesetak minuta hoda do ivice." },
+      { q: "Koliko je Vranovina udaljena od Sarajeva?", a: "Oko tri i po sata vožnje." },
+      { q: "Može li se do Vranovine sa vodičem?", a: "Može. Udahni Avanturu organizuje izlete do Vranovine za grupe od najmanje 4 osobe, po cijeni od 65 € po osobi." },
+    ],
+    content: `
+<p>Većina slika kanjona Tare na internetu snimljena je u Crnoj Gori, sa mosta na Đurđevića Tari ili kod Žabljaka. Ali kanjon se tu ne završava. Njegov zadnji dio ide granicom Crne Gore i Bosne i Hercegovine, a na bosanskoj strani, iznad Foče, nalazi se malo selo Vranovina. Kuće stoje na livadama koje se završavaju na samoj ivici kanjona.</p>
+
+<p>Otišli smo gore poslije prvog snijega u sezoni. Evo šta smo zatekli i šta treba da znaš ako želiš da ideš.</p>
+
+<h2>Kanjon Tare: osnovne činjenice</h2>
+
+<p>Kanjon rijeke Tare dug je oko 82 km i dubok do oko 1.300 m, što ga čini najdubljim kanjonom u Evropi. Veći dio je u Crnoj Gori, u Nacionalnom parku Durmitor, koji je pod zaštitom UNESCO-a. Zadnja 36 km kanjona su granica između Crne Gore i Bosne i Hercegovine. Kod Huma se Tara spaja sa Pivom i zajedno postaju Drina.</p>
+
+<p>Bosanski dio Tare proglašen je zaštićenim područjem 2022. godine, kao park prirode kojim se upravlja iz Foče. Dio kanjona ispod Vranovine je u tom području.</p>
+
+<h2>Vranovina: selo na ivici</h2>
+
+<p>Vranovina je nekoliko starih drvenih kuća razbacanih po livadama iznad kanjona. U ovom kraju stalno živi desetak ljudi, uglavnom starijih. Ljeti se porodice vraćaju u sela i neko vrijeme borave u svojim starim kućama.</p>
+
+<p>Nema vidikovca, ograde ni putokaza. Od mjesta gdje se ostavlja auto ima dvadesetak minuta hoda preko livada do ivice. Onda se zemlja jednostavno završi i ispod tebe se otvori kanjon.</p>
+
+<h2>Šta se vidi sa ivice</h2>
+
+<p>Ispod je kanjon Tare, na ovom mjestu dubok skoro kilometar. Preko puta gledaš pravo u Maglić, najvišu planinu u Bosni i Hercegovini, pored njega Volujak, a dalje vrhove Durmitora, među njima Bobotov kuk.</p>
+
+<p>Tog jutra kad smo mi bili gore, u kanjonu je ležala magla i prelivala se preko ivice, a vrhovi iznad su bili pod čistim nebom. Rijeku sa većine ivice ne vidiš. Samo znaš da je dolje.</p>
+
+<h2>Divlji svijet oko Vranovine</h2>
+
+<p>Svježi snijeg je bio pun tragova životinja. Na putu gore vidjeli smo srndaće, a na stijenama ispod ivice divokozu. Studija urađena za zaštićeno područje navodi da u šumama kanjona žive medvjedi, vukovi i divokoze, a pronađeni su i tragovi risa.</p>
+
+<p>Ovo je divlji kraj. Ako ideš sam, drži distancu od životinja i ne ostavljaj hranu za sobom.</p>
+
+<h2>Kako doći do Vranovine</h2>
+
+<p>Iz Sarajeva do Vranovine treba oko tri i po sata vožnje. Od Foče je 45 do 50 km. Prvih 20 km je asfalt, ostatak makadam. Preporučuje se terensko vozilo, naročito poslije kiše ili snijega. Od mjesta gdje parkiraš ima dvadesetak minuta hoda preko livada do ivice kanjona.</p>
+
+<p>Javnog prevoza nema, a staza nije markirana. Ako ne poznaješ kraj, lakše je ići sa nekim ko ga zna.</p>
+
+<h2>Kada ići</h2>
+
+<p>Ljeti je makadam najlakši za vožnju i u selima ima više ljudi. Zimi su pogledi najjasniji, a hladnih jutara kanjon se često napuni maglom, ali za put treba terenac i iskustvo u vožnji po snijegu. U kom god godišnjem dobu išao, kreni rano: svjetlo nad kanjonom je najljepše ujutro.</p>
+
+<h2>Izlet do Vranovine sa Udahni Avanturu</h2>
+
+<p>Organizujemo izlete sa vodičem do Vranovine iz Foče. Izlet se organizuje za grupe od najmanje 4 osobe, po cijeni od 65 € po osobi.</p>
+
+<p>Za rezervaciju nam piši na <a href="https://wa.me/38765797200" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 underline">WhatsApp</a> ili pošalji upit preko <a href="/#kontakt" class="text-emerald-400 hover:text-emerald-300 underline">kontakt forme</a>.</p>
+
+<p>Ako ostaješ duže u ovom kraju, Vranovina se lako kombinuje sa <a href="/ture/rafting-tarom-na-nas-nacin" class="text-emerald-400 hover:text-emerald-300 underline">raftingom na Tari</a>, <a href="/maglic-planina" class="text-emerald-400 hover:text-emerald-300 underline">usponom na Maglić</a> ili danom u <a href="/sutjeska-nacionalni-park" class="text-emerald-400 hover:text-emerald-300 underline">Nacionalnom parku Sutjeska</a>.</p>
+`,
+  },
   {
     id: "tara-vol2",
     title: "Od Tare do Pive: avantura koja spaja prirodu, gradove i ljude",

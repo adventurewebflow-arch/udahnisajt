@@ -45,6 +45,7 @@ export const blogSlugPairs: SlugPair[] = [
   { sr: "izlet-iz-sarajeva-sutjeska-maglic", en: "day-trip-sarajevo-maglic-sutjeska" }, // id 10
   { sr: "zelengora-vodic-planina-bih", en: "zelengora-mountain-complete-guide" }, // id 11
   { sr: "perucica-zelengora-rafting-tara-iskustvo", en: "tara-rafting-perucica-rainforest-bosnia" }, // id 12
+  { sr: "vranovina-kanjon-tare", en: "tara-canyon-bosnia-vranovina" }, // id 13
 ];
 
 /** Localized landing pages whose SR and EN paths differ. */

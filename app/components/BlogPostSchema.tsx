@@ -8,6 +8,7 @@ interface BlogPost {
   image?: string;
   imageAlt?: string;
   excerpt: string;
+  faqs?: { q: string; a: string }[];
 }
 
 interface BlogPostSchemaProps {
@@ -81,7 +82,18 @@ export default function BlogPostSchema({ post, lang = "sr" }: BlogPostSchemaProp
             "item": url
           }
         ]
-      }
+      },
+      ...(post.faqs && post.faqs.length > 0 ? [{
+        "@type": "FAQPage",
+        "mainEntity": post.faqs.map(f => ({
+          "@type": "Question",
+          "name": f.q,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": f.a
+          }
+        }))
+      }] : [])
     ]
   };
 

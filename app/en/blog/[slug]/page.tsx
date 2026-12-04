@@ -5,6 +5,7 @@ import { getBlogPostENBySlug, blogPostsEN } from "../../../data/blog-en";
 import BlogPostSchema from "../../../components/BlogPostSchema";
 import InquiryForm from "../../../components/InquiryForm";
 import TourGallery from "../../../components/TourGallery";
+import Accordion from "../../../components/Accordion";
 import { blogHreflang } from "@/lib/slugMap";
 import type { Metadata } from "next";
 
@@ -32,6 +33,7 @@ export async function generateMetadata({
   const title = post.metadataTitle ?? `${post.title} - Breathe Adventure`;
   const description = post.metadataDescription ?? post.excerpt;
   const languages = blogHreflang({ en: slug });
+  const shareImage = post.ogImage ?? post.image;
 
   return {
     title,
@@ -45,7 +47,26 @@ export async function generateMetadata({
       description,
       url,
       type: "article",
-      ...(post.image ? { images: [{ url: post.image }] } : {}),
+      ...(post.ogImage
+        ? {
+            images: [
+              {
+                url: post.ogImage,
+                width: 1200,
+                height: 630,
+                alt: post.coverAlt ?? post.imageAlt ?? post.title,
+              },
+            ],
+          }
+        : post.image
+          ? { images: [{ url: post.image }] }
+          : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      ...(shareImage ? { images: [shareImage] } : {}),
     },
   };
 }
@@ -116,6 +137,20 @@ export default async function BlogPostPageEN({ params }: { params: Promise<{ slu
             dangerouslySetInnerHTML={{ __html: post.content }}
           />
         </article>
+
+        {post.faqs && post.faqs.length > 0 && (
+          <section>
+            <div className="ua-article">
+              <h2>Frequently asked questions</h2>
+            </div>
+            <Accordion
+              items={post.faqs.map((f) => ({
+                title: f.q,
+                content: <p className="text-gray-300 leading-relaxed whitespace-pre-line">{f.a}</p>,
+              }))}
+            />
+          </section>
+        )}
 
         {post.images && post.images.length > 0 && (
           <div className="mt-10">
