@@ -27,7 +27,7 @@ function getAlternatePath(pathname: string): {
 
   // 2) Fallback: naive prefix swap. Correct for shared-slug routes
   //    (tour details, list pages, and pages with identical paths like
-  //    /galerija, /o-nama, /kako-doci, /kreiraj-avanturu).
+  //    /galerija, /o-nama, /kako-doci, /kalendar-2027).
   if (isEn) {
     const rest = pathname.replace(/^\/en/, "") || "/";
     const srPath = (rest.replace(/^\/tours/, "/ture").replace(/^\/blog/, "/vodici") || "/");

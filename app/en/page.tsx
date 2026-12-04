@@ -7,6 +7,7 @@ import GoogleReviews from "../components/GoogleReviews";
 import InquiryForm from "../components/InquiryForm";
 import Accordion from "../components/Accordion";
 import NewsletterSection from "../components/NewsletterSection";
+import NextDepartures from "../components/NextDepartures";
 import {
   popularAdventuresEN,
   premiumAdventuresEN,
@@ -149,10 +150,10 @@ export default function HomeEN() {
 
               <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
                 <a
-                  href="/en/kreiraj-avanturu"
+                  href="/en/calendar-2027"
                   className="inline-flex items-center justify-center rounded-lg bg-emerald-500 px-6 py-3 font-semibold text-slate-950 hover:bg-emerald-400 transition shadow-[0_18px_45px_-20px_rgba(16,185,129,0.65)]"
                 >
-                  Build Your Adventure
+                  Season calendar 2027
                 </a>
                 <a
                   href="#tours"
@@ -165,6 +166,8 @@ export default function HomeEN() {
           </div>
         </div>
       </section>
+
+      <NextDepartures lang="en" />
 
       {/* Popular Tours */}
       <section id="tours" className="py-16 md:py-24 relative">

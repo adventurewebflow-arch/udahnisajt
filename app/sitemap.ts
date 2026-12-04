@@ -36,7 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...pair("/o-nama", "/en/o-nama", 0.6),
     ...pair("/galerija", "/en/galerija", 0.5),
     ...pair("/vodici", "/en/blog", 0.6),
-    ...pair("/kreiraj-avanturu", "/en/kreiraj-avanturu", 0.6),
+    ...pair("/kalendar-2027", "/en/calendar-2027", 0.9),
     ...pair("/partneri", "/en/partners", 0.5),
   ];
 

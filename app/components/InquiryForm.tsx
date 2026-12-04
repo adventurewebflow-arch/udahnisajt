@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { adventures } from "../data/adventures";
 import { adventuresEN } from "../data/adventures-en";
@@ -27,6 +27,18 @@ export default function InquiryForm({ tourTitle, tourSlug }: InquiryFormProps) {
     message: "",
   });
   const [submitted, setSubmitted] = useState(false);
+
+  useEffect(() => {
+    const termin = new URLSearchParams(window.location.search).get("termin");
+    if (!termin) return;
+    // ?termin= is only readable in the browser; tour pages are statically rendered.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setFormData((prev) => {
+      if (!prev.selectedTour) return prev;
+      const match = getBookableTourDates(prev.selectedTour).find((d) => d.start === termin);
+      return match ? { ...prev, selectedDate: formatTourDate(match) } : prev;
+    });
+  }, []);
 
   const selectedAdventure = tourList.find((a) => a.slug === formData.selectedTour);
   const availableDates = selectedAdventure

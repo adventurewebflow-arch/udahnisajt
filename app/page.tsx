@@ -7,6 +7,7 @@ import GoogleReviews from "./components/GoogleReviews";
 import InquiryForm from "./components/InquiryForm";
 import Accordion from "./components/Accordion";
 import NewsletterSection from "./components/NewsletterSection";
+import NextDepartures from "./components/NextDepartures";
 import { popularAdventures, premiumAdventures, dayTripAdventures, multiDayAdventures } from "./data/adventures";
 import { blogPosts } from "./data/blog";
 import { pathHreflang } from "@/lib/slugMap";
@@ -124,10 +125,10 @@ export default function Home() {
 
               <div className="animate-fade-in-up-delay-3 mt-8 flex flex-col items-center gap-3">
                 <a
-                  href="/kreiraj-avanturu"
+                  href="/kalendar-2027"
                   className="w-full sm:w-auto inline-flex items-center justify-center rounded-xl bg-emerald-500 px-8 py-4 text-base font-bold text-white hover:bg-emerald-400 transition shadow-[0_18px_45px_-20px_rgba(16,185,129,0.65)]"
                 >
-                  Kreiraj svoju avanturu
+                  Kalendar sezone 2027
                 </a>
                 <a
                   href="#ture"
@@ -155,6 +156,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <NextDepartures lang="sr" />
 
       {/* Popular Tours Section */}
       <section id="ture" className="py-16 md:py-24 relative">

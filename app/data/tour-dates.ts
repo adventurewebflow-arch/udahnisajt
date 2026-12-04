@@ -20,21 +20,23 @@ export interface TourDate {
   end: string;
   /** Fully booked — shown on the tour page, excluded from the booking form. */
   soldOut?: boolean;
+  /** Free spots left. 0 = sold out. Leave out to hide the number. */
+  spotsLeft?: number;
 }
 
 export const tourDates: Record<string, TourDate[]> = {
   "kampovanje-trnovacko-jezero-maglic": [
-    { start: "2027-05-28", end: "2027-05-30" },
-    { start: "2027-06-04", end: "2027-06-06" },
-    { start: "2027-06-18", end: "2027-06-20" },
-    { start: "2027-07-02", end: "2027-07-04" },
-    { start: "2027-07-16", end: "2027-07-18" },
-    { start: "2027-07-30", end: "2027-08-01" },
-    { start: "2027-08-06", end: "2027-08-08" },
-    { start: "2027-08-13", end: "2027-08-15" },
-    { start: "2027-08-20", end: "2027-08-22" },
-    { start: "2027-08-27", end: "2027-08-29" },
-    { start: "2027-09-03", end: "2027-09-05" },
+    { start: "2027-05-28", end: "2027-05-30", spotsLeft: 15 },
+    { start: "2027-06-04", end: "2027-06-06", spotsLeft: 15 },
+    { start: "2027-06-18", end: "2027-06-20", spotsLeft: 15 },
+    { start: "2027-07-02", end: "2027-07-04", spotsLeft: 15 },
+    { start: "2027-07-16", end: "2027-07-18", spotsLeft: 15 },
+    { start: "2027-07-30", end: "2027-08-01", spotsLeft: 15 },
+    { start: "2027-08-06", end: "2027-08-08", spotsLeft: 15 },
+    { start: "2027-08-13", end: "2027-08-15", spotsLeft: 15 },
+    { start: "2027-08-20", end: "2027-08-22", spotsLeft: 15 },
+    { start: "2027-08-27", end: "2027-08-29", spotsLeft: 15 },
+    { start: "2027-09-03", end: "2027-09-05", spotsLeft: 15 },
   ],
   "kampovanje-zelengora-bregoč-jeep-safari": [
     { start: "2026-09-11", end: "2026-09-13" },
@@ -66,6 +68,11 @@ export function isUpcoming(date: TourDate, now?: Date): boolean {
   return date.end >= todayISO(now);
 }
 
+/** Sold out when marked so, or when no spots are left. */
+export function isSoldOut(date: TourDate): boolean {
+  return !!date.soldOut || date.spotsLeft === 0;
+}
+
 /** Every departure for a tour, past ones included, oldest first. */
 export function getTourDates(slug: string): TourDate[] {
   return [...(tourDates[slug] ?? [])].sort((a, b) => a.start.localeCompare(b.start));
@@ -78,7 +85,7 @@ export function getUpcomingTourDates(slug: string, now?: Date): TourDate[] {
 
 /** Departures a guest can actually book: upcoming and not full. */
 export function getBookableTourDates(slug: string, now?: Date): TourDate[] {
-  return getUpcomingTourDates(slug, now).filter((d) => !d.soldOut);
+  return getUpcomingTourDates(slug, now).filter((d) => !isSoldOut(d));
 }
 
 /**

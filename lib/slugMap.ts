@@ -58,6 +58,7 @@ export const landingPathPairs: PathPair[] = [
   { sr: "/sutjeska", en: "/en/sutjeska-hiking" },
   { sr: "/partneri", en: "/en/partners" },
   { sr: "/kako-doci", en: "/en/kako-doci" },
+  { sr: "/kalendar-2027", en: "/en/calendar-2027" },
 ];
 
 /**

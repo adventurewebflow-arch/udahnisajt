@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getAdventureBySlug, adventures } from "../../data/adventures";
-import { formatTourDate, getUpcomingTourDates } from "../../data/tour-dates";
+import { formatTourDate, getUpcomingTourDates, isSoldOut } from "../../data/tour-dates";
 import TourSchema from "../../components/TourSchema";
 import InquiryForm from "../../components/InquiryForm";
 import Accordion from "../../components/Accordion";
@@ -389,13 +389,13 @@ export default async function TourDetailPage({ params }: { params: Promise<{ slu
                           <div
                             key={date.start}
                             className={`text-sm px-2 py-1 rounded-lg bg-gray-900 ${
-                              date.soldOut ? "text-gray-500" : "text-emerald-400 font-medium"
+                              isSoldOut(date) ? "text-gray-500" : "text-emerald-400 font-medium"
                             }`}
                           >
-                            <span className={date.soldOut ? "line-through" : ""}>
+                            <span className={isSoldOut(date) ? "line-through" : ""}>
                               {formatTourDate(date)}
                             </span>
-                            {date.soldOut && (
+                            {isSoldOut(date) && (
                               <span className="block text-[11px] font-semibold uppercase tracking-wide text-amber-400">
                                 Popunjeno
                               </span>

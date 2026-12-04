@@ -195,8 +195,8 @@ export default function TrnovackoJezeroPage() {
               <Link href="/ture/kampovanje-trnovacko-jezero-maglic" className="inline-block bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">
                 Kampovanje + Maglić – 170€
               </Link>
-              <Link href="/kreiraj-avanturu" className="inline-block border border-white/20 hover:border-white/40 text-white px-6 py-3 rounded-lg transition">
-                Kreiraj svoju avanturu
+              <Link href="/kalendar-2027" className="inline-block border border-white/20 hover:border-white/40 text-white px-6 py-3 rounded-lg transition">
+                Pogledaj kalendar 2027
               </Link>
             </div>
           </div>

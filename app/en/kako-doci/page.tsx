@@ -235,10 +235,10 @@ export default function HowToGetHere() {
           <p className="text-gray-400 mb-8">Get to Tjentište — we&apos;ll handle the rest. Sutjeska is waiting for you.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="/en/kreiraj-avanturu"
+              href="/en/calendar-2027"
               className="px-8 py-4 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold rounded-xl transition-colors"
             >
-              Build Your Adventure
+              See the 2027 calendar
             </Link>
             <Link
               href="/en#tours"

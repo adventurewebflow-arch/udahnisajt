@@ -235,10 +235,10 @@ export default function KakoDoci() {
           <p className="text-gray-400 mb-8">Dođi do Tjentišta — ostatak je na nama. Sutjeska te čeka.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="/kreiraj-avanturu"
+              href="/kalendar-2027"
               className="px-8 py-4 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold rounded-xl transition-colors"
             >
-              Kreiraj svoju avanturu
+              Pogledaj kalendar 2027
             </Link>
             <Link
               href="/#ture"

@@ -46,9 +46,11 @@ const manualRedirects: Redirect[] = [
       // ─── Specijalne ponude ────────────────────────────────────────────────
       {
         source: "/specijalne-ponude/kreiraj-svoju-avanturu",
-        destination: "/kreiraj-avanturu",
+        destination: "/kalendar-2027",
         permanent: true,
       },
+      { source: "/kreiraj-avanturu", destination: "/kalendar-2027", permanent: true },
+      { source: "/en/kreiraj-avanturu", destination: "/en/calendar-2027", permanent: true },
       // FIX #2: teambilding sada ide na konkretnu turu, ne generički /ture
       {
         source: "/specijalne-ponude/teambilding",
