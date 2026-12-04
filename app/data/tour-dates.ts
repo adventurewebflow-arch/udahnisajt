@@ -24,9 +24,17 @@ export interface TourDate {
 
 export const tourDates: Record<string, TourDate[]> = {
   "kampovanje-trnovacko-jezero-maglic": [
-    { start: "2026-08-21", end: "2026-08-23", soldOut: true },
-    { start: "2026-09-04", end: "2026-09-06" },
-    { start: "2026-09-18", end: "2026-09-20" },
+    { start: "2027-05-28", end: "2027-05-30" },
+    { start: "2027-06-04", end: "2027-06-06" },
+    { start: "2027-06-18", end: "2027-06-20" },
+    { start: "2027-07-02", end: "2027-07-04" },
+    { start: "2027-07-16", end: "2027-07-18" },
+    { start: "2027-07-30", end: "2027-08-01" },
+    { start: "2027-08-06", end: "2027-08-08" },
+    { start: "2027-08-13", end: "2027-08-15" },
+    { start: "2027-08-20", end: "2027-08-22" },
+    { start: "2027-08-27", end: "2027-08-29" },
+    { start: "2027-09-03", end: "2027-09-05" },
   ],
   "kampovanje-zelengora-bregoč-jeep-safari": [
     { start: "2026-09-11", end: "2026-09-13" },
