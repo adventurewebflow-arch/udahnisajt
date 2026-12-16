@@ -26,9 +26,9 @@ export interface SlugPair {
 }
 
 export interface PathPair {
-  /** Full SR path, e.g. "/zelengora" or "/vodici/zelengora-vodic-planina-bih" */
+  /** Full SR path, e.g. "/kako-doci" or "/vodici/zelengora-vodic-planina-bih" */
   sr: string;
-  /** Full EN path, e.g. "/en/zelengora-lakes" or "/en/blog/zelengora-mountain-complete-guide" */
+  /** Full EN path, e.g. "/en/kako-doci" or "/en/blog/zelengora-mountain-complete-guide" */
   en: string;
 }
 
@@ -40,7 +40,6 @@ export const blogSlugPairs: SlugPair[] = [
   { sr: "prasuma-perucica-sta-treba-znati", en: "perucica-rainforest-guide" }, // id 4
   { sr: "vodopad-skakavac-perucica-vodic", en: "skakavac-waterfall-guide" }, // id 6
   { sr: "prvomajska-avantura-utisci", en: "may-day-adventure-recap" }, // id 7
-  { sr: "zasto-je-sutjeska-najbolja-destinacija", en: "why-sutjeska-is-the-best-destination" }, // id 8
   { sr: "visednevne-avanture-bih-crna-gora", en: "multi-day-adventures-bosnia-montenegro" }, // id 9
   { sr: "izlet-iz-sarajeva-sutjeska-maglic", en: "day-trip-sarajevo-maglic-sutjeska" }, // id 10
   { sr: "zelengora-vodic-planina-bih", en: "zelengora-mountain-complete-guide" }, // id 11
@@ -50,12 +49,7 @@ export const blogSlugPairs: SlugPair[] = [
 
 /** Localized landing pages whose SR and EN paths differ. */
 export const landingPathPairs: PathPair[] = [
-  { sr: "/zelengora", en: "/en/zelengora-lakes" },
-  { sr: "/maglic-planina", en: "/en/maglic-hike" },
-  { sr: "/trnovacko-jezero", en: "/en/trnovacko-lake" },
-  { sr: "/perucica", en: "/en/perucica-rainforest" },
   { sr: "/sutjeska-nacionalni-park", en: "/en/sutjeska-national-park" },
-  { sr: "/sutjeska", en: "/en/sutjeska-hiking" },
   { sr: "/partneri", en: "/en/partners" },
   { sr: "/kako-doci", en: "/en/kako-doci" },
   { sr: "/kalendar-2027", en: "/en/calendar-2027" },
@@ -172,4 +166,9 @@ export function pathHreflang(srPath: string, enPath: string): LanguageAlternates
  */
 export function tourHreflang(slug: string): LanguageAlternates {
   return buildAlternates(`/ture/${slug}`, `/en/tours/${slug}`);
+}
+
+/** Public path of a tour detail page. The only place that builds tour URLs. */
+export function tourPath(slug: string, lang: "sr" | "en"): string {
+  return lang === "en" ? `/en/tours/${slug}` : `/ture/${slug}`;
 }

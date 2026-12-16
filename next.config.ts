@@ -30,12 +30,14 @@ const manualRedirects: Redirect[] = [
         destination: "/ture/kanjoning-hrcavka",
         permanent: true,
       },
-      // Stari izlet Perućica/Skakavac → landing prašume (prije catch-all-a)
+      // Stari izleti → vodiči (prije catch-all-a)
       {
         source: "/izleti/perucica-skakavac",
-        destination: "/perucica",
+        destination: "/vodici/prasuma-perucica-sta-treba-znati",
         permanent: true,
       },
+      { source: "/izleti/trnovacko-jezero", destination: "/vodici/trnovacko-jezero-vodic", permanent: true },
+      { source: "/izleti/zelengora", destination: "/vodici/zelengora-vodic-planina-bih", permanent: true },
       // Catch-all za /izleti/* — direktno na /ture (bez chain-a)
       {
         source: "/izleti/:path*",
@@ -167,7 +169,7 @@ const manualRedirects: Redirect[] = [
       },
       {
         source: "/en/blog/zasto-je-sutjeska-najbolja-destinacija",
-        destination: "/en/blog/why-sutjeska-is-the-best-destination",
+        destination: "/en/sutjeska-national-park",
         permanent: true,
       },
       {
@@ -257,6 +259,34 @@ const manualRedirects: Redirect[] = [
         destination: "/ture/kampovanje-trnovacko-jezero-maglic",
         permanent: true,
       },
+      // ─── SEO faza 1 (dec 2026): jedna stranica po destinaciji i jeziku ─────
+      // Landing stranice destinacija spojene su u vodiče, a "why Sutjeska"
+      // blog u krovnu stranicu NP Sutjeska. Svi stari URL-ovi idu direktno
+      // na novu stranicu, bez lanca.
+      { source: "/trnovacko-jezero", destination: "/vodici/trnovacko-jezero-vodic", permanent: true },
+      { source: "/maglic-planina", destination: "/vodici/uspon-na-maglic-savjeti", permanent: true },
+      { source: "/perucica", destination: "/vodici/prasuma-perucica-sta-treba-znati", permanent: true },
+      { source: "/zelengora", destination: "/vodici/zelengora-vodic-planina-bih", permanent: true },
+      { source: "/trnovacko-lake", destination: "/vodici/trnovacko-jezero-vodic", permanent: true },
+      { source: "/maglic-hike", destination: "/vodici/uspon-na-maglic-savjeti", permanent: true },
+      { source: "/perucica-rainforest", destination: "/vodici/prasuma-perucica-sta-treba-znati", permanent: true },
+      { source: "/zelengora-lakes", destination: "/vodici/zelengora-vodic-planina-bih", permanent: true },
+      { source: "/sutjeska-hiking", destination: "/sutjeska-nacionalni-park", permanent: true },
+      { source: "/vodici/zasto-je-sutjeska-najbolja-destinacija", destination: "/sutjeska-nacionalni-park", permanent: true },
+      { source: "/vodici/why-sutjeska-is-the-best-destination", destination: "/sutjeska-nacionalni-park", permanent: true },
+
+      { source: "/en/trnovacko-lake", destination: "/en/blog/trnovacko-lake-guide", permanent: true },
+      { source: "/en/maglic-hike", destination: "/en/blog/maglic-hike-guide", permanent: true },
+      { source: "/en/perucica-rainforest", destination: "/en/blog/perucica-rainforest-guide", permanent: true },
+      { source: "/en/zelengora-lakes", destination: "/en/blog/zelengora-mountain-complete-guide", permanent: true },
+      { source: "/en/sutjeska-hiking", destination: "/en/sutjeska-national-park", permanent: true },
+      { source: "/en/trnovacko-jezero", destination: "/en/blog/trnovacko-lake-guide", permanent: true },
+      { source: "/en/maglic-planina", destination: "/en/blog/maglic-hike-guide", permanent: true },
+      { source: "/en/perucica", destination: "/en/blog/perucica-rainforest-guide", permanent: true },
+      { source: "/en/zelengora", destination: "/en/blog/zelengora-mountain-complete-guide", permanent: true },
+      { source: "/en/blog/why-sutjeska-is-the-best-destination", destination: "/en/sutjeska-national-park", permanent: true },
+      // Stari EN URL sa "č" koji je Google indeksirao
+      { source: "/en/blog/trnova%C4%8Dko-lake-guide", destination: "/en/blog/trnovacko-lake-guide", permanent: true },
 ];
 
 /**

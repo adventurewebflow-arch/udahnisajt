@@ -215,7 +215,7 @@ export default async function TourDetailPageEN({ params }: { params: Promise<{ s
                 {slug === "prasuma-perucica-vodopad-skakavac" && (
                   <p>
                     Read more about the destination on the{" "}
-                    <Link href="/en/perucica-rainforest" className="text-emerald-400 hover:underline">
+                    <Link href="/en/blog/perucica-rainforest-guide" className="text-emerald-400 hover:underline">
                       Perućica rainforest and Skakavac waterfall
                     </Link>{" "}
                     page.

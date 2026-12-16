@@ -5,6 +5,7 @@ import { getBlogPostBySlug, blogPosts } from "../../data/blog";
 import BlogPostSchema from "../../components/BlogPostSchema";
 import InquiryForm from "../../components/InquiryForm";
 import TourGallery from "../../components/TourGallery";
+import { GuideTourBoxTop, GuideTourBoxEnd } from "@/app/components/GuideTourBox";
 import Accordion from "../../components/Accordion";
 import { blogHreflang } from "@/lib/slugMap";
 import type { Metadata } from "next";
@@ -131,6 +132,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </p>
         )}
 
+        <GuideTourBoxTop slug={post.slug} lang="sr" />
+
         {/* Article content */}
         <article className="ua-article">
           <div
@@ -173,31 +176,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </div>
         )}
 
-        {slug === "trnovacko-jezero-vodic" && (
-          <div className="mt-8">
-            <Link
-              href="/trnovacko-jezero"
-              className="inline-flex items-center text-emerald-400 hover:text-emerald-300 transition-colors"
-            >
-              Saznaj više o Trnovačkom jezeru →
-            </Link>
-          </div>
-        )}
-
-        {slug === "zelengora-vodic-planina-bih" && (
-          <div className="mt-10 p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/30">
-            <h3 className="text-xl font-bold text-white mb-2">Spreman da kročiš na Zelengoru?</h3>
-            <p className="text-gray-300 mb-5">
-              Vodimo vođene ture na Zelengoru iz Foče — usponi, jezera i jeep safari, sa licenciranim vodičem.
-            </p>
-            <Link
-              href="/zelengora"
-              className="inline-flex items-center px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-white font-medium rounded-lg transition-colors"
-            >
-              Rezerviši turu na Zelengoru →
-            </Link>
-          </div>
-        )}
+        <GuideTourBoxEnd slug={post.slug} lang="sr" />
 
         {/* CTA box */}
         <div className="mt-12 p-8 rounded-2xl bg-gray-900/60 border border-white/10">

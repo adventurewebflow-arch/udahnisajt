@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { landingHreflang } from "@/lib/slugMap";
+import { landingHreflang, tourPath } from "@/lib/slugMap";
 import WhatsAppTrackedLink from "@/app/components/WhatsAppTrackedLink";
 import { socialMetadata } from "@/lib/seo";
 
 const BASE = "https://www.udahniavanturu.com";
 
 export const metadata: Metadata = {
-  title: "Sutjeska National Park — Complete Visitor Guide 2027 | Bosnia",
+  title: "Sutjeska National Park: Hikes, Rainforest & Day Tours (2027 Guide)",
   description:
-    "Everything you need to know about Sutjeska National Park — Maglić summit, Perućica rainforest, Trnovačko Lake, Zelengora mountain. Guided tours from Foča from €65. Licensed guide, small groups.",
+    "Sutjeska National Park in Bosnia: Maglić, the Perućica rainforest, Trnovačko Lake and Zelengora. What to see, when to go, how to get there and guided day tours from Foča.",
   alternates: {
     canonical: `${BASE}/en/sutjeska-national-park`,
     languages: landingHreflang("/en/sutjeska-national-park"),
   },
   ...socialMetadata({
-    title: "Sutjeska National Park Bosnia — Complete Visitor Guide 2027",
+    title: "Sutjeska National Park: Hikes, Rainforest & Day Tours (2027 Guide)",
     description:
-      "Highest peak in BiH. Oldest rainforest in Europe. Europe's deepest canyon, the Tara, next door. Licensed guided tours from €65.",
+      "The highest peak in Bosnia, one of the last primeval forests in Europe and the Tara canyon next door. Guided day tours from Foča.",
     path: "/en/sutjeska-national-park",
     lang: "en",
     image: "/images/og/og-sutjeska-np.jpg",
@@ -29,35 +29,35 @@ export const metadata: Metadata = {
 const destinations = [
   {
     name: "Maglić — 2,386m",
-    slug: "maglic-hike",
+    href: "/en/blog/maglic-hike-guide",
     image: "/images/tours/gallery/ekipa-ide-na-maglic.webp",
     desc: "The highest peak in Bosnia and Herzegovina. On a clear day you can see the Adriatic Sea. The route from Prijevor is one of the finest day hikes in the Balkans — demanding but unforgettable.",
     tag: "Challenging",
   },
   {
     name: "Trnovačko Lake",
-    slug: "trnovacko-lake",
+    href: "/en/blog/trnovacko-lake-guide",
     image: "/images/tours/gallery/trnovacko-jezero-najljepsa-slika.webp",
     desc: "A heart-shaped glacial lake at 1,517m on the border of Bosnia and Montenegro. Turquoise water, complete silence, and Miloš's mountain café where the beer chills in a 100-litre barrel of spring water.",
     tag: "Moderate",
   },
   {
     name: "Perućica Rainforest",
-    slug: "perucica-rainforest",
+    href: "/en/blog/perucica-rainforest-guide",
     image: "/images/tours/gallery/vodopad-skakavac-perucica.webp",
-    desc: "One of only two remaining primeval forests in Europe. Trees over 300 years old. Skakavac Waterfall drops 75 metres of free fall. A place that changes people — quietly, permanently.",
+    desc: "One of the last primeval forests in Europe. Trees over 300 years old. Skakavac Waterfall drops 75 metres of free fall. A place that changes people — quietly, permanently.",
     tag: "Moderate",
   },
   {
     name: "Zelengora Mountain",
-    slug: "zelengora-lakes",
+    href: "/en/blog/zelengora-mountain-complete-guide",
     image: "/images/tours/gallery/zelengora-jezero.webp",
     desc: "Nine glacial lakes, open meadows and panoramic ridgelines. Wild blueberries in August. Tito's villa at Donje Bare. The most underrated mountain in Bosnia — because most people simply don't know what's there.",
     tag: "Easy to moderate",
   },
   {
     name: "Sutjeska Canyon",
-    slug: null,
+    href: null,
     image: "/images/tours/gallery/kanjon-sutjeske-zelengora.webp",
     desc: "One of the deepest canyons in Europe. The Sutjeska river runs crystal clear — you can drink directly from it. Rich in trout, historically significant from WWII. No marked trails — this is true wilderness.",
     tag: "Wild",
@@ -187,8 +187,8 @@ export default function SutjeskaNationalParkPage() {
             Sutjeska is Bosnia and Herzegovina&apos;s oldest national park, established in 1962. It covers more than 16,000 hectares of mountains, canyons, rivers and forests in the southeast of the country, near the town of Foča.
           </p>
           <p className="text-slate-300 leading-8 mb-4">
-            Within its boundaries: the highest peak in Bosnia and Herzegovina (Maglić, 2,386m), one of only two remaining primeval forests in Europe (
-            <Link href="/en/perucica-rainforest" className="text-emerald-400 hover:underline">
+            Within its boundaries: the highest peak in Bosnia and Herzegovina (Maglić, 2,386m), one of the last primeval forests in Europe (
+            <Link href="/en/blog/perucica-rainforest-guide" className="text-emerald-400 hover:underline">
               Perućica
             </Link>
             ), one of the deepest canyons in Europe (Sutjeska canyon), and nine glacial lakes on Zelengora mountain.
@@ -215,12 +215,32 @@ export default function SutjeskaNationalParkPage() {
               <div className="p-5">
                 <h3 className="text-white font-bold text-lg mb-2">{d.name}</h3>
                 <p className="text-slate-400 text-sm leading-relaxed mb-4">{d.desc}</p>
-                {d.slug && (
-                  <Link href={`/en/${d.slug}`} className="text-emerald-400 text-sm hover:text-emerald-300 transition-colors">
+                {d.href && (
+                  <Link href={d.href} className="text-emerald-400 text-sm hover:text-emerald-300 transition-colors">
                     Read full guide →
                   </Link>
                 )}
               </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* More than mountains */}
+      <section className="max-w-5xl mx-auto px-4 pb-16">
+        <h2 className="text-3xl font-bold text-white mb-2">More than mountains</h2>
+        <p className="text-slate-400 mb-10">What most visitors only discover once they are here.</p>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {[
+            { title: "A river you can drink", desc: "The Sutjeska is a clear mountain river the colour of sky and stone. There is nothing upstream to pollute it. We have drunk from it a hundred times." },
+            { title: "The pool at Tjentište", desc: "One of the largest open-air pools in the Balkans, filled straight from the Sutjeska. Cold and clear, perfect after a day in the mountains." },
+            { title: "Wildlife", desc: "Bears, wolves, eagles, chamois, wild boar and deer all live here. We have even seen a lynx, which very few people ever do." },
+            { title: "The Battle of Sutjeska, 1943", desc: "Tjentište and the Valley of Heroes hold one of the most important chapters of the Second World War in this region. The monumental memorial still stands." },
+            { title: "Via Dinarica", desc: "The long-distance trail that crosses the Dinaric Alps through seven countries runs straight through Sutjeska. Hikers tell us it is one of the finest sections of the whole route." },
+          ].map((s) => (
+            <div key={s.title} className="bg-slate-900 rounded-xl p-5 border border-slate-800">
+              <h3 className="text-white font-semibold mb-2">{s.title}</h3>
+              <p className="text-slate-400 text-sm leading-relaxed">{s.desc}</p>
             </div>
           ))}
         </div>
@@ -278,13 +298,13 @@ export default function SutjeskaNationalParkPage() {
       {/* Tours */}
       <section className="bg-slate-900/50 border-y border-slate-800">
         <div className="max-w-5xl mx-auto px-4 py-16">
-          <h2 className="text-3xl font-bold text-white mb-2">Our tours</h2>
+          <h2 className="text-3xl font-bold text-white mb-2">Sutjeska day tours and multi-day trips</h2>
           <p className="text-slate-400 mb-10">Day trips and multi-day adventures. All include a licensed guide, off-road vehicle transport and park entry fees.</p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {tours.map((t) => (
               <Link
                 key={t.slug}
-                href={`/en/tours/${t.slug}`}
+                href={tourPath(t.slug, "en")}
                 className="flex items-center justify-between bg-slate-900 rounded-xl p-5 border border-slate-800 hover:border-emerald-500/40 transition-colors group"
               >
                 <div>

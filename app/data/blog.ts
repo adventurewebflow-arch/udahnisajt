@@ -97,7 +97,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Za rezervaciju nam piši na <a href="https://wa.me/38765797200" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 underline">WhatsApp</a> ili pošalji upit preko <a href="/#kontakt" class="text-emerald-400 hover:text-emerald-300 underline">kontakt forme</a>.</p>
 
-<p>Ako ostaješ duže u ovom kraju, Vranovina se lako kombinuje sa <a href="/ture/rafting-tarom-na-nas-nacin" class="text-emerald-400 hover:text-emerald-300 underline">raftingom na Tari</a>, <a href="/maglic-planina" class="text-emerald-400 hover:text-emerald-300 underline">usponom na Maglić</a> ili danom u <a href="/sutjeska-nacionalni-park" class="text-emerald-400 hover:text-emerald-300 underline">Nacionalnom parku Sutjeska</a>.</p>
+<p>Ako ostaješ duže u ovom kraju, Vranovina se lako kombinuje sa <a href="/ture/rafting-tarom-na-nas-nacin" class="text-emerald-400 hover:text-emerald-300 underline">raftingom na Tari</a>, <a href="/vodici/uspon-na-maglic-savjeti" class="text-emerald-400 hover:text-emerald-300 underline">usponom na Maglić</a> ili danom u <a href="/sutjeska-nacionalni-park" class="text-emerald-400 hover:text-emerald-300 underline">Nacionalnom parku Sutjeska</a>.</p>
 `,
   },
   {
@@ -147,7 +147,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Razvoj turizma nisu samo nove atrakcije, nego i bolji način da posjetilac otkrije ono što već postoji.</p>
 
-      <p>U Foči je postavljen turistički LED bilbord koji promoviše atrakcije Foče i Plužina, pa sadržaji obje opštine dobijaju veću vidljivost. Nabavljena su i četiri električna bicikla, predata Turističkoj organizaciji Grada Foča — s njima se okolina grada može istražiti na posve drugačiji način, uključujući rute prema <a href="/zelengora" class="text-emerald-400 hover:text-emerald-300 underline">Zelengori</a>, u <a href="/sutjeska" class="text-emerald-400 hover:text-emerald-300 underline">Nacionalnom parku Sutjeska</a>, i prema Tari.</p>
+      <p>U Foči je postavljen turistički LED bilbord koji promoviše atrakcije Foče i Plužina, pa sadržaji obje opštine dobijaju veću vidljivost. Nabavljena su i četiri električna bicikla, predata Turističkoj organizaciji Grada Foča — s njima se okolina grada može istražiti na posve drugačiji način, uključujući rute prema <a href="/vodici/zelengora-vodic-planina-bih" class="text-emerald-400 hover:text-emerald-300 underline">Zelengori</a>, u <a href="/sutjeska-nacionalni-park" class="text-emerald-400 hover:text-emerald-300 underline">Nacionalnom parku Sutjeska</a>, i prema Tari.</p>
 
       <p>Kroz projekat su postavljeni i nova turistička signalizacija i vidikovci, a na udaljenijim lokalitetima klupe sa solarnim panelima za punjenje telefona. Posjetioci se lakše snalaze, a i daleko od grada imaju gdje da stanu, odmore se i ostanu povezani.</p>
 
@@ -188,185 +188,222 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "1",
-    title: "Trnovačko jezero: Kako doći, gdje spavati i zašto morate doći",
+    title: "Trnovačko jezero: staza, kampovanje i uspon na Maglić – vodič (2027)",
     slug: "trnovacko-jezero-vodic",
     excerpt:
-      "Saznaj kako doći do Trnovačkog jezera, kada je najbolje vrijeme za posjetu, gdje kampovati i kako izgleda uspon na Maglić iznad jednog od najljepših jezera Balkana.",
-    metadataTitle: "Trnovačko jezero: Kako doći, gdje spavati i zašto morate doći | Udahni Avanturu",
+      "Jezero u obliku srca na 1.517 metara, ispod Maglića, tačno na granici BiH i Crne Gore. Kako se stiže sa Prijevora, koliko traje staza, gdje se kampuje i kako izgleda uspon na najviši vrh BiH sa obale jezera.",
+    metadataTitle: "Trnovačko jezero: staza, kampovanje i uspon na Maglić – vodič (2027)",
     metadataDescription:
-      "Saznaj kako doći do Trnovačkog jezera, kada je najbolje vrijeme za posjetu, gdje kampovati i kako izgleda uspon na Maglić iznad jednog od najljepših jezera Balkana.",
+      "Kako doći do Trnovačkog jezera, koliko traje staza sa Prijevora, gdje kampovati i kako izgleda uspon na Maglić sa jezera. Savjeti licenciranog vodiča iz Foče.",
     content: `
-      <h2>Gdje se nalazi Trnovačko jezero</h2>
-      
-      <p>Trnovačko jezero nalazi se u Nacionalnom parku Sutjeska, na granici Bosne i Hercegovine i Crne Gore, ispod planine <a href="/ture/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">Maglić</a> koja je ujedno i najviši vrh Bosne i Hercegovine. Ovo ledenjačko jezero smješteno je na nadmorskoj visini od oko 1517 metara i poznato je po svom jedinstvenom obliku srca koji ga čini jednim od najfotografisanijih prirodnih lokaliteta na Balkanu. Pristup jezeru vodi kroz planinske staze iz pravca Foče i Prijevora, a u blizini se nalazi i prašuma Perućica – najstarija prašuma u Evropi.</p>
+      <p>Na Prijevoru, na oko 1.660 metara, sjedi Miloš. Cijeli život živi tu, u maloj kamenoj kući bez struje i interneta. Kada prođete pored njega ujutro, on već kuha kafu i nudi je svima. Negdje između te kafe i prvog pogleda prema jezeru kroz maglu počinje ono zbog čega se ide na Trnovačko.</p>
 
-      <h2>Zašto je Trnovačko jezero posebno</h2>
-      
-      <p>Trnovačko jezero smatra se jednim od najljepših planinskih jezera u regionu zbog svoje boje, okruženja i pogleda na planinu Maglić. Okruženo je strmim planinskim padinama, zelenim livadama i kamenitim vrhovima koji stvaraju impresivan pejzaž.</p>
-      <p>Tokom ljetnih mjeseci voda jezera poprima tirkizne nijanse, dok planinski vrhovi stvaraju dramatičnu pozadinu koja oduzima dah. Jezero je formirano tokom ledenog doba i proteže se na oko 500 metara dužine i 300 metara širine, sa maksimalnom dubinom od 15 metara. Kristalno čista voda reflektuje okolne planine – Maglić, Volujak i Bioč – stvarajući panorame koje ostaju u sjećanju svakog posjetioca.</p>
+      <h2>Gdje se nalazi Trnovačko jezero</h2>
+
+      <p>Trnovačko jezero leži na 1.517 metara nadmorske visine, ispod <a href="/vodici/uspon-na-maglic-savjeti" class="text-emerald-400 hover:text-emerald-300 underline">Maglića</a>, najvišeg vrha Bosne i Hercegovine. Samo jezero je na crnogorskoj strani granice, u Parku prirode Piva, ali svi do njega dolaze kroz Nacionalni park Sutjeska u BiH. Okružuju ga Maglić, Volujak i Bioč. Ledničkog je porijekla i ima oblik srca, koji se najbolje vidi sa vidikovca iznad jezera, 15 minuta penjanja od obale.</p>
+
+      <p>Do jezera ne vodi put. Nema mobilne mreže ni struje. Ima planina, jezero i vi, a to je, ispostavi se, sasvim dovoljno.</p>
 
       <h2>Kako doći do Trnovačkog jezera</h2>
-      
-      <p>Postoji nekoliko načina da se dođe do Trnovačkog jezera.</p>
-      <p><strong>1. Planinarska ruta iz pravca Prijevora.</strong> Jedna od najčešćih ruta vodi iz pravca Prijevora i traje oko 1:40min planinarenja kroz planinske pašnjake i staze.</p>
-      <p><strong>2. Ruta iz pravca Crne Gore.</strong> Druga ruta vodi iz pravca sela Mratinje u Crnoj Gori i uključuje dužu planinarsku stazu oko 5 sati planinarenja.</p>
-      <p><strong>3. Organizovana tura sa vodičem.</strong> Za mnoge posjetioce najjednostavniji način je dolazak uz organizovanu turu sa vodičem koji poznaje teren. Ruta iz Prijevora traje oko 1:40min planinarenja i zahtijeva normalnu fizičku kondiciju. Ruta iz Crne Gore je nešto duža i uključuje više sati hoda kroz planinske pašnjake i staze. U oba slučaja preporučujemo da provjerite vremensku prognozu i da budete pripremljeni za promjenu vremena u planinama.</p>
 
-      <h2>Kampovanje na Trnovačkom jezeru</h2>
-      
-      <p>Kampovanje na Trnovačkom jezeru jedno je od najposebnijih iskustava koje planinari i ljubitelji prirode mogu doživjeti u Crnoj Gori.</p>
-      <p>Noć pod zvijezdama, pogled na planinu Maglić i jutarnja magla iznad jezera stvaraju atmosferu koja ostaje u sjećanju cijeli život.</p>
-      <p>Tokom ljeta mnogi planinari postavljaju šatore na livadama oko jezera i provode noć u prirodi. Uz jezero postoji planinska kafana gdje možete popiti kafu, čaj ili nešto jače dok uživate u pogledu. Za kampovanje potrebna vam je odgovarajuća oprema – šator, spavaća vreća prilagođena visini, karimat i topla odjeća, jer noći na 1500 metara mogu biti hladne čak i u ljetnim mjesecima.</p>
+      <p><strong>Sa Prijevora (najčešća ruta).</strong> Od Foče do Prijevora ima oko 50 kilometara, sat vožnje, od toga dobar dio makadamom kroz NP Sutjeska. Zato idemo terenskim vozilima. Sa Prijevora do jezera je oko 5 kilometara pješačenja, sat i po do dva sata hoda. Staza nije tehnički zahtjevna i može je preći svako u normalnoj kondiciji, od tinejdžera do šezdesetogodišnjaka.</p>
 
-      <h2>Uspon na Maglić iznad Trnovačkog jezera</h2>
-      
-      <p><a href="/ture/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">Maglić</a>, najviši vrh Bosne i Hercegovine (2386 m), nalazi se iznad Trnovačkog jezera i predstavlja jedan od najatraktivnijih planinarskih ciljeva u regionu.</p>
-      <p>Uspon na Maglić pruža spektakularne poglede na Trnovačko jezero, planine Volujak i Bioč, kao i prostranstva Nacionalnog parka Sutjeska.</p>
-      <p>Za mnoge planinare kombinacija Trnovačko jezero + Maglić predstavlja jednu od najljepših avantura na Balkanu.</p>
+      <p><strong>Iz Crne Gore, preko Mratinja.</strong> Duža ruta sa crnogorske strane, oko 5 sati hoda kroz planinske pašnjake. Lijepa je, ali za jednodnevni izlet preduga.</p>
 
-      <h2>Kada je najbolje vrijeme za posjetu</h2>
-      
-      <p>Najbolji period za posjetu Trnovačkom jezeru je od juna do septembra, kada su planinske staze prohodne, a vremenski uslovi stabilniji. U tom periodu priroda je najživlja, a jezero ima svoju najljepšu boju. Jul i august su idealni za kupanje u hladnoj vodi jezera i za duže boravke u kampu. U ranom ljetu (jun) i ranoj jeseni (septembar) možete izbjeći gužve i uživati u tišini – ali budite svjesni da vremenske prilike mogu biti nestabilnije.</p>
+      <p>Na Prijevoru su katuni, ljetni pastirski stanovi gdje se i danas živi kao prije 300 godina: ovce, konji, kamene kućice, dim iz dimnjaka. I Miloš sa kafom.</p>
 
-      <h2>Šta ponijeti na turu</h2>
-      
-      <ul>
-        <li>planinarske cipele</li>
-        <li>dovoljno vode</li>
-        <li>zaštitu od sunca</li>
-        <li>laganu jaknu</li>
-        <li>kameru ili telefon za fotografije</li>
-      </ul>
+      <p>Ulaz u NP Sutjeska košta 10 KM (oko 5 €) po osobi, a dnevna posjeta Parku prirode Piva 1 € po osobi. Na našim turama ulaznice su uključene u cijenu.</p>
 
-      <h2>Mapa – gdje se nalazi Trnovačko jezero</h2>
-      
+      <h2>Jezero</h2>
+
+      <p>Voda je kristalno bistra i hladna i usred ljeta. Kupati se može, i u julu i avgustu mnogi to i rade. Po mirnom danu u njoj se ogledaju Maglić, Volujak i Bioč.</p>
+
+      <p>Na obali je mala planinska kafana kod Miloša i Ilije. Rakija, pivo, kafa, čaj, sve što vam treba poslije staze ili Maglića. Pivo se hladi u buretu od 100 litara, u ledenoj izvorskoj vodi. Ko sjedne tu i uzme to pivo, ne zaboravi taj ukus. Pije ga i ko nikad u životu nije pio pivo.</p>
+
+      <h2>Spavaš u Crnoj Gori, penješ se u Bosni</h2>
+
+      <p>Ovo malo ko zna prije nego dođe. Kada kampuješ na Trnovačkom jezeru, spavaš u Crnoj Gori. Ujutro se penješ na Maglić, najviši vrh Bosne i Hercegovine, i vraćaš se u Crnu Goru da spavaš. Sljedeće jutro pješice, kroz planinu, prelaziš nazad u Bosnu. Bez graničnog prelaza i bez pečata.</p>
+
+      <h2>Uspon na Maglić sa jezera</h2>
+
+      <p>Maglić (2.386 m) se diže direktno iznad jezera. Uspon od jezera do vrha traje oko 2,5 sata, a cijeli izlet sa povratkom do kampa četiri do pet sati, zavisno od tempa. Nije via ferrata, ali zadnji dio prema vrhu je strm i kamenit i traži pažnju. Sa vrha se po lijepom vremenu vide jezero ispod vas, Volujak i Bioč, Durmitor, Zelengora, Pivsko jezero i Foča.</p>
+
+      <p>Ko ne želi na vrh, ostaje uz jezero, šeta obalom i kupa se ako je toplo. Više o samom usponu pročitaj u vodiču <a href="/vodici/uspon-na-maglic-savjeti" class="text-emerald-400 hover:text-emerald-300 underline">uspon na Maglić</a>.</p>
+
+      <h2>Kampovanje na obali jezera</h2>
+
+      <p>Livade oko jezera su idealne za šator. Vatra, zvijezde i tišina u kojoj čuješ samo vodu i vjetar. Telefon postaje fotoaparat i ništa više. Jutro počinje kafom dok magla još stoji nad vodom.</p>
+
+      <p>Ako kampuješ sam, ponesi šator, vreću za spavanje za niske temperature, podlogu i toplu odjeću. Noći na 1.500 metara znaju biti hladne i u avgustu, a u junu i septembru temperatura pada blizu nule. Na našoj turi sa kampovanjem svu opremu obezbjeđujemo mi: šatore, vreće, podloge i kuhinju. Vi nosite samo lični prtljag.</p>
+
+      <p>Drugo jutro, prije ili poslije Maglića, svraćamo na doručak na katun na Prijevoru. Uštipci, domaći kajmak, toplo ovčije mlijeko i pršut koji miriše na dim. Sve napravljeno tu, na planini.</p>
+
+      <h2>Kada ići na Trnovačko jezero</h2>
+
+      <p>Sezona je od juna do septembra. Jun i septembar su tiši, sa manje ljudi i svježijim zrakom, ali noći su hladne. Jul i avgust su najtopliji, jezero tada ima najljepšu boju i najbolje je za kupanje. Gužve su relativne, jer do jezera nema ceste.</p>
+
+      <p>Planina radi šta hoće. Jutro može biti vedro, podne maglovito, a popodne opet lijepo. Zato oprema mora pokriti sve scenarije.</p>
+
+      <h2>Šta ponijeti</h2>
+
+      <p>Planinarske cipele su obavezne, ne patike i ne sandale. Uz to slojevita odjeća, vjetrovka i u avgustu, ruksak od 25 do 35 litara, najmanje litar i po vode, kapa i rukavice za noć u kampu, krema za sunce i telefon sa punom baterijom. Na stazi ima izvora, ali ponesi svoju vodu.</p>
+
+      <h2>Mapa</h2>
+
       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2903.475!2d18.7358!3d43.2828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDPCsDE2JzU4LjEiTiAxOMKwNDQnMDguOSJF!5e0!3m2!1ssr!2sba!4v1709308800" width="100%" height="400" style="border:0;max-width:100%;border-radius:12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lokacija Trnovačkog jezera"></iframe>
 
       <h2>Organizovana tura na Trnovačko jezero</h2>
-      
-      <p>Ako želiš doživjeti Trnovačko jezero na najbolji način, možeš se pridružiti organizovanoj turi sa vodičem.</p>
-      <p>Organizovane ture obično uključuju:</p>
-      <ul>
-        <li>planinarenje do jezera</li>
-        <li>kampovanje</li>
-        <li>obilazak vidikovaca</li>
-        <li>mogućnost uspona na Maglić</li>
-      </ul>
-      <p>Pogledaj našu <a href="/ture/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">turu na Trnovačko jezero sa kampovanjem i usponom na Maglić</a> – idealan izbor za one koji žele kompletnu avanturu u srcu NP Sutjeska.</p>
 
-      <p>Također preporučujemo ture na <a href="/ture/zelengora-jezera-vidikovci" class="text-emerald-400 hover:text-emerald-300 underline">Zelengoru</a> i kroz <a href="/ture/prasuma-perucica-vodopad-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">prašumu Perućica</a> – sve u okviru Nacionalnog parka Sutjeska i parka prirode Piva.</p>
+      <p>Imamo tri ture na Trnovačko jezero. <a href="/ture/trnovacko-jezero" class="text-emerald-400 hover:text-emerald-300 underline">Jednodnevni izlet</a> je opušteniji, samo jezero bez vrha. <a href="/ture/maglic-trnovacko-jezero" class="text-emerald-400 hover:text-emerald-300 underline">Maglić i Trnovačko jezero</a> spaja vrh i jezero u jednom, zahtjevnijem danu. <a href="/ture/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">Kampovanje sa usponom na Maglić</a> traje tri dana i uključuje kamp na jezeru i doručak na katunu. Termini za 2027. su u <a href="/kalendar-2027" class="text-emerald-400 hover:text-emerald-300 underline">kalendaru sezone</a>.</p>
+
+      <p>U istom kraju je i <a href="/vodici/prasuma-perucica-sta-treba-znati" class="text-emerald-400 hover:text-emerald-300 underline">prašuma Perućica</a>, pa mnogi spoje obje destinacije u istom dolasku.</p>
     `,
+    faqs: [
+      {
+        q: "Da li je Trnovačko jezero u Bosni ili u Crnoj Gori?",
+        a: "Jezero je na crnogorskoj strani granice, u Parku prirode Piva. Do njega se najčešće dolazi iz BiH, sa Prijevora u NP Sutjeska, i to bez graničnog prelaza.",
+      },
+      {
+        q: "Koliko traje staza do Trnovačkog jezera?",
+        a: "Sa Prijevora oko 5 kilometara, sat i po do dva sata hoda. Staza nije tehnički zahtjevna. Iz Crne Gore, preko Mratinja, treba oko 5 sati.",
+      },
+      {
+        q: "Može li se do jezera automobilom?",
+        a: "Ne. Automobilom, najbolje terenskim, stižete do Prijevora, a dalje samo pješice.",
+      },
+      {
+        q: "Može li se kupati u jezeru?",
+        a: "Može. Voda je hladna i ljeti, ali u julu i avgustu mnogi se kupaju.",
+      },
+      {
+        q: "Koliko košta ulaz?",
+        a: "NP Sutjeska 10 KM (oko 5 €) po osobi, Park prirode Piva 1 € po osobi za dnevnu posjetu. Na našim turama ulaznice su uključene.",
+      },
+      {
+        q: "Koliko traje uspon na Maglić sa jezera?",
+        a: "Oko 2,5 sata do vrha, a sa povratkom do kampa četiri do pet sati.",
+      },
+    ],
     author: "Petar Kostić",
-    date: "2026-02-05",
+    date: "2026-12-15",
     image: "/images/tours/blog/trnovacko-jezero-maglic-sutjeska.webp",
-    imageAlt: "Trnovačko jezero ispod planine Maglić u Nacionalnom parku Sutjeska",
+    imageAlt: "Trnovačko jezero ispod Maglića, na granici BiH i Crne Gore",
     coverImage: "/images/tours/blog/trnovacko-jezero-maglic-sutjeska.webp",
-    coverAlt: "Trnovačko jezero ispod planine Maglić u Nacionalnom parku Sutjeska",
-    tags: ["Trnovačko jezero", "NP Sutjeska", "planinarenje", "kampovanje"],
+    coverAlt: "Trnovačko jezero ispod Maglića, na granici BiH i Crne Gore",
+    ogImage: "/images/og/og-trnovacko.jpg",
+    tags: ["Trnovačko jezero", "Maglić", "NP Sutjeska", "kampovanje"],
   },
   {
     id: "2",
-    title: "Uspon na Maglić – savjeti",
+    title: "Maglić (2.386 m) – najviši vrh BiH: uspon, staza i savjeti vodiča",
     slug: "uspon-na-maglic-savjeti",
     excerpt:
-      "Maglić je najviši vrh Bosne i Hercegovine sa 2386 metara. Saznajte sve što trebate znati o usponu na Maglić - od pripreme do sigurnosnih mjera i najboljih ruta.",
+      "Maglić je sa 2.386 metara najviši vrh Bosne i Hercegovine. Koja staza vodi na vrh, koliko traje uspon, koliko je težak, gdje ima vode i kada ići, iz iskustva vodiča koji ga penje svake sezone.",
+    metadataTitle: "Maglić (2.386 m) – najviši vrh BiH: uspon, staza i savjeti vodiča",
+    metadataDescription:
+      "Uspon na Maglić, najviši vrh BiH: staza sa Prijevora, trajanje, težina, voda na ruti, oprema i najbolje vrijeme. Savjeti licenciranog vodiča iz Foče.",
     content: `
-      <h1>Uspon na Maglić – kompletan vodič sa savjetima</h1>
-      
-      <p>Maglić, sa svojih 2386 metara, je najviši vrh Bosne i Hercegovine. Uspon na ovaj impresivni vrh predstavlja jedan od najvećih izazova za planinare u regiji. Ovaj članak će vam pružiti sve potrebne informacije i savjete za uspješan i siguran uspon na Maglić.</p>
+      <p>Maglić je sa 2.386 metara najviši vrh Bosne i Hercegovine. Nalazi se u Nacionalnom parku Sutjeska, tačno na granici BiH i Crne Gore, iznad Trnovačkog jezera i prašume Perućice. Penjemo ga svake sezone i ovdje je sve što treba da znaš prije polaska.</p>
 
-      <h2>O Magliću</h2>
-      
-      <p>Maglić se nalazi u Nacionalnom parku Sutjeska, na granici između Bosne i Hercegovine i Crne Gore. Ime "Maglić" dolazi od riječi "magla" (magla), što odražava česte maglovite uslove na vrhu. Planina je dio dinarskog masiva i predstavlja izazov za sve nivoe planinara.</p>
+      <h2>Najviši vrh Bosne i Hercegovine</h2>
 
-      <h2>Rute do Maglića</h2>
-      
-      <h3>Ruta iz Tjentišta</h3>
-      <p>Najpopularnija ruta vodi iz Tjentišta, kroz prašumu Perućica, do Prijevora, a zatim usponom na Maglić. Ova ruta je zahtjevna i traje oko 6-7 sati hoda do vrha. Ukupno vrijeme (povratak uključen) je oko 10-12 sati.</p>
+      <p>Kad neko pita koji je najviši vrh BiH, odgovor je Maglić, 2.386 metara. Vrh je na samoj granici, pa se sa njega jednim pogledom vide i Bosna i Crna Gora. Volujak i Bioč su odmah do njega, a ispod je kanjon Sutjeske.</p>
 
-      <h3>Ruta iz Foče</h3>
-      <p>Alternativna ruta vodi iz Foče, kroz selo Mrkalje, do Prijevora. Ova ruta je nešto kraća ali jednako zahtjevna. Preporučujemo organizovanu turu sa vodičem za obje rute.</p>
+      <h2>Zašto se zove Maglić</h2>
 
-      <p>Naša <a href="/ture/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">tura na Maglić sa kampovanjem na Trnovačkom jezeru</a> kombinuje uspon na najviši vrh sa kampovanjem uz jedno od najljepših jezera na granici BiH i Crne Gore, pružajući vam kompletnu avanturu.</p>
+      <p>Ime nije slučajno. Lokalno stanovništvo nazvalo ga je po magli koja ga često obavija. Čak i kad prognoza najavi lijepo vrijeme, planina zna da iznenadi. Jednom smo bili na samom vrhu kad je usred ljeta počeo grad, led veličine šljunka, munje i grmljavina, a okolo samo nebo i stijene. Ko to doživi, ne zaboravi nikad. To je Maglić.</p>
 
-      <h2>Težina uspona</h2>
-      
-      <p>Uspon na Maglić je zahtjevan i zahtijeva dobru fizičku kondiciju. Ruta uključuje strme uspone, kamenite staze i izazovne terene. Preporučujemo da imate iskustvo u planinarenju prije pokušaja uspona na Maglić.</p>
+      <h2>Pogled sa vrha</h2>
 
-      <h3>Fizička priprema</h3>
-      <p>Prije uspona na Maglić, preporučujemo:</p>
-      <ul>
-        <li>Redovnu fizičku aktivnost najmanje mjesec dana prije</li>
-        <li>Šetnje sa opterećenjem (ruksak sa težinom)</li>
-        <li>Treninge za jačanje nogu i kardiovaskularnog sistema</li>
-        <li>Aklimatizaciju na visinu (ako dolazite iz nižih predjela)</li>
-      </ul>
+      <p>Po lijepom vremenu sa Maglića se vidi skoro cijela regija: prašuma Perućica direktno ispod, Durmitor u daljini, Zelengora, Jahorina, Volujak, Bioč, Pivsko jezero, Mratinje, Plužine i Foča. Taj pogled se ne može opisati, treba ga doživjeti.</p>
 
-      <h2>Oprema za uspon</h2>
-      
-      <h3>Obavezna oprema</h3>
-      <ul>
-        <li><strong>Planinske cipele</strong> - visoke cipele sa dobrom prijanjanjem i podrškom za gležanj</li>
-        <li><strong>Ruksak</strong> - minimalno 40L sa ergonomskim ramenjacima</li>
-        <li><strong>Voda</strong> - minimalno 3L po osobi (više u ljetnim mjesecima)</li>
-        <li><strong>Hrana</strong> - energetski barovi, orašasti plodovi, sendviči</li>
-        <li><strong>Odjeća</strong> - slojevi (bazni sloj, izolacioni sloj, vanjski sloj)</li>
-        <li><strong>Kapa i rukavice</strong> - za zaštitu od sunca i hladnoće</li>
-        <li><strong>Krema za sunce</strong> - SPF 50+ (UV zraci su jači na visini)</li>
-        <li><strong>Prva pomoć</strong> - osnovni set sa zavojima, dezinfekcijom, i lijekovima</li>
-      </ul>
+      <h2>Staze do vrha</h2>
 
-      <h3>Preporučena dodatna oprema</h3>
-      <ul>
-        <li>Račve za planinarenje (posebno korisne na spustu)</li>
-        <li>GPS uređaj ili aplikacija sa offline mapama</li>
-        <li>Fenjer ili čarobna svjetiljka</li>
-        <li>Rezervna odjeća</li>
-        <li>Termo boca za toplu vodu</li>
-      </ul>
+      <p><strong>Sa Prijevora (najčešća).</strong> Prijevor je na oko 1.660 metara, sat vožnje od Foče terenskim vozilom. Odatle uspon do vrha traje 3 do 4 sata. Ovo nije šetnja. Maglić ima strme dionice i kamenit teren, a zadnji dio prema vrhu traži pažnju.</p>
 
-      <h2>Najbolje vrijeme za uspon</h2>
-      
-      <p>Najbolje vrijeme za uspon na Maglić je od juna do septembra, kada su vremenske prilike najstabilnije. U ovom periodu snijeg je već otopljen, a temperature su prijatne za planinarenje. Izbjegavajte uspon u zimskim mjesecima osim ako niste iskusni planinar sa zimskom opremom.</p>
+      <p><strong>Preko Trnovačkog jezera.</strong> Sa Prijevora sat i po do dva do <a href="/vodici/trnovacko-jezero-vodic" class="text-emerald-400 hover:text-emerald-300 underline">Trnovačkog jezera</a>, pa oko 2,5 sata od jezera do vrha. Ovo je najljepša varijanta ako kampuješ na jezeru i vrh napadaš drugi dan.</p>
 
-      <h3>Vremenske prilike</h3>
-      <p>Vremenske prilike na Magliću mogu se brzo promijeniti. Uvijek provjerite prognozu prije polaska i budite spremni na promjene. Magla, kiša i vjetar su česti, pa je važno biti pripremljen.</p>
+      <p><strong>Iz Crne Gore, preko Mratinja.</strong> Duga ruta sa crnogorske strane, za iskusne i za više dana.</p>
+
+      <h2>Koliko je težak uspon</h2>
+
+      <p>Težina zavisi od toga kako organizuješ posjetu. Ako kampuješ na Trnovačkom jezeru i na Maglić ideš drugi dan, tura je srednje zahtjevna, jer si već na visini i odmoran. Ako sve radiš u jednom danu iz Foče, to je 7 do 8 sati hoda sa velikom visinskom razlikom i tura postaje zahtjevna.</p>
+
+      <p>Ne treba tehničko iskustvo, ali treba dobra kondicija. Ako se ne baviš redovno nekom fizičkom aktivnošću, iskreno ti preporučujemo da prvo odeš na Trnovačko jezero ili Zelengoru. Radije ćemo biti iskreni nego da se mučiš na stazi.</p>
+
+      <h2>Voda na ruti</h2>
+
+      <p>Na ruti prema Magliću postoji izvor na Carevom Dolu, ali zna da presuši, posebno ljeti. Zlatno pravilo je da uvijek nosiš svoju vodu, najmanje 2 do 3 litre. Na planini se ne eksperimentiše.</p>
+
+      <h2>Spavaš u Crnoj Gori, penješ se u Bosni</h2>
+
+      <p>Kad kampuješ na Trnovačkom jezeru, spavaš u Crnoj Gori, jer je jezero na crnogorskoj strani granice. Ujutro se penješ na najviši vrh Bosne i Hercegovine i vraćaš se u Crnu Goru da spavaš. Sljedeće jutro pješice prelaziš nazad u Bosnu. Sve kroz planinu, bez graničnog prelaza.</p>
+
+      <h2>Kafana kod Miloša i Ilije</h2>
+
+      <p>Ovo je možda najljepši detalj cijele ture. Na obali Trnovačkog jezera, na oko 1.520 metara, stoji mala planinska kafana kod Miloša i Ilije. Rakija, pivo, kafa, čaj, sve što ti treba poslije uspona. U buretu od 100 litara pivo se hladi u ledenoj izvorskoj vodi. Ko sjedne tu poslije Maglića i uzme to pivo, nikad ne zaboravi taj ukus.</p>
+
+      <h2>Kada ići na Maglić</h2>
+
+      <p>Maglić je lijep od juna do oktobra, svaki mjesec na svoj način. U junu se još topi snijeg i sve je bujno i zeleno. Jul i avgust su najtopliji, ali i najpromjenljiviji, i tada zna iznenaditi grad ili nevrijeme. Septembar je možda najljepši: stabilnije vrijeme, manje ljudi i zlatne boje na padinama. Zimski uspon je samo za iskusne, sa zimskom opremom.</p>
 
       <h2>Sigurnost</h2>
-      
-      <h3>Uvijek idite sa vodičem</h3>
-      <p>Uspon na Maglić nije za samostalne planinare bez iskustva. Uvijek idite sa licenciranim vodičem koji poznaje rutu i može osigurati vašu sigurnost. Naši vodiči imaju godinama iskustva i poznaju sve opasnosti na ruti.</p>
 
-      <h3>Sigurnosne mjere</h3>
+      <p>Na većem dijelu planine nema mobilne mreže, magla se spusti za par minuta, a staza nije svuda jasno označena. Na Magliću su ljudi stradali. Zato idi sa nekim ko zna planinu, javi nekome rutu i vrijeme povratka i okreni se nazad ako vrijeme krene da se kvari. Vrh će biti tu i sljedeći put.</p>
+
+      <h2>Ko dolazi na Maglić</h2>
+
+      <p>Svi. Mladi, stariji, iskusni planinari i oni koji prvi put stavljaju ruksak na leđa. Na početku ture niko nikoga ne zna, a na kraju svi postanu prijatelji. I dan danas postoje grupe koje su zajedno bile na Magliću prije dvije-tri godine i još si pišu i čestitaju praznike.</p>
+
+      <h2>Šta ponijeti</h2>
+
       <ul>
-        <li>Nikada ne idite sami</li>
-        <li>Informišite nekoga o vašoj ruti i očekivanom vremenu povratka</li>
-        <li>Poštujte instrukcije vodiča</li>
-        <li>Ne odvajajte se od grupe</li>
-        <li>Budite svjesni svojih ograničenja</li>
+        <li>Planinarske cipele, obavezno i bez kompromisa</li>
+        <li>Ruksak od najmanje 40 litara</li>
+        <li>Toplu jaknu, jer na vrhu zna biti hladno i ljeti</li>
+        <li>Kišnu jaknu ili vjetrovku, jer Maglić je Maglić</li>
+        <li>Najmanje 2 do 3 litre vode i hranu za energiju</li>
+        <li>Kremu za sunce, kapu i štapove za spust</li>
       </ul>
 
-      <h2>Šta očekivati na ruti</h2>
-      
-      <p>Ruta do Maglića vodi kroz različite terene - od šumskih staza do kamenitih uspona. Posljednji dio uspona je najzahtjevniji, sa strmim kamenitim terenom. Vidici sa vrha su spektakularni - možete vidjeti okolne planine, jezera i daleke predjele.</p>
+      <h2>Organizovane ture na Maglić</h2>
 
-      <h2>Fotografisanje</h2>
-      
-      <p>Maglić pruža izuzetne prilike za fotografisanje. Najbolje fotografije možete napraviti sa vrha, gdje imate panoramski pogled na okolne planine. Ujutro i uveče svjetlost je najbolja za fotografisanje.</p>
-
-      <h2>Zaključak</h2>
-      
-      <p>Uspon na Maglić je nezaboravno iskustvo koje zahtijeva pripremu, pravilnu opremu i iskusnog vodiča. Sa pravom pripremom, ovo može biti jedno od najboljih planinarskih iskustava u vašem životu.</p>
-
-      <p>Ako želite iskusiti uspon na Maglić sa profesionalnim vodičem i sigurnošću, pogledajte naše <a href="/ture/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">ture na Maglić</a> ili kontaktirajte nas za više informacija.</p>
+      <p><a href="/ture/maglic-trnovacko-jezero" class="text-emerald-400 hover:text-emerald-300 underline">Maglić i Trnovačko jezero</a> je jednodnevna tura iz Foče, vrh i jezero u jednom danu. <a href="/ture/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">Kampovanje na Trnovačkom jezeru sa usponom na Maglić</a> traje tri dana i lakše je, jer vrh napadaš odmoran. Ko želi više, tu je <a href="/ture/tura-za-malo-jace-ljude-maglic-trnovacko-rafting" class="text-emerald-400 hover:text-emerald-300 underline">tura za malo jače ljude</a> sa raftingom Tarom. Termini za 2027. su u <a href="/kalendar-2027" class="text-emerald-400 hover:text-emerald-300 underline">kalendaru sezone</a>.</p>
     `,
+    faqs: [
+      {
+        q: "Koji je najviši vrh Bosne i Hercegovine?",
+        a: "Maglić, 2.386 metara. Nalazi se u NP Sutjeska, na granici BiH i Crne Gore.",
+      },
+      {
+        q: "Koliko traje uspon na Maglić?",
+        a: "Sa Prijevora 3 do 4 sata do vrha. Sa Trnovačkog jezera oko 2,5 sata. Cijela tura u jednom danu iz Foče je 7 do 8 sati hoda.",
+      },
+      {
+        q: "Da li je uspon na Maglić težak?",
+        a: "Nije tehnički, ali traži dobru kondiciju. Sa kampovanjem na jezeru je srednje zahtjevan, a u jednom danu zahtjevan.",
+      },
+      {
+        q: "Da li mi treba vodič za Maglić?",
+        a: "Preporučujemo ga. Nema mreže, magla se brzo spušta, a staza nije svuda označena.",
+      },
+      {
+        q: "Kada je najbolje ići na Maglić?",
+        a: "Od juna do oktobra. Septembar ima najstabilnije vrijeme i najmanje ljudi.",
+      },
+      {
+        q: "Ima li vode na stazi?",
+        a: "Ima izvor na Carevom Dolu, ali zna presušiti ljeti. Ponesi najmanje 2 do 3 litre.",
+      },
+    ],
     author: "Petar Kostić",
-    date: "2026-02-24",
+    date: "2026-12-15",
     image: "/images/tours/blog/uspon-na-maglic-savjeti.webp",
-    imageAlt: "Uspon na Maglić – savjeti",
+    imageAlt: "Uspon na Maglić, najviši vrh Bosne i Hercegovine",
     coverImage: "/images/tours/blog/uspon-na-maglic-savjeti.webp",
-    coverAlt: "Uspon na Maglić – savjeti za rutu, opremu i sigurnost",
-    tags: ["Maglić", "planinarenje", "NP Sutjeska", "savjeti"],
+    coverAlt: "Uspon na Maglić, najviši vrh Bosne i Hercegovine",
+    ogImage: "/images/og/og-maglic.jpg",
+    tags: ["Maglić", "najviši vrh BiH", "NP Sutjeska", "planinarenje"],
   },
   {
     id: "3",
@@ -572,156 +609,84 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "4",
-    title: "Kako posjetiti Perućicu — pravila i savjeti",
+    title: "Prašuma Perućica i vodopad Skakavac: kako je posjetiti (vodič)",
     slug: "prasuma-perucica-sta-treba-znati",
     excerpt:
-      "Kako se posjećuje prašuma Perućica — pravila ulaska, obavezni vodič, rute, oprema i savjeti prije polaska. Praktičan vodič za posjetu najstarijoj prašumi u Evropi.",
-    metadataTitle: "Kako posjetiti Perućicu — pravila, vodič i savjeti | Udahni Avanturu",
+      "Perućica je jedna od posljednjih prašuma u Evropi, u srcu NP Sutjeska, sa vodopadom Skakavac od 75 metara. Šta ćeš vidjeti, kako se ulazi, koliko traje obilazak i zašto se ne ide bez vodiča.",
+    metadataTitle: "Prašuma Perućica i vodopad Skakavac: kako je posjetiti (vodič)",
     metadataDescription:
-      "Pravila ulaska u prašumu Perućicu, zašto je vodič obavezan, rute do vodopada Skakavac, oprema i najbolje vrijeme za posjetu. Praktični savjeti prije polaska.",
+      "Kako posjetiti prašumu Perućicu u NP Sutjeska: pravila ulaska, staza do vodopada Skakavac, trajanje, oprema i najbolje vrijeme. Savjeti licenciranog vodiča iz Foče.",
     content: `
-      <h1>Kako posjetiti Perućicu — pravila i savjeti</h1>
-      
-      <p>Prašuma Perućica je jedan od najvažnijih prirodnih spomenika u Bosni i Hercegovini i najstarija prašuma u Evropi. Smještena u Nacionalnom parku Sutjeska, ova netaknuta priroda predstavlja pravi dragulj za sve ljubitelje prirode. Ako tek planiraš dolazak, počni od glavne stranice <a href="/perucica" class="text-emerald-400 hover:text-emerald-300 underline">prašuma Perućica</a> — ovaj vodič ti donosi pravila, rute i praktične savjete prije polaska.</p>
+      <p>Perućica nije šuma. Perućica je drugi svijet. Jedna od posljednjih prašuma u Evropi, zaštićena i netaknuta, u Nacionalnom parku Sutjeska, gdje stabla rastu i padaju po svojim zakonima, bez čovjeka.</p>
 
-      <h2>Šta je prašuma Perućica?</h2>
-      
-      <p>Prašuma Perućica je stara šuma koja nikada nije bila podvrgnuta komercijalnoj eksploataciji. Sa površinom od oko 1.400 hektara, ova prašuma je dom brojnim vrstama biljaka i životinja koje su rijetke ili nestale u drugim dijelovima Evrope. Najstarija stabla u prašumi su stara preko 300 godina, a neka su visoka i do 60 metara.</p>
+      <h2>Šta je prašuma Perućica</h2>
 
-      <h2>Gdje se nalazi?</h2>
-      
-      <p>Prašuma Perućica se nalazi u Nacionalnom parku Sutjeska, u jugoistočnom dijelu Bosne i Hercegovine, blizu granice sa Crnom Gorom. Prašuma je dio šireg zaštićenog područja koje uključuje planinu Maglić i Trnovačko jezero.</p>
+      <p>Perućica je strogi prirodni rezervat od oko 1.400 hektara u NP Sutjeska, ispod Maglića i Volujka, iznad Tjentišta. U njoj se nikad nije sjeklo. Neka stabla su starija od 300 godina i visoka do 60 metara. Pored njih leže stabla koja su pala ko zna kada, obrasla mahovinom, i polako se vraćaju u zemlju. Prirodni krug bez ikakvog uplitanja čovjeka.</p>
 
-      <h2>Zašto je važna?</h2>
-      
-      <h3>Biodiverzitet</h3>
-      <p>Prašuma Perućica je dom brojnim rijetkim i ugroženim vrstama. U prašumi možete pronaći:</p>
-      <ul>
-        <li>Preko 170 vrsta drveća i grmlja</li>
-        <li>Brojne vrste gljiva</li>
-        <li>Rijetke vrste ptica</li>
-        <li>Divlje životinje (medvjedi, vukovi, divlje koze)</li>
-        <li>Brojne vrste insekata i drugih životinja</li>
-      </ul>
+      <h2>Šta ćeš vidjeti</h2>
 
-      <h3>Klimatska važnost</h3>
-      <p>Prašume su ključne za kontrolu klimatskih promjena jer apsorbuju velike količine ugljen-dioksida iz atmosfere. Perućica, kao jedna od najstarijih prašuma u Evropi, ima posebnu važnost u ovom kontekstu.</p>
+      <p>Ogromne bukve, jele i smrče koje i dan danas stoje uspravno. Mahovinu po svemu. I tišinu prašume koja te polako uvuče, a onda počne šum. Postaje sve jači. I odjednom, Skakavac.</p>
 
-      <h3>Naučna važnost</h3>
-      <p>Prašuma Perućica je važna za naučna istraživanja jer predstavlja prirodni ekosistem koji nije utjecao čovjek. Naučnici iz cijelog svijeta dolaze ovdje da proučavaju prirodne procese i biodiverzitet.</p>
+      <h2>Vodopad Skakavac, 75 metara slobodnog pada</h2>
 
-      <h2>Kako doći do prašume Perućica?</h2>
-      
-      <p>Prašuma Perućica je pristupačna iz nekoliko smjerova:</p>
-      
-      <h3>Iz Tjentišta</h3>
-      <p>Najpopularnija ruta vodi iz Tjentišta, kroz prašumu do vodopada Skakavac. Ova ruta je pristupačna i za početnike, sa dobro označenim stazama.</p>
+      <p>Skakavac pada sa 75 metara i to se osjeti: zvuk, prskanje, snaga vode. Postoji i staza koja te dovede tačno iznad vodopada. Pogled odozgo na taj slobodni pad je nešto što malo koji vodopad na Balkanu može da pruži. Više o samom vodopadu imaš u vodiču za <a href="/vodici/vodopad-skakavac-perucica-vodic" class="text-emerald-400 hover:text-emerald-300 underline">vodopad Skakavac</a>.</p>
 
-      <h3>Iz Foče</h3>
-      <p>Alternativna ruta vodi iz Foče, kroz NP Sutjeska. Ova ruta je nešto zahtjevnija ali pruža prekrasne vidike.</p>
+      <h2>Kako se ulazi u Perućicu</h2>
 
-      <p>Za najbolje iskustvo, preporučujemo organizovanu turu sa vodičem. Naša <a href="/ture/prasuma-perucica-vodopad-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">jednodnevna tura kroz prašumu Perućica sa posjetom vodopadu Skakavac</a> pruža vam mogućnost da istražite ovu netaknutu prirodu sa iskusnim vodičem.</p>
+      <p>Perućica je strogi rezervat i ulazak u unutrašnjost prašume dozvoljen je samo uz licenciranog vodiča. To nije formalnost. Staze nisu svuda označene, spust prema vodopadu je strm i klizav, a mreže nema. Priča se da su dva Slovenca ušla sama i da ih nikad nisu pronašli.</p>
 
-      <h2>Šta vidjeti u prašumi?</h2>
-      
-      <h3>Stara stabla</h3>
-      <p>Najimpresivniji dio prašume su stara stabla, neka stara preko 300 godina. Ova stabla su visoka i do 60 metara, sa debelim deblima koja svjedoče o njihovoj starosti.</p>
+      <p>Cijeli obilazak traje oko 5 sati. Polazimo iz Foče, a do ulaza u prašumu idemo terenskim vozilom kroz NP Sutjeska. Ulaz u park košta 10 KM (oko 5 €) po osobi i na našim turama je uključen u cijenu.</p>
 
-      <h3>Vodopad Skakavac</h3>
-      <p>Vodopad Skakavac je jedan od najljepših vodopada u BiH, sa visinom od 75 metara. Vodopad se nalazi unutar prašume i predstavlja spektakularan prirodni fenomen.</p>
+      <h2>Čuvari prašume</h2>
 
-      <h3>Flora i fauna</h3>
-      <p>Prašuma je dom brojnim vrstama biljaka i životinja. U ljetnim mjesecima možete vidjeti različite vrste cvijeća, dok su okolne šume dom divljim životinjama.</p>
+      <p>Na jednom izvoru u prašumi već više od 10 godina žive tri poskoka. Uvijek su tu. Zovemo ih čuvari Perućice. Veličanstveni su, ali im se prilazi oprezno kad se toči voda. Nisu agresivni ako ih ne uznemiriš. Dio su prašume kao i svako stablo.</p>
 
-      <h2>Najbolje vrijeme za posjetu</h2>
-      
-      <p>Prašuma Perućica je pristupačna tokom cijele godine, ali najbolje vrijeme za posjetu je od maja do oktobra. U ovom periodu:</p>
-      <ul>
-        <li>Vremenske prilike su najstabilnije</li>
-        <li>Staze su suhe i pristupačne</li>
-        <li>Flora je u punom cvijetu</li>
-        <li>Temperature su prijatne za šetnju</li>
-      </ul>
+      <h2>Pravila u prašumi</h2>
 
-      <h3>Zimski period</h3>
-      <p>Zimi prašuma je prekrasna sa snijegom, ali zahtijeva dodatnu opremu i pripremu. Staze mogu biti klizave, pa je važno imati cipele sa dobrim prijanjanjem.</p>
+      <p>Ide se samo stazom i samo sa vodičem. Ne bere se ništa i ništa se ne nosi iz prašume. Nema paljenja vatre, nema smeća i nema buke. Medvjedi, vukovi i divokoze ovdje su kod kuće, a mi smo gosti.</p>
 
-      <h2>Šta ponijeti?</h2>
-      
-      <p>Za posjetu prašumi Perućica preporučujemo:</p>
-      <ul>
-        <li>Planinske cipele sa dobrim prijanjanjem</li>
-        <li>Vodootporna jakna (kiša je česta)</li>
-        <li>Ruksak sa vodom i hranom</li>
-        <li>Krema za sunce i naočale</li>
-        <li>Fotoaparat (prašuma je prekrasna za fotografisanje)</li>
-        <li>Binokular (za posmatranje ptica i životinja)</li>
-      </ul>
+      <h2>Kada ići u Perućicu</h2>
 
-      <h2>Pravila i zaštita</h2>
-      
-      <p>Prašuma Perućica je zaštićeno područje, što znači da postoje posebna pravila:</p>
-      
-      <h3>Šta je dozvoljeno</h3>
-      <ul>
-        <li>Šetnja po označenim stazama</li>
-        <li>Fotografisanje</li>
-        <li>Posmatranje prirode</li>
-        <li>Organizovane ture sa vodičem</li>
-      </ul>
+      <p>Od maja do oktobra. Ljeto je idealno, vegetacija je bujna, a vodopad ima punu snagu. Poslije kiše Skakavac je posebno moćan, ali staza je tada klizavija.</p>
 
-      <h3>Šta nije dozvoljeno</h3>
-      <ul>
-        <li>Skretanje sa označenih staza</li>
-        <li>Branje biljaka ili uzimanje bilo čega iz prirode</li>
-        <li>Paljenje vatre</li>
-        <li>Ostavljanje smeća</li>
-        <li>Bučno ponašanje koje može uznemiriti životinje</li>
-        <li>Kampovanje van određenih mjesta</li>
-      </ul>
+      <h2>Šta ponijeti</h2>
 
-      <h2>Edukativni sadržaj</h2>
-      
-      <p>Prašuma Perućica je odlično mjesto za učenje o prirodi i ekosistemima. Naše organizovane ture uključuju edukativni sadržaj gdje možete naučiti:</p>
-      <ul>
-        <li>O različitim vrstama drveća i biljaka</li>
-        <li>O životinjama koje žive u prašumi</li>
-        <li>O važnosti prašuma za ekosistem</li>
-        <li>O zaštiti prirode</li>
-      </ul>
+      <p>Planinarske cipele sa dobrim đonom, jer su staze vlažne i strme. Kišnu jaknu, jer je u prašumi vlažno. Ruksak sa vodom i hranom za cijeli dan. I fotoaparat, jer Perućicu je teško opisati, a lakše pokazati.</p>
 
-      <h2>Fotografisanje</h2>
-      
-      <p>Prašuma Perućica je raj za fotografe. Najbolje fotografije možete napraviti:</p>
-      <ul>
-        <li>Ujutro, kada je svjetlost najbolja</li>
-        <li>Uveče, za spektakularne zalaske sunca</li>
-        <li>Poslije kiše, kada je priroda najživlja</li>
-        <li>Zimi, kada snijeg čini sve magičnim</li>
-      </ul>
+      <h2>Organizovane ture u Perućicu</h2>
 
-      <h2>Organizovane ture</h2>
-      
-      <p>Ako želite iskusiti prašumu Perućica sa iskusnim vodičem i edukativnim sadržajem, naše ture su idealan izbor. Naša <a href="/ture/prasuma-perucica-vodopad-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">jednodnevna tura kroz prašumu Perućica</a> uključuje:</p>
-      <ul>
-        <li>Iskusnog vodiča sa licencom</li>
-        <li>Edukativni sadržaj o prašumi</li>
-        <li>Posjetu vodopadu Skakavac</li>
-        <li>Transfer iz Foče</li>
-        <li>Ručak u prirodi</li>
-      </ul>
-
-      <h2>Zaključak</h2>
-      
-      <p>Prašuma Perućica je jedno od najvažnijih prirodnih spomenika u Bosni i Hercegovini i mjesto koje svaki ljubitelj prirode mora posjetiti. Njena netaknuta priroda, bogat biodiverzitet i spektakularni vidici čine je idealnom destinacijom za avanturiste svih nivoa.</p>
-
-      <p>Ako želite iskusiti prašumu Perućica sa profesionalnim vodičem i edukativnim sadržajem, pogledajte naše <a href="/ture/prasuma-perucica-vodopad-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">ture kroz prašumu Perućica</a> ili kontaktirajte nas za više informacija.</p>
+      <p><a href="/ture/prasuma-perucica-vodopad-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">Prašuma Perućica i vodopad Skakavac</a> je jednodnevna tura iz Foče sa licenciranim vodičem. Ako želiš i adrenalin, <a href="/ture/hrcavka-perucica-kanjoning-prasuma-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">Hrčavka kanjoning sa Perućicom</a> traje tri dana. U istom parku su i <a href="/vodici/trnovacko-jezero-vodic" class="text-emerald-400 hover:text-emerald-300 underline">Trnovačko jezero</a> i <a href="/vodici/uspon-na-maglic-savjeti" class="text-emerald-400 hover:text-emerald-300 underline">Maglić</a>, pa ih mnogi spoje u istom dolasku.</p>
     `,
-    author: "Marko Petrović",
-    date: "2026-01-28",
+    faqs: [
+      {
+        q: "Može li se u Perućicu bez vodiča?",
+        a: "Ne. Perućica je strogi rezervat i u unutrašnjost prašume ulazi se samo uz licenciranog vodiča.",
+      },
+      {
+        q: "Koliko traje obilazak Perućice?",
+        a: "Oko 5 sati, sa spustom do vodopada Skakavac i povratkom.",
+      },
+      {
+        q: "Koliko je visok vodopad Skakavac?",
+        a: "75 metara slobodnog pada.",
+      },
+      {
+        q: "Da li je staza teška?",
+        a: "Spust prema vodopadu je strm i zna biti klizav, pa treba normalna kondicija i dobre cipele. Tehnički nije zahtjevna.",
+      },
+      {
+        q: "Kada je najbolje vrijeme za posjetu?",
+        a: "Od maja do oktobra. Ljeti je vegetacija najbujnija, a poslije kiše vodopad je najjači.",
+      },
+    ],
+    author: "Petar Kostić",
+    date: "2026-12-15",
     image: "/images/tours/blog/skakavac.webp",
-    imageAlt: "Prašuma Perućica i vodopad Skakavac – šta treba znati prije obilaska",
-    tags: ["Prašuma Perućica", "NP Sutjeska", "priroda", "biodiverzitet"],
+    imageAlt: "Vodopad Skakavac u prašumi Perućici, NP Sutjeska",
+    coverImage: "/images/tours/blog/skakavac.webp",
+    coverAlt: "Vodopad Skakavac u prašumi Perućici, NP Sutjeska",
+    ogImage: "/images/og/og-perucica.jpg",
+    tags: ["Prašuma Perućica", "vodopad Skakavac", "NP Sutjeska", "priroda"],
   },
   {
     id: "6",
@@ -732,7 +697,7 @@ export const blogPosts: BlogPost[] = [
     content: `
       <h1>Vodopad Skakavac u Perućici: šta treba znati prije ture</h1>
       
-      <p>Vodopad Skakavac je jedan od najimpresivnijih vodopada u Bosni i Hercegovini. Sa visinom od 75 metara, smješten je u <a href="/perucica" class="text-emerald-400 hover:text-emerald-300 underline">prašumi Perućici</a>, unutar Nacionalnog parka Sutjeska. Ovaj vodič će vam pomoći da se pripremite za posjetu i uživate u ovom spektakularnom prirodnom fenomenu.</p>
+      <p>Vodopad Skakavac je jedan od najimpresivnijih vodopada u Bosni i Hercegovini. Sa visinom od 75 metara, smješten je u <a href="/vodici/prasuma-perucica-sta-treba-znati" class="text-emerald-400 hover:text-emerald-300 underline">prašumi Perućici</a>, unutar Nacionalnog parka Sutjeska. Ovaj vodič će vam pomoći da se pripremite za posjetu i uživate u ovom spektakularnom prirodnom fenomenu.</p>
 
       <h2>Gdje se nalazi Skakavac?</h2>
       
@@ -797,56 +762,6 @@ export const blogPosts: BlogPost[] = [
     image: "/images/tours/blog/prvi-maj-blog.webp",
     imageAlt: "Prvomajska avantura – utisci",
     tags: ["Prvomajska", "Tjentište", "recap", "avantura"],
-  },
-  {
-    id: "8",
-    title: "Zašto je Sutjeska najbolja destinacija u Bosni i Hercegovini",
-    slug: "zasto-je-sutjeska-najbolja-destinacija",
-    excerpt:
-      "Svako ko dođe u Sutjesku kaže isto: trebam ovdje sedam dana. Zašto je Nacionalni park Sutjeska jedinstven i zašto stranci to znaju bolje od nas.",
-    metadataTitle: "Zašto je Sutjeska najbolja destinacija u BiH | Udahni Avanturu",
-    metadataDescription:
-      "Prašuma Perućica, Maglić, Trnovačko jezero, Via Dinarica i najveći bazen na Balkanu — otkrijte zašto je Sutjeska jedinstven nacionalni park.",
-    content: `
-    <h2>Najstariji nacionalni park u BiH — i još uvijek neotkriven</h2>
-    <p>Sutjeska je proglašena nacionalnim parkom 1962. godine. Više od 60 godina zaštićena priroda, netaknuta šuma, rijeke koje se mogu piti direktno iz korita. I još uvijek — malo naših ljudi zna šta se tamo krije.</p>
-    <p>Stranci to znaju bolje. Avanturisti iz cijele Evrope, planinari koji hodaju Via Dinaricu kroz sedam država, parovi koji traže nešto što nije Dubrovnik ni Sarajevo. Dolaze u Sutjesku i ostaju bez teksta. Odmah prepoznaju vrijednost — bez priče, bez uvoda. Samo stanu, pogledaju i ućute.</p>
-    <p>Naši ljudi? Mnogi iz Foče nikad nisu bili na Magliću. A pred nosom im je.</p>
-
-    <h2>Maglić gleda u Volujak</h2>
-    <p>Maglić je najviši vrh Bosne i Hercegovine — 2.386 metara. Ali nije samo broj. Sa Maglića se vidi Volujak — drugi najviši vrh u BiH. Dvije planine koje se gledaju jedna u drugu kao da razgovaraju. Između njih — prostranstva Sutjeske, kanjon, prašuma, rijeka.</p>
-    <p>Kada izvedeš grupu na taj pogled — nema pitanja, nema priče. Svi stoje i gledaju. To je Sutjeska.</p>
-
-    <h2>Prašuma Perućica — jedina u Evropi</h2>
-    <p>Perućica nije šuma. Perućica je živi muzej koji nitko nije gradio. Jedna od dvije preostale prašume u Evropi, gdje stabla rastu i padaju po vlastitim zakonima već hiljadama godina. Neka stabla imaju više od 300 godina. Neka su pala prije vijekova i još uvijek leže, obrasla mahovinom, vraćajući se polako u zemlju.</p>
-    <p>I usred te tišine — Skakavac. Vodopad visok 75 metara koji čuješ prije nego ga vidiš.</p>
-    <p>Na jednom izvoru u prašumi žive tri poskoka već više od deset godina. Uvijek su tu. Zovemo ih čuvari prašume Perućice.</p>
-
-    <h2>Najveći otvoreni bazen na Balkanu</h2>
-    <p>Na Tjentištu, u srcu nacionalnog parka, nalazi se najveći otvoreni bazen na Balkanu. Puni se direktno vodom iz rijeke Sutjeske — hladnom, providnom, planinom mirisnom. Djeca se kupaju, odrasli odmaraju, a okolo — NP Sutjeska.</p>
-    <p>Nigdje drugdje na Balkanu ne možeš plivati u bazenu koji se puni vodom iz planinskog kanjona.</p>
-
-    <h2>Historija koja se osjeća</h2>
-    <p>Tjentište nije samo priroda. Dolina heroja i Spomenik Bitke na Sutjesci nose u sebi 1943. godinu — jednu od najdramatičnijih epizoda Drugog svjetskog rata na ovim prostorima. Stranci dolaze znajući historiju, pitaju, istražuju, fotografišu. Poštuju ono što vide.</p>
-    <p>Sutjeska nije samo planina. Ona je priča o prirodi i ljudima, o otporu i ljepoti, o tome šta znači živjeti u ovom prostoru.</p>
-
-    <h2>Via Dinarica — Sutjeska na mapi svijeta</h2>
-    <p>Kroz Sutjesku prolazi Via Dinarica — planinska ruta koja spaja Alpe sa Dinaridima kroz sedam država. Planinari iz Njemačke, Austrije, Holandije, Skandinavije — hodaju kroz Sutjesku i pišu o njoj. Ona je već na mapi ozbiljnih avanturista.</p>
-    <p>Mi ih srećemo na stazama. I uvijek kažu isto: ovo je jedan od najljepših dijelova cijele rute.</p>
-
-    <h2>Sedam dana nije previše</h2>
-    <p>Svaki dio Sutjeske ima svoju draž. Maglić i Trnovačko jezero — jedno iskustvo. Perućica i Skakavac — potpuno drugo. Zelengora sa devet jezera — treće. Kanjon Sutjeske — četvrto. Kanjoning Hrčavke — peto.</p>
-    <p>Ne možeš to sve doživjeti za vikend. I to je možda najveći kompliment koji jedna destinacija može dobiti — da ti treba sedam dana, a imaš samo dva.</p>
-    <p>Sutjeska te neće požuriti. Ona čeka. I uvijek ima više da pokaže.</p>
-    <p>Pogledaj naše <a href="/ture/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">ture u NP Sutjeska</a> i uvjeri se sam.</p>
-  `,
-    author: "Petar & Nevena",
-    date: "2026-03-23",
-    image: "/images/tours/blog/blog-sutjeska.png",
-    imageAlt: "Nacionalni park Sutjeska – priroda i pogledi",
-    coverImage: "/images/tours/blog/blog-sutjeska.png",
-    coverAlt: "Zašto je Sutjeska najbolja destinacija u BiH",
-    tags: ["NP Sutjeska", "Maglić", "Perućica", "Via Dinarica", "BiH"],
   },
   {
     id: "9",
@@ -970,10 +885,10 @@ export const blogPosts: BlogPost[] = [
   {
     id: "11",
     slug: "zelengora-vodic-planina-bih",
-    title: "Zelengora — kompletan vodič kroz najljepšu planinu bivše Jugoslavije",
-    metadataTitle: "Zelengora — vodič, jezera, Bregoč i ture | Udahni Avanturu",
+    title: "Zelengora: jezera, staze i vidikovci – kompletan vodič (2027)",
+    metadataTitle: "Zelengora: jezera, staze i vidikovci – kompletan vodič (2027)",
     metadataDescription:
-      "Sve što trebaš znati o Zelengori — jezera, Bregoč uspon, Borić vidikovac, katuni, Titova vila i kako doći. Organizovane ture iz Foče od 70€.",
+      "Zelengora od A do Š: devet jezera, uspon na Bregoč, vidikovac Borić, jeep safari, katuni i kako doći. Savjeti vodiča i ture iz Foče.",
     excerpt:
       "Zelengora nije planina u uobičajenom smislu. Nema špicastih vrhova ni ledenih litica. Ima nešto drugačije — prostrane pašnjake zelene kao baršun, devet planinskih jezera i tišinu koja te uvlači polako, bez nasilja.",
     content: `
@@ -988,6 +903,15 @@ export const blogPosts: BlogPost[] = [
 <p>Sa jedne strane planine, dostupne makadamskim putem (loš put, preporučujemo terensko vozilo), nalaze se: <strong>Orlovačko jezero, Kotlaničko jezero, Štirinsko jezero i Jugovo jezero</strong>. Do njih se dolazi iz pravca Kalinovika ili preko Tjentišta pa Čemerna. Orlovačko je "proglašeno" najljepšim jezerom Zelengore — uglavnom zato što je najdostupnije i najviše fotografisano. Mi se s tim ne bismo složili.</p>
 
 <p>Sa druge strane planine, iz pravca Tjentišta, nalaze se <strong>Donje i Gornje Bare</strong> — dva jezera do kojih se dolazi sat vremena po lošem putu iz Tjentišta, isključivo terenskim vozilima. Ili pješice — što je prelijepa staza kroz šumu gdje smo vidjeli divokoze kako trče pored nas.</p>
+
+<h2>Tri cjeline Zelengore</h2>
+<p>Zelengora nije jedna ruta. Ima tri različite cjeline i svaka ima svoju priču. Jezera su Orlovačko, Štirinsko, Kotlaničko, Bijelo, Crno, Kladopoljsko, Borlovačko, Donje bare i Gornje bare, i svako ima svoju boju i svoje okruženje.</p>
+
+<p><strong>Prva cjelina: Borić, Donje i Gornje bare, Uglješin vrh.</strong> Sa vidikovca Borić vidi se kanjon Sutjeske, a Maglić ti je pred čelom. U dubini kanjona ispod Borića leži prašuma Perućica. Odmah su tu Donje i Gornje bare, a u blizini Uglješin vrh.</p>
+
+<p><strong>Druga cjelina: Bregoč i najpoznatija jezera.</strong> Bregoč, najviši vrh Zelengore, i jezera Orlovačko, Kotlaničko, Štirinsko i Borlovačko. Ovo je dio koji većina ljudi zna sa fotografija.</p>
+
+<p><strong>Treća cjelina: Pašina poljana, Crno i Bijelo jezero.</strong> Mirniji i udaljeniji dio, za one koji žele tišinu daleko od glavnih ruta. Tu se može jahati konj i obići Crno i Bijelo jezero.</p>
 
 <h2>Bregoč — uspon koji nije strašan</h2>
 <p>Bregoč je najviši vrh Zelengore na 2.015 metara. Zvuči zastrašujuće — nije. Uspon traje nekih sat i četrdeset minuta laganog hoda i tehnički nije zahtjevan. Sa vrha se vidi sve: Maglić, Volujak, Jahorina, Treskavica, u daljini se nazire pravac prema Jadranskom moru.</p>
@@ -1016,6 +940,15 @@ export const blogPosts: BlogPost[] = [
 <h2>Čemerno — gdje se susreću dva mora</h2>
 <p>Na prevoju Čemerno, koji presijecate na putu prema Zelengori, nalazi se jedna od najinteresantnijih geoloških tačaka u regionu. Sa jedne strane prevoja voda teče prema <strong>Jadranskom moru</strong> (u Neretvu). Sa druge strane — prema <strong>Crnom moru</strong> (u Drinu, pa Savu, pa Dunav). Dvije rijeke, dva mora, jedna planinska tačka. Malo koji turistički vodič pominje ovo.</p>
 
+<h2>Jeep safari: zvučnik od kanistera i chill muzika</h2>
+<p>Zelengora se može doživjeti i drugačije, iz džipa bez cerade, sa udobnim sjedištima i zvučnikom ugrađenim u gvozdeni kanister. Kad krene chill muzika kroz planinu, a pred tobom se otvori Kotlaničko jezero i počne Hercegovina, to je osjećaj koji se ne zaboravlja. Dobra opcija za porodice i za sve koji žele vidjeti planinu bez dugog pješačenja.</p>
+
+<h2>Divlje životinje</h2>
+<p>Na Zelengori nisi sam. Divokoze su česte i viđamo ih redovno. Srndaće smo gledali kako trče preko proplanaka. Ovo je dom divljini koja ne zna šta je turista.</p>
+
+<h2>Kampovanje pored jezera</h2>
+<p>Na Zelengori se može kampovati pored jezera. Šator uz vodu, zvijezde iznad i tišina planine, to je Zelengora u punom sjaju. Na našoj trodnevnoj turi kamp, opremu i hranu obezbjeđujemo mi.</p>
+
 <h2>Kako doći na Zelengoru</h2>
 <p>Zelengora je dostupna iz dva pravca:</p>
 
@@ -1040,11 +973,46 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Kampovanje na Zelengori + Jeep safari</strong> (160€) — tri dana uz jezero, uspon na Bregoč i safari kroz planinu. <a href="/ture/kampovanje-zelengora-bregoč-jeep-safari" class="text-emerald-400 hover:text-emerald-300 underline">Pogledaj turu →</a></p>
 `,
     author: "Petar & Nevena",
-    date: "2026-05-10",
+    date: "2026-12-15",
     image: "/images/tours/gallery/vidikovac-zelengora.webp",
     imageAlt: "Vidikovac Zelengora NP Sutjeska",
     coverImage: "/images/tours/gallery/vidikovac-zelengora.webp",
     coverAlt: "Vidikovac Zelengora NP Sutjeska",
+    ogImage: "/images/og/og-zelengora.jpg",
+    images: [
+      { src: "/images/tours/gallery/izlet-na-zelengoru.webp", alt: "Planinari na vidikovcu Zelengore s pogledom na vrhove" },
+      { src: "/images/tours/gallery/gornje-bare.webp", alt: "Zelena dolina i jezerca Gornjih Bara na Zelengori" },
+      { src: "/images/tours/gallery/pogled-boric-zelengora.webp", alt: "Pogled na Maglić sa Zelengore kroz planinske borove" },
+      { src: "/images/tours/gallery/setnja-gornje-bare.webp", alt: "Šetnja pored jezera Gornje Bare na Zelengori" },
+      { src: "/images/tours/gallery/pogled-na-volujak.webp", alt: "Masiv Volujaka viđen sa Zelengore" },
+      { src: "/images/tours/gallery/ugljesin-vrh-zelengora.webp", alt: "Panorama grebena sa Uglješinog vrha na Zelengori" },
+      { src: "/images/tours/gallery/setnja-zelengorom.webp", alt: "Uspon zelenim padinama Zelengore" },
+      { src: "/images/tours/gallery/zelen-gora.webp", alt: "Kampovanje na cvjetnim livadama Zelengore" },
+      { src: "/images/tours/gallery/put-ugljesin-vrh-vidikovac.webp", alt: "Planinar na putu ka Uglješinom vrhu na Zelengori" },
+      { src: "/images/tours/gallery/zelengora-izlet.webp", alt: "Pogled sa vrha Zelengore na okolne planinske grebene" },
+    ],
+    faqs: [
+      {
+        q: "Koliko jezera ima Zelengora?",
+        a: "Devet glacijalnih jezera: Orlovačko, Štirinsko, Kotlaničko, Bijelo, Crno, Kladopoljsko, Borlovačko, Donje bare i Gornje bare.",
+      },
+      {
+        q: "Koliko traje uspon na Bregoč?",
+        a: "Oko sat i četrdeset minuta laganog hoda do vrha. Uspon nije tehnički zahtjevan.",
+      },
+      {
+        q: "Može li se na Zelengoru automobilom?",
+        a: "Do jezera vode loši makadamski putevi. Preporučujemo terensko vozilo, a na našim turama prevoz terencima iz Foče je organizovan.",
+      },
+      {
+        q: "Koja je najlakša tura na Zelengori?",
+        a: "Jeep safari ili tura jezera i vidikovci. Ne traže posebnu kondiciju i dobre su za porodice.",
+      },
+      {
+        q: "Kada je najbolje ići na Zelengoru?",
+        a: "Od juna do oktobra. U avgustu uz stazu rastu divlje borovnice, a u septembru su boje najljepše i ljudi najmanje.",
+      },
+    ],
     tags: ["zelengora", "planinarenje", "jezera", "np sutjeska", "bosna"],
   },
   {
@@ -1063,7 +1031,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Kada počuješ vodopad prije nego ga vidiš</h2>
 
-<p><a href="/perucica" class="text-emerald-400 hover:text-emerald-300 underline">Perućica</a> te ne udari odmah. Ulazi se polako, kroz šumu koja postaje sve gušća, stabla sve viša, svjetlost sve rjeđa. A onda počneš čuti zvuk. Tiho, pa sve glasnije.</p>
+<p><a href="/vodici/prasuma-perucica-sta-treba-znati" class="text-emerald-400 hover:text-emerald-300 underline">Perućica</a> te ne udari odmah. Ulazi se polako, kroz šumu koja postaje sve gušća, stabla sve viša, svjetlost sve rjeđa. A onda počneš čuti zvuk. Tiho, pa sve glasnije.</p>
 
 <p>Alex je bio prvi koji je stao. "Ovo zvuči ludo" — rekao je, još uvijek kroz šumu, prije nego smo izašli na čistinu.</p>
 

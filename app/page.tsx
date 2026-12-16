@@ -258,7 +258,7 @@ export default function Home() {
           </div>
           <p className="text-center text-slate-400 mb-12 max-w-2xl mx-auto">
             Jednodnevne ture po dogovoru - idealne za one koji imaju ograničeno vrijeme ali žele uživati u prirodi. Među njima je i posjeta{" "}
-            <Link href="/perucica" className="text-emerald-400 hover:text-emerald-300 transition">
+            <Link href="/vodici/prasuma-perucica-sta-treba-znati" className="text-emerald-400 hover:text-emerald-300 transition">
               prašumi Perućica
             </Link>{" "}
             i vodopadu Skakavac.

@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { landingHreflang } from "@/lib/slugMap";
+import { landingHreflang, tourPath } from "@/lib/slugMap";
 import WhatsAppTrackedLink from "@/app/components/WhatsAppTrackedLink";
 import { socialMetadata } from "@/lib/seo";
 
 const BASE = "https://www.udahniavanturu.com";
 
 export const metadata: Metadata = {
-  title: "Nacionalni park Sutjeska — Kompletan vodič za posjetioce 2027",
+  title: "Nacionalni park Sutjeska: planinarenje, prašuma i jednodnevne ture (vodič 2027)",
   description:
-    "Sve što trebaš znati o NP Sutjeska — Maglić, Perućica, Trnovačko jezero, Zelengora. Organizovane ture sa licenciranim vodičem. Od 65€.",
+    "NP Sutjeska: Maglić, prašuma Perućica, Trnovačko jezero i Zelengora. Šta vidjeti, kada ići, kako doći i jednodnevne ture iz Foče sa licenciranim vodičem.",
   alternates: {
     canonical: `${BASE}/sutjeska-nacionalni-park`,
     languages: landingHreflang("/sutjeska-nacionalni-park"),
   },
   ...socialMetadata({
-    title: "Nacionalni park Sutjeska — Kompletan vodič za posjetioce 2027",
+    title: "Nacionalni park Sutjeska: planinarenje, prašuma i jednodnevne ture (vodič 2027)",
     description:
-      "Najviši vrh BiH. Najstarija prašuma u Evropi. Najdublji kanjon Evrope, Tara, odmah do. Licencirane ture od 65€.",
+      "Najviši vrh BiH, jedna od posljednjih prašuma u Evropi i kanjon Tare odmah do. Jednodnevne ture iz Foče.",
     path: "/sutjeska-nacionalni-park",
     lang: "sr",
     image: "/images/og/og-sutjeska-np.jpg",
@@ -29,35 +29,35 @@ export const metadata: Metadata = {
 const destinations = [
   {
     name: "Maglić — 2.386 m",
-    slug: "maglic-planina",
+    href: "/vodici/uspon-na-maglic-savjeti",
     image: "/images/tours/gallery/ekipa-ide-na-maglic.webp",
     desc: "Najviši vrh Bosne i Hercegovine. U vedar dan vidi se Jadransko more. Ruta sa Prijevora jedan je od najljepših jednodnevnih uspona na Balkanu — zahtjevna, ali nezaboravna.",
     tag: "Zahtjevno",
   },
   {
     name: "Trnovačko jezero",
-    slug: "trnovacko-jezero",
+    href: "/vodici/trnovacko-jezero-vodic",
     image: "/images/tours/gallery/trnovacko-jezero-najljepsa-slika.webp",
     desc: "Ledeno jezero u obliku srca na 1.517 m, na granici BiH i Crne Gore. Tirkizna voda, potpuna tišina i Miloševa planinska kafana gdje se pivo hladi u bačvi od 100 litara izvorske vode.",
     tag: "Umjereno",
   },
   {
     name: "Prašuma Perućica",
-    slug: "perucica",
+    href: "/vodici/prasuma-perucica-sta-treba-znati",
     image: "/images/tours/gallery/vodopad-skakavac-perucica.webp",
-    desc: "Jedna od samo dvije preostale prašume u Evropi. Drveće starije od 300 godina. Vodopad Skakavac pada 75 metara slobodnog pada. Mjesto koje ljude mijenja — tiho, trajno.",
+    desc: "Jedna od posljednjih prašuma u Evropi. Drveće starije od 300 godina. Vodopad Skakavac pada 75 metara slobodnog pada. Mjesto koje ljude mijenja — tiho, trajno.",
     tag: "Umjereno",
   },
   {
     name: "Planina Zelengora",
-    slug: "zelengora",
+    href: "/vodici/zelengora-vodic-planina-bih",
     image: "/images/tours/gallery/zelengora-jezero.webp",
     desc: "Devet ledenih jezera, otvorene livade i panoramski grebeni. Divlje borovnice u augustu. Titova vila na Donjim Barima. Najpotcenjenija planina u BiH — jer većina ljudi jednostavno ne zna šta je tamo.",
     tag: "Lako do umjereno",
   },
   {
     name: "Kanjon Sutjeske",
-    slug: null,
+    href: null,
     image: "/images/tours/gallery/kanjon-sutjeske-zelengora.webp",
     desc: "Jedan od najdubljih kanjona u Evropi. Rijeka Sutjeska teče kristalno čisto — možeš je piti direktno. Bogata pastrmkom, istorijski značajna iz Drugog svjetskog rata. Nema označenih staza — ovo je prava divljina.",
     tag: "Divlje",
@@ -187,8 +187,8 @@ export default function SutjeskaNacionalniParkPage() {
             Sutjeska je najstariji nacionalni park u Bosni i Hercegovini, osnovan 1962. godine. Pokriva više od 16.000 hektara planina, kanjona, rijeka i šuma u jugoistočnom dijelu zemlje, blizu Foče.
           </p>
           <p className="text-slate-300 leading-8 mb-4">
-            Unutar granica parka: najviši vrh Bosne i Hercegovine (Maglić, 2.386 m), jedna od samo dvije preostale prašume u Evropi (
-            <Link href="/perucica" className="text-emerald-400 hover:underline">
+            Unutar granica parka: najviši vrh Bosne i Hercegovine (Maglić, 2.386 m), jedna od posljednjih prašuma u Evropi (
+            <Link href="/vodici/prasuma-perucica-sta-treba-znati" className="text-emerald-400 hover:underline">
               Perućica
             </Link>
             ), jedan od najdubljih kanjona u Evropi (kanjon Sutjeske) i devet ledenskih jezera na planini Zelengori.
@@ -215,12 +215,32 @@ export default function SutjeskaNacionalniParkPage() {
               <div className="p-5">
                 <h3 className="text-white font-bold text-lg mb-2">{d.name}</h3>
                 <p className="text-slate-400 text-sm leading-relaxed mb-4">{d.desc}</p>
-                {d.slug && (
-                  <Link href={`/${d.slug}`} className="text-emerald-400 text-sm hover:text-emerald-300 transition-colors">
+                {d.href && (
+                  <Link href={d.href} className="text-emerald-400 text-sm hover:text-emerald-300 transition-colors">
                     Pročitaj cijeli vodič →
                   </Link>
                 )}
               </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Više od planina */}
+      <section className="max-w-5xl mx-auto px-4 pb-16">
+        <h2 className="text-3xl font-bold text-white mb-2">Više od planina</h2>
+        <p className="text-slate-400 mb-10">Ono što većina posjetilaca otkrije tek kad stigne.</p>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {[
+            { title: "Rijeka koja se pije", desc: "Sutjeska je providna planinska rijeka boje neba i kamena. Uzvodno nema ničega što bi je zagadilo. Pili smo je stotinu puta." },
+            { title: "Bazen na Tjentištu", desc: "Jedan od najvećih otvorenih bazena na Balkanu, puni se direktno iz Sutjeske. Hladna i providna voda, idealna poslije dana na planini." },
+            { title: "Divlje životinje", desc: "Medvjedi, vukovi, orlovi, divokoze, divlje svinje i srne. Jednom smo vidjeli i risa, a to malo ko doživi." },
+            { title: "Bitka na Sutjesci, 1943.", desc: "Tjentište i Dolina heroja nose jedno od najvažnijih poglavlja Drugog svjetskog rata na ovim prostorima. Monumentalni spomenik i danas stoji." },
+            { title: "Via Dinarica", desc: "Planinska ruta koja kroz sedam država prati Dinaride prolazi pravo kroz Sutjesku. Planinari nam kažu da je ovo jedan od najljepših dijelova cijele rute." },
+          ].map((s) => (
+            <div key={s.title} className="bg-slate-900 rounded-xl p-5 border border-slate-800">
+              <h3 className="text-white font-semibold mb-2">{s.title}</h3>
+              <p className="text-slate-400 text-sm leading-relaxed">{s.desc}</p>
             </div>
           ))}
         </div>
@@ -278,13 +298,13 @@ export default function SutjeskaNacionalniParkPage() {
       {/* Tours */}
       <section className="bg-slate-900/50 border-y border-slate-800">
         <div className="max-w-5xl mx-auto px-4 py-16">
-          <h2 className="text-3xl font-bold text-white mb-2">Naše ture</h2>
+          <h2 className="text-3xl font-bold text-white mb-2">Ture u Sutjesci: jednodnevne i višednevne</h2>
           <p className="text-slate-400 mb-10">Jednodnevni izleti i višednevne avanture. Sve uključuje licenciranog vodiča, off-road prevoz i ulaznice za park.</p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {tours.map((t) => (
               <Link
                 key={t.slug}
-                href={`/ture/${t.slug}`}
+                href={tourPath(t.slug, "sr")}
                 className="flex items-center justify-between bg-slate-900 rounded-xl p-5 border border-slate-800 hover:border-emerald-500/40 transition-colors group"
               >
                 <div>

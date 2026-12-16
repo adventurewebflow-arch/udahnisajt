@@ -233,7 +233,7 @@ export default function HomeEN() {
           </div>
           <p className="text-center text-slate-400 mb-12 max-w-2xl mx-auto">
             Day trips by arrangement &ndash; ideal for those with limited time who still want to enjoy nature. One of them takes you into the{" "}
-            <Link href="/en/perucica-rainforest" className="text-emerald-400 hover:text-emerald-300 transition">
+            <Link href="/en/blog/perucica-rainforest-guide" className="text-emerald-400 hover:text-emerald-300 transition">
               Perućica rainforest
             </Link>{" "}
             and to the Skakavac waterfall.

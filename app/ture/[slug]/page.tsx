@@ -165,7 +165,7 @@ export default async function TourDetailPage({ params }: { params: Promise<{ slu
                 {slug === "prasuma-perucica-vodopad-skakavac" && (
                   <p>
                     Više o samoj destinaciji pročitaj na stranici{" "}
-                    <Link href="/perucica" className="text-emerald-400 hover:underline">
+                    <Link href="/vodici/prasuma-perucica-sta-treba-znati" className="text-emerald-400 hover:underline">
                       prašuma Perućica i vodopad Skakavac
                     </Link>
                     .

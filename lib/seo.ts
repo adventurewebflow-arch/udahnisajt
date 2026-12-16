@@ -6,7 +6,7 @@ const DEFAULT_OG_IMAGE = "/opengraph-image.jpg";
 type OgInput = {
   title: string;
   description: string;
-  path: string;            // npr. "/en/zelengora-lakes"
+  path: string;            // npr. "/en/sutjeska-national-park"
   lang: "sr" | "en";
   image?: string;          // relativna putanja, npr. "/images/tours/zelengora/x.webp"
   imageAlt?: string;

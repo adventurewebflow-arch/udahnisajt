@@ -5,6 +5,7 @@ import { getBlogPostENBySlug, blogPostsEN } from "../../../data/blog-en";
 import BlogPostSchema from "../../../components/BlogPostSchema";
 import InquiryForm from "../../../components/InquiryForm";
 import TourGallery from "../../../components/TourGallery";
+import { GuideTourBoxTop, GuideTourBoxEnd } from "@/app/components/GuideTourBox";
 import Accordion from "../../../components/Accordion";
 import { blogHreflang } from "@/lib/slugMap";
 import type { Metadata } from "next";
@@ -130,6 +131,8 @@ export default async function BlogPostPageEN({ params }: { params: Promise<{ slu
           </p>
         )}
 
+        <GuideTourBoxTop slug={post.slug} lang="en" />
+
         {/* Article content */}
         <article className="ua-article">
           <div
@@ -172,20 +175,7 @@ export default async function BlogPostPageEN({ params }: { params: Promise<{ slu
           </div>
         )}
 
-        {slug === "zelengora-mountain-complete-guide" && (
-          <div className="mt-10 p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/30">
-            <h3 className="text-xl font-bold text-white mb-2">Ready to set foot on Zelengora?</h3>
-            <p className="text-gray-300 mb-5">
-              We run guided Zelengora tours from Foča — summit hikes, mountain lakes and jeep safari, with a licensed guide.
-            </p>
-            <Link
-              href="/en/zelengora-lakes"
-              className="inline-flex items-center px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-white font-medium rounded-lg transition-colors"
-            >
-              Book a Zelengora tour →
-            </Link>
-          </div>
-        )}
+        <GuideTourBoxEnd slug={post.slug} lang="en" />
 
         {/* CTA box */}
         <div className="mt-12 p-8 rounded-2xl bg-gray-900/60 border border-white/10">

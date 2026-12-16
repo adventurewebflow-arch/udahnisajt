@@ -1,10 +1,10 @@
 export type GuideKey = "trnovacko" | "maglic" | "zelengora" | "perucica" | "sutjeska";
 
 export const GUIDES: Record<GuideKey, { sr: { href: string; label: string }; en: { href: string; label: string } }> = {
-  trnovacko: { sr: { href: "/trnovacko-jezero", label: "Vodič: Trnovačko jezero" }, en: { href: "/en/trnovacko-lake", label: "Trnovačko Lake guide" } },
-  maglic:    { sr: { href: "/maglic-planina", label: "Vodič: uspon na Maglić" },  en: { href: "/en/maglic-hike", label: "Maglić hike guide" } },
-  zelengora: { sr: { href: "/zelengora", label: "Vodič: Zelengora" },              en: { href: "/en/zelengora-lakes", label: "Zelengora guide" } },
-  perucica:  { sr: { href: "/perucica", label: "Vodič: prašuma Perućica" },        en: { href: "/en/perucica-rainforest", label: "Perućica rainforest guide" } },
+  trnovacko: { sr: { href: "/vodici/trnovacko-jezero-vodic", label: "Vodič: Trnovačko jezero" }, en: { href: "/en/blog/trnovacko-lake-guide", label: "Trnovačko Lake guide" } },
+  maglic:    { sr: { href: "/vodici/uspon-na-maglic-savjeti", label: "Vodič: uspon na Maglić" },  en: { href: "/en/blog/maglic-hike-guide", label: "Maglić hike guide" } },
+  zelengora: { sr: { href: "/vodici/zelengora-vodic-planina-bih", label: "Vodič: Zelengora" },              en: { href: "/en/blog/zelengora-mountain-complete-guide", label: "Zelengora guide" } },
+  perucica:  { sr: { href: "/vodici/prasuma-perucica-sta-treba-znati", label: "Vodič: prašuma Perućica" },        en: { href: "/en/blog/perucica-rainforest-guide", label: "Perućica rainforest guide" } },
   sutjeska:  { sr: { href: "/sutjeska-nacionalni-park", label: "Vodič: NP Sutjeska" }, en: { href: "/en/sutjeska-national-park", label: "Sutjeska National Park guide" } },
 };
 
