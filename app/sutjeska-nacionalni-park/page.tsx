@@ -67,7 +67,7 @@ const destinations = [
 const tours = [
   { name: "Trnovačko jezero", price: "75 €", duration: "1 dan", slug: "trnovacko-jezero", difficulty: "Umjereno" },
   { name: "Maglić + Trnovačko jezero", price: "95 €", duration: "1 dan", slug: "maglic-trnovacko-jezero", difficulty: "Zahtjevno" },
-  { name: "Perućica + Skakavac", price: "90 €", duration: "1 dan", slug: "prasuma-perucica-vodopad-skakavac", difficulty: "Srednja" },
+  { name: "Perućica + Skakavac", price: "70 €", duration: "1 dan", slug: "prasuma-perucica-vodopad-skakavac", difficulty: "Srednja" },
   { name: "Kanjoning Hrčavka", price: "130 €", duration: "1 dan", slug: "kanjoning-hrcavka", difficulty: "Umjereno" },
   { name: "Zelengora jezera", price: "70 €", duration: "1 dan", slug: "zelengora-jezera-vidikovci", difficulty: "Lako" },
   { name: "Jeep safari Zelengora", price: "70 €", duration: "1 dan", slug: "jeep-safari-zelengora", difficulty: "Lako" },
@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     q: "Koliko košta ulaz u park?",
-    a: "Ulaz u Nacionalni park Sutjeska je 10 € po osobi. Park prirode Piva (kroz koji prolaziš na putu ka Trnovačkom jezeru) je 1 € po osobi za jednodnevnu posjetu. Oboje je uključeno u cijenu naših tura, osim na nedjeljnom izletu iz Sarajeva, gdje se plaća na ulazu.",
+    a: "Ulaz u Nacionalni park Sutjeska je 10 € po osobi. Park prirode Piva (kroz koji prolaziš na putu ka Trnovačkom jezeru) je 1 € po osobi za jednodnevnu posjetu. Oboje je uključeno u cijenu naših tura, osim na nedjeljnom izletu iz Sarajeva, gdje se plaća na ulazu. Za ulazak u Perućicu do vodopada Skakavac taksa je 35 € po osobi, plaća se na ulazu i pokriva i ulaz u park.",
   },
   {
     q: "Ima li mobilnog signala u NP Sutjeska?",
@@ -98,7 +98,7 @@ const faqs = [
   },
   {
     q: "Kakva mi je potrebna kondicija za Maglić?",
-    a: "Maglić zahtijeva dobru fizičku spremu. Nije tehnički uspon, ali je cjelodnevni napor — oko 7–8 sati hoda sa značajnim usponom. Ako nisi u redovnoj fizičkoj aktivnosti, iskreno preporučujemo Trnovačko jezero ili Zelengoru. Radije budemo iskreni nego da se mučiš.",
+    a: "Maglić zahtijeva dobru fizičku spremu. Nije tehnički uspon, ali je cjelodnevni napor — oko 8–9 sati hoda sa značajnim usponom. Ako nisi u redovnoj fizičkoj aktivnosti, iskreno preporučujemo Trnovačko jezero ili Zelengoru. Radije budemo iskreni nego da se mučiš.",
   },
   {
     q: "Koja je najlakša tura u parku?",

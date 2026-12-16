@@ -152,7 +152,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <h2>Trails to the summit</h2>
 
-      <p><strong>From Prijevor (the usual route).</strong> Prijevor sits at around 1,660 metres, an hour's drive from Foča by off-road vehicle. From there the climb to the summit takes 3 to 4 hours. This is not a walk. Maglić has steep sections and rocky ground, and the final stretch to the summit needs care.</p>
+      <p><strong>From Prijevor (the usual route).</strong> Prijevor sits at around 1,660 metres, an hour's drive from Foča by off-road vehicle. From there the climb to the summit takes around 2.5 hours. This is not a walk. Maglić has steep sections and rocky ground, and the final stretch to the summit needs care.</p>
 
       <p><strong>Via Trnovačko Lake.</strong> From Prijevor it is 1.5 to 2 hours to <a href="/en/blog/trnovacko-lake-guide" class="text-emerald-400 hover:text-emerald-300 underline">Trnovačko Lake</a>, then around 2.5 hours from the lake to the summit. This is the finest option if you camp at the lake and go for the summit on the second day.</p>
 
@@ -160,7 +160,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <h2>How hard is the Maglić hike?</h2>
 
-      <p>It depends on how you plan it. If you camp at Trnovačko Lake and climb Maglić on the second day, it is moderately demanding, because you start rested and already at altitude. If you do everything in one day from Foča, it is 7 to 8 hours of walking with a big elevation gain, and the hike becomes demanding.</p>
+      <p>It depends on how you plan it. If you camp at Trnovačko Lake and climb Maglić on the second day, it is moderately demanding, because you start rested and already at altitude. If you do everything in one day, it is a loop of 8 to 9 hours of walking: around 2.5 hours from Prijevor to the summit, 2.5 hours down to Trnovačko Lake and 2 hours from the lake back to Prijevor. Then the hike is demanding.</p>
 
       <p>You do not need technical climbing experience, but you do need good fitness. If you are not physically active on a regular basis, we honestly recommend Trnovačko Lake or Zelengora first. We would rather be honest than see you struggle on the trail.</p>
 
@@ -214,7 +214,7 @@ export const blogPostsEN: BlogPostEN[] = [
       },
       {
         q: "How long does the Maglić hike take?",
-        a: "From Prijevor 3 to 4 hours to the summit. From Trnovačko Lake around 2.5 hours. A full day from Foča is 7 to 8 hours of walking.",
+        a: "From Prijevor around 2.5 hours to the summit. The one-day loop (Prijevor – Maglić – Trnovačko Lake – Prijevor) is 8 to 9 hours of walking.",
       },
       {
         q: "Is the Maglić hike difficult?",
@@ -444,7 +444,9 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <p>Perućica is a strict reserve, and entry into the forest interior is allowed only with a licensed guide. This is not a formality. The trails are not marked everywhere, the descent towards the waterfall is steep and slippery, and there is no mobile signal. The story goes that two Slovenian hikers went in alone and were never found.</p>
 
-      <p>The full visit takes around 5 hours. We start in Foča and drive to the edge of the forest by off-road vehicle through Sutjeska National Park. Park entry is €10 per person and is included in our tour price.</p>
+      <p>From Foča we drive by off-road vehicle through Sutjeska National Park to Dragoš Sedlo, where we leave the vehicle. From there it is around two hours on foot through the heart of Perućica to the waterfall, and the same back. The whole tour from Foča takes 6 to 7 hours.</p>
+
+      <p>The entry fee for Perućica is €35 per person, paid at the entrance. It also covers entry to Sutjeska National Park.</p>
 
       <h2>The guardians of the rainforest</h2>
 
@@ -477,7 +479,11 @@ export const blogPostsEN: BlogPostEN[] = [
       },
       {
         q: "How long does a visit to Perućica take?",
-        a: "Around 5 hours, including the descent to Skakavac waterfall and the way back.",
+        a: "Around 2 hours on foot from Dragoš Sedlo to Skakavac waterfall, and the same back. The whole tour from Foča takes 6 to 7 hours.",
+      },
+      {
+        q: "How much is the entry fee for Perućica?",
+        a: "€35 per person, paid at the entrance. It also covers entry to Sutjeska National Park.",
       },
       {
         q: "How tall is Skakavac waterfall?",
@@ -509,7 +515,7 @@ export const blogPostsEN: BlogPostEN[] = [
     content: `
       <h2>Where is Skakavac Waterfall?</h2>
 
-      <p>Skakavac Waterfall is located within the <a href="/en/blog/perucica-rainforest-guide" class="text-emerald-400 hover:text-emerald-300 underline">Perućica primeval forest</a> — one of the oldest forests in Europe — inside Sutjeska National Park. Access is only possible with a licensed guide, as the forest is strictly protected. The route from the entrance to the waterfall takes around 2–3 hours of easy walking through untouched wilderness.</p>
+      <p>Skakavac Waterfall is located within the <a href="/en/blog/perucica-rainforest-guide" class="text-emerald-400 hover:text-emerald-300 underline">Perućica primeval forest</a> — one of the last primeval forests in Europe — inside Sutjeska National Park. Access is only possible with a licensed guide, as the forest is strictly protected. From Dragoš Sedlo it is around two hours on foot through the heart of Perućica to the waterfall, and the same back. The entry fee is €35 per person, paid at the entrance.</p>
 
       <h2>What to See Along the Way</h2>
 
@@ -530,7 +536,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <h2>Organised Tours</h2>
 
-      <p>Access to Perućica and Skakavac is only possible with a guide. Our <a href="/en/tours/perucica-rainforest-tour" class="text-emerald-400 hover:text-emerald-300 underline">Perućica Rainforest and Skakavac Waterfall day tour</a> includes transfer, a licensed guide, lunch and educational content about the forest. Check available dates and <a href="/en#contact" class="text-emerald-400 hover:text-emerald-300 underline">contact us</a> to book.</p>
+      <p>Access to Perućica and Skakavac is only possible with a guide. Our <a href="/en/tours/perucica-rainforest-tour" class="text-emerald-400 hover:text-emerald-300 underline">Perućica Rainforest and Skakavac Waterfall day tour</a> includes transfer, a licensed guide, a lunch pack and educational content about the forest. The Perućica entry fee (€35) is paid at the entrance. Check available dates and <a href="/en#contact" class="text-emerald-400 hover:text-emerald-300 underline">contact us</a> to book.</p>
     `,
     author: "Petar & Nevena",
     date: "2026-02-12",
@@ -651,7 +657,7 @@ export const blogPostsEN: BlogPostEN[] = [
     <p>Then we descend directly to Trnovačko Lake. A heart-shaped lake, turquoise water, complete silence. At Miloš and Ilija&apos;s place you can have a coffee, a beer or a rakija — in a mountain café at nearly 1,520 metres, where the beer is cooled in a 100-litre barrel of spring water.</p>
     <p>The tour takes a full day. Physically demanding, but the reward matches the effort.</p>
 
-    <h3>Day trip — Perućica Rainforest and Skakavac Waterfall (€90)</h3>
+    <h3>Day trip — Perućica Rainforest and Skakavac Waterfall (€70)</h3>
     <p>If hiking is not your thing, this is the alternative — and it does not disappoint.</p>
     <p>Perućica is one of only two remaining primeval forests in Europe. Trees over 300 years old, a silence you simply cannot find in a city, and at the end — Skakavac. A waterfall falling 75 metres in free fall. Sound, spray, raw power.</p>
     <p>The excursion takes around 5-6 hours. Perfect for those who want nature without a demanding ascent.</p>

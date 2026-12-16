@@ -1309,11 +1309,11 @@ Prevoz organizujemo po dogovoru iz Beograda, Sarajeva, Dubrovnika, Podgorice, Za
     category: "day-trip",
     location: "NP Sutjeska – Prašuma Perućica",
     imagePosition: "center 70%",
-    shortDescription: "Jednodnevna tura kroz najstariju prašumu u Evropi sa posjetom impresivnom vodopadu Skakavac.",
-    aboutTour: "Jedinstvena tura kroz jednu od najstarijih i najvećih prašuma u Evropi. Perućica i vodopad Skakavac nude snažan doživljaj netaknute prirode, guste šume i impresivnog vodopada. Idealna za one koji vole prirodu i žele da istraže jednu od najzanimljivijih destinacija u Bosni i Hercegovini.",
+    shortDescription: "Jednodnevna tura od Dragoš sedla kroz srce prašume Perućice do vodopada Skakavac (75 m), jedne od posljednjih prašuma u Evropi.",
+    aboutTour: "Jedinstvena tura kroz jednu od posljednjih prašuma u Evropi. Perućica i vodopad Skakavac nude snažan doživljaj netaknute prirode, guste šume i impresivnog vodopada. Idealna za one koji vole prirodu i žele da istraže jednu od najzanimljivijih destinacija u Bosni i Hercegovini.",
     duration: "1 dan",
     difficulty: "Srednja",
-    price: "90€ po osobi",
+    price: "70€ po osobi",
     groupSize: "1–20 osoba",
     image: "/images/tours/day-trips/perucica-skakavac.webp",
     images: [
@@ -1328,28 +1328,32 @@ Prevoz organizujemo po dogovoru iz Beograda, Sarajeva, Dubrovnika, Podgorice, Za
     itinerary: [
       {
         dayTitle: "Jednodnevna tura",
-        description: "Polazak je organizovan iz Foče terenskim vozilima, a po želji grupe i sa Tjentišta, u zavisnosti od dogovora i logistike. Vožnja vodi do ulaza u prašumu Perućicu, gdje započinje pješački dio ture.\n\nPješačenje kroz prašumu traje oko dva sata i vodi kroz gustu šumu, uz stare staze, potoke i impresivne prirodne pejzaže. Krećemo se umjerenim tempom, uz više kraćih pauza za odmor, fotografisanje i uživanje u tišini prašume.\n\nDolaskom do vodopada Skakavac pravimo duži odmor. Vrijeme je predviđeno za opuštanje, fotografije i ručak iz lunch paketa, uz pogled na moćan vodopad i prirodu koja ga okružuje.\n\nNakon odmora vraćamo se istom ili dogovorenom stazom, u zavisnosti od uslova na terenu i procjene vodiča. Povratak je planiran u popodnevnim satima, sa osjećajem potpunog boravka u jedinstvenom prirodnom ambijentu."
+        description: "Polazak je organizovan iz Foče terenskim vozilima, a po želji grupe i sa Tjentišta, u zavisnosti od dogovora i logistike. Vozimo se do Dragoš sedla, gdje ostavljamo vozila i gdje započinje pješački dio ture.\n\nPješačenje kroz srce Perućice do vodopada traje oko dva sata i vodi kroz gustu šumu, uz stare staze, potoke i impresivne prirodne pejzaže. Krećemo se umjerenim tempom, uz više kraćih pauza za odmor, fotografisanje i uživanje u tišini prašume.\n\nDolaskom do vodopada Skakavac pravimo duži odmor. Vrijeme je predviđeno za opuštanje, fotografije i ručak iz lunch paketa, uz pogled na moćan vodopad i prirodu koja ga okružuje.\n\nNakon odmora vraćamo se istom ili dogovorenom stazom, u zavisnosti od uslova na terenu i procjene vodiča. Povratak je planiran u popodnevnim satima, sa osjećajem potpunog boravka u jedinstvenom prirodnom ambijentu."
       }
     ],
     includes: [
       "Vodič sa licencom",
       "Transfer iz Foče i povratak",
       "Lunch paket",
-      "Takse",
       "Edukativni sadržaj"
     ],
     excludes: [
+      "Taksa za ulazak u Perućicu 35€ po osobi (plaća se na ulazu, pokriva i ulaz u NP Sutjeska)",
       "Lična oprema",
       "Troškovi van programa"
     ],
     faqs: [
       {
         q: "Šta je posebno u prašumi Perućica?",
-        a: "Perućica je najstarija prašuma u Evropi, sa stablima starijim od 300 godina. Dom je rijetkim vrstama biljaka i životinja. A kruna prašume Perućice je vodopad Skakavac(75m)"
+        a: "Perućica je jedna od posljednjih prašuma u Evropi, sa stablima starijim od 300 godina. Dom je rijetkim vrstama biljaka i životinja. A kruna prašume Perućice je vodopad Skakavac (75 m)."
       },
       {
         q: "Koliko traje šetnja?",
-        a: "Šetnja kroz prašumu traje oko 3-4 sata, uključujući posjetu vodopadu. Ukupno vrijeme ture je oko 6-7 sati."
+        a: "Od Dragoš sedla do vodopada Skakavac oko 2 sata hoda, i isto toliko nazad. Ukupno vrijeme ture iz Foče je oko 6 do 7 sati."
+      },
+      {
+        q: "Koliko košta ulaz u Perućicu?",
+        a: "Taksa je 35€ po osobi i plaća se na ulazu. Pokriva i ulaz u NP Sutjeska."
       }
     ]
   },
@@ -1560,7 +1564,7 @@ Prevoz organizujemo po dogovoru iz Beograda, Sarajeva, Dubrovnika, Podgorice, Za
     category: "day-trip",
     location: "NP Sutjeska / Maglić / Trnovačko jezero",
     shortDescription: "Zahtjevna jednodnevna tura koja kombinuje uspon na najviši vrh BiH sa posjetom prekrasnom Trnovačkom jezeru.",
-    aboutTour: "Ova tura je zahtjevnija planinarska avantura koja spaja snažan uspon i nagradu u vidu boravka na jednom od najljepših planinskih jezera u regionu. Polazimo sa Prijevora, penjemo se prema Magliću, a zatim se spuštamo direktno na Trnovačko jezero. Tura je namijenjena fizički spremnim učesnicima koji žele ozbiljniji planinarski dan.",
+    aboutTour: "Ova tura je zahtjevnija planinarska avantura koja spaja snažan uspon i nagradu u vidu boravka na jednom od najljepših planinskih jezera u regionu. Polazimo sa Prijevora, penjemo se na vrh Maglića, spuštamo se direktno na Trnovačko jezero i kružno se vraćamo na Prijevor. Tura je namijenjena fizički spremnim učesnicima koji žele ozbiljniji planinarski dan.",
     duration: "1 dan",
     difficulty: "Zahtjevna",
     price: "95€ po osobi",
@@ -1588,7 +1592,7 @@ Prevoz organizujemo po dogovoru iz Beograda, Sarajeva, Dubrovnika, Podgorice, Za
     itinerary: [
       {
         dayTitle: "Jednodnevna tura",
-        description: "Polazak je organizovan prema Prijevoru, odakle započinje planinarski uspon. Uspon na Mali Maglić vodi preglednim planinarskim stazama, uz postepen dobitak na visini i kontrolisan tempo kretanja, sa pauzama za odmor i prilagođavanje grupi.\n\nNakon izlaska na vrh Malog Maglića pravimo pauzu za odmor i fotografisanje, uz otvorene poglede na masiv Maglića i okolne planine. Sa vrha nastavljamo spuštanje prema Trnovačkom jezeru, jednim od najatraktivnijih dijelova ture, gdje nas čeka duži boravak, odmor i ručak iz lunch paketa.\n\nVrijeme provedeno uz jezero omogućava opuštanje i uživanje u ambijentu prije povratka istom ili dogovorenom rutom prema Prijevoru. Povratak je planiran u popodnevnim satima, nakon ispunjenog i fizički zahtjevnog dana u planini"
+        description: "Polazak iz Foče prema Prijevoru, odakle počinje kružna tura.\n\n**Prijevor – vrh Maglića (oko 2,5 sata).** Penjemo se kontrolisanim tempom, sa pauzama za odmor i vodu. Zadnji dio prema vrhu je strm i kamenit. Na vrhu, na 2.386 m, pravimo pauzu za fotografije i pogled na Volujak, Bioč, Durmitor i Trnovačko jezero ispod nas.\n\n**Vrh – Trnovačko jezero (oko 2,5 sata).** Spuštamo se direktno na jezero, gdje pravimo duži odmor, ručak iz lunch paketa i pauzu za kafu ili pivo u planinskoj kafani.\n\n**Trnovačko jezero – Prijevor (oko 2 sata).** Vraćamo se do Prijevora, gdje nas čeka prevoz za Foču.\n\nUkupno je 8 do 9 sati hoda, zavisno od grupe."
       }
     ],
     includes: [
@@ -1605,7 +1609,7 @@ Prevoz organizujemo po dogovoru iz Beograda, Sarajeva, Dubrovnika, Podgorice, Za
     faqs: [
       {
         q: "Zašto je ova tura zahtjevna?",
-        a: "Tura kombinuje zahtjevni uspon na Maglić i spust do jezera u jednom danu. Ukupno vrijeme hoda je oko 7 sati. Zahtijeva dobru fizičku kondiciju."
+        a: "Kružna tura Prijevor – Maglić – Trnovačko jezero – Prijevor traje 8 do 9 sati hoda, sa velikom visinskom razlikom i strmim dionicama. Zahtijeva dobru fizičku kondiciju."
       },
       {
         q: "Da li je pogodna za početnike?",

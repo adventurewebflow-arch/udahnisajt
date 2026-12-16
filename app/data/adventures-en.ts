@@ -883,11 +883,11 @@ Every programme is built around the group. Get in touch with the number of peopl
     category: "day-trip",
     location: "Sutjeska NP – Perućica Rainforest",
     imagePosition: "center 70%",
-    shortDescription: "A guided day tour from Foča into Perućica, one of the last primeval forests in Europe, down to the 75-metre Skakavac waterfall. Entry with a licensed guide only.",
-    aboutTour: "Perućica is a strict nature reserve of about 1,400 hectares in Sutjeska National Park, one of the last primeval forests in Europe. It has never been logged. Some beeches, firs and spruces are more than 300 years old and up to 60 metres tall, and fallen giants lie covered in moss where they dropped.\n\nWe drive from Foča by off-road vehicle to the edge of the forest and walk in with a licensed guide, which is the only way into the reserve. The trail leads through the forest to Skakavac, a 75-metre waterfall, and to a point right above its free fall. The descent towards the waterfall is steep and can be slippery, so good boots matter.\n\nPerućica is quiet, wet and green, and it feels like nothing else in Europe. Bears, wolves and chamois live here. We are the guests.",
+    shortDescription: "A guided day tour from Dragoš Sedlo through the heart of Perućica, one of the last primeval forests in Europe, to the 75-metre Skakavac waterfall. Entry with a licensed guide only.",
+    aboutTour: "Perućica is a strict nature reserve of about 1,400 hectares in Sutjeska National Park, one of the last primeval forests in Europe. It has never been logged. Some beeches, firs and spruces are more than 300 years old and up to 60 metres tall, and fallen giants lie covered in moss where they dropped.\n\nWe drive from Foča by off-road vehicle to Dragoš Sedlo, leave the vehicles there and walk in with a licensed guide, which is the only way into the reserve. The trail leads through the heart of the forest to Skakavac, a 75-metre waterfall, and to a point right above its free fall. The descent towards the waterfall is steep and can be slippery, so good boots matter.\n\nPerućica is quiet, wet and green, and it feels like nothing else in Europe. Bears, wolves and chamois live here. We are the guests.",
     duration: "1 day",
     difficulty: "Moderate",
-    price: "90€ per person",
+    price: "70€ per person",
     groupSize: "1–20 people",
     image: "/images/tours/day-trips/perucica-skakavac.webp",
     highlights: [
@@ -899,17 +899,17 @@ Every programme is built around the group. Get in touch with the number of peopl
     itinerary: [
       {
         dayTitle: "Day tour",
-        description: "Departure is organised from Foča by off-road vehicles, or from Tjentište at the group's request, depending on the arrangement and logistics. The drive leads to the entrance of the Perućica rainforest, where the walking part of the tour begins.\n\nThe walk through the rainforest takes around two hours and leads through dense forest, along ancient trails, streams and impressive natural landscapes. We move at a moderate pace, with several short breaks for rest, photography and enjoying the silence of the forest.\n\nOn arriving at Skakavac Waterfall we take a longer rest. Time is set aside for relaxation, photos and lunch from the lunch pack, with views of the powerful waterfall and the nature surrounding it.\n\nAfter the rest we return by the same or an agreed trail, depending on conditions and the guide's assessment. Return is planned for the afternoon, with a sense of complete immersion in a unique natural setting."
+        description: "Departure is organised from Foča by off-road vehicles, or from Tjentište at the group's request, depending on the arrangement and logistics. We drive to Dragoš Sedlo, where we leave the vehicles and the walking part of the tour begins.\n\nThe walk through the heart of Perućica to the waterfall takes around two hours and leads through dense forest, along ancient trails, streams and impressive natural landscapes. We move at a moderate pace, with several short breaks for rest, photography and enjoying the silence of the forest.\n\nOn arriving at Skakavac Waterfall we take a longer rest. Time is set aside for relaxation, photos and lunch from the lunch pack, with views of the powerful waterfall and the nature surrounding it.\n\nAfter the rest we return by the same or an agreed trail, depending on conditions and the guide's assessment. Return is planned for the afternoon, with a sense of complete immersion in a unique natural setting."
       }
     ],
     includes: [
       "Licensed guide",
       "Transfer from Foča and return",
       "Lunch pack",
-      "Entry fees",
       "Educational content"
     ],
     excludes: [
+      "Perućica entry fee, €35 per person (paid at the entrance, also covers Sutjeska NP entry)",
       "Personal equipment",
       "Costs outside the programme"
     ],
@@ -924,7 +924,11 @@ Every programme is built around the group. Get in touch with the number of peopl
       },
       {
         q: "How long does the walk take?",
-        a: "The walk through the forest takes around 3 to 4 hours, including the waterfall. The whole tour from Foča takes around 6 to 7 hours.",
+        a: "Around 2 hours on foot from Dragoš Sedlo to Skakavac waterfall, and the same back. The whole tour from Foča takes 6 to 7 hours.",
+      },
+      {
+        q: "How much is the entry fee?",
+        a: "€35 per person, paid at the entrance. It also covers entry to Sutjeska National Park.",
       },
       {
         q: "Is the trail difficult?",
@@ -1133,7 +1137,7 @@ Every programme is built around the group. Get in touch with the number of peopl
     category: "day-trip",
     location: "Sutjeska NP / Maglić / Trnovačko Lake",
     shortDescription: "A demanding guided day hike from Foča on Maglić, the highest mountain in Bosnia and Herzegovina, with a descent to Trnovačko Lake. For fit hikers who want a serious mountain day.",
-    aboutTour: "Maglić is the highest mountain in Bosnia and Herzegovina, on the border with Montenegro, above Trnovačko Lake and the Perućica rainforest. Its name comes from the fog (magla) that so often wraps the summit, and even on a clear forecast the mountain can surprise you.\n\nWe start early from Foča, drive to Prijevor and climb at a steady pace with breaks, then descend to Trnovačko Lake for a long rest, lunch and a swim if the weather allows. It is a full and physically demanding day of around 7 hours of walking, with steep and rocky sections.\n\nThere is no mobile signal on most of the mountain and the trail is not marked everywhere. That is exactly why you go with a licensed guide who climbs Maglić every season.",
+    aboutTour: "Maglić is the highest mountain in Bosnia and Herzegovina, on the border with Montenegro, above Trnovačko Lake and the Perućica rainforest. Its name comes from the fog (magla) that so often wraps the summit, and even on a clear forecast the mountain can surprise you.\n\nWe start early from Foča, drive to Prijevor and climb to the summit in around 2.5 hours, descend to Trnovačko Lake for a long rest, lunch and a swim if the weather allows, and walk back to Prijevor. It is a full and physically demanding loop of 8 to 9 hours of walking, with steep and rocky sections.\n\nThere is no mobile signal on most of the mountain and the trail is not marked everywhere. That is exactly why you go with a licensed guide who climbs Maglić every season.",
     duration: "1 day",
     difficulty: "Demanding",
     price: "95€ per person",
@@ -1150,7 +1154,7 @@ Every programme is built around the group. Get in touch with the number of peopl
     itinerary: [
       {
         dayTitle: "Day tour",
-        description: "Departure is organised toward Prijevor, from where the mountain ascent begins. The ascent to Mali Maglić follows clear hiking trails, with a gradual gain in elevation and a controlled pace, with breaks for rest and to accommodate the group.\n\nAfter reaching the summit of Mali Maglić we take a break for rest and photography, with open views of the Maglić massif and surrounding mountains. From the summit we continue the descent toward Trnovačko Lake, one of the most spectacular sections of the tour, where we have a longer stay, rest and lunch from the lunch pack.\n\nTime spent beside the lake allows for relaxation and enjoyment of the surroundings before returning by the same or agreed route toward Prijevor. Return is planned for the afternoon, after a full and physically demanding day in the mountains."
+        description: "Departure from Foča towards Prijevor, where the loop begins.\n\n**Prijevor – Maglić summit (around 2.5 hours).** We climb at a steady pace with breaks for rest and water. The last section to the summit is steep and rocky. At the top, 2,386 m, we stop for photos and the view of Volujak, Bioč, Durmitor and Trnovačko Lake below.\n\n**Summit – Trnovačko Lake (around 2.5 hours).** We descend straight to the lake for a long rest, lunch from the lunch pack and a coffee or beer at the mountain café.\n\n**Trnovačko Lake – Prijevor (around 2 hours).** We walk back to Prijevor, where the transport to Foča is waiting.\n\nIn total 8 to 9 hours of walking, depending on the group."
       }
     ],
     includes: [
@@ -1167,7 +1171,7 @@ Every programme is built around the group. Get in touch with the number of peopl
     faqs: [
       {
         q: "Why is this tour demanding?",
-        a: "It combines the ascent and a descent to the lake in a single day: around 7 hours of walking with a big elevation gain and steep, rocky sections. Good fitness is required.",
+        a: "It is a loop of Prijevor – Maglić – Trnovačko Lake – Prijevor in a single day: 8 to 9 hours of walking with a big elevation gain and steep, rocky sections. Good fitness is required.",
       },
       {
         q: "Is it suitable for beginners?",

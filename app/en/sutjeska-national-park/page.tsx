@@ -67,7 +67,7 @@ const destinations = [
 const tours = [
   { name: "Trnovačko Lake", price: "€75", duration: "1 day", slug: "trnovacko-jezero", difficulty: "Moderate" },
   { name: "Maglić + Trnovačko Lake", price: "€95", duration: "1 day", slug: "maglic-trnovacko-jezero", difficulty: "Challenging" },
-  { name: "Perućica + Skakavac", price: "€90", duration: "1 day", slug: "prasuma-perucica-vodopad-skakavac", difficulty: "Moderate" },
+  { name: "Perućica + Skakavac", price: "€70", duration: "1 day", slug: "prasuma-perucica-vodopad-skakavac", difficulty: "Moderate" },
   { name: "Canyoning Hrčavka", price: "€130", duration: "1 day", slug: "kanjoning-hrcavka", difficulty: "Moderate" },
   { name: "Zelengora Lakes", price: "€70", duration: "1 day", slug: "zelengora-jezera-vidikovci", difficulty: "Easy" },
   { name: "Zelengora Jeep Safari", price: "€70", duration: "1 day", slug: "jeep-safari-zelengora", difficulty: "Easy" },
@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     q: "How much does the park entrance cost?",
-    a: "Sutjeska National Park entry is €10 per person. Piva Nature Park (which you pass through on the way to Trnovačko Lake) is €1 per person for a day visit. Both are included in our tour prices, except the Sunday day trip from Sarajevo, where you pay them at the entrance.",
+    a: "Sutjeska National Park entry is €10 per person. Piva Nature Park (which you pass through on the way to Trnovačko Lake) is €1 per person for a day visit. Both are included in our tour prices, except the Sunday day trip from Sarajevo, where you pay them at the entrance. Entry to Perućica down to Skakavac waterfall is €35 per person, paid at the entrance, and also covers the park entry.",
   },
   {
     q: "Is there mobile signal in Sutjeska National Park?",
@@ -98,7 +98,7 @@ const faqs = [
   },
   {
     q: "How fit do I need to be for Maglić?",
-    a: "Maglić requires good physical fitness. It is not a technical climb but it is a full-day effort — around 7–8 hours walking with significant elevation gain. If you are not in regular physical activity, we honestly recommend Trnovačko Lake or Zelengora instead. We would rather be honest than have you struggle.",
+    a: "Maglić requires good physical fitness. It is not a technical climb but it is a full-day effort — around 8–9 hours walking with significant elevation gain. If you are not in regular physical activity, we honestly recommend Trnovačko Lake or Zelengora instead. We would rather be honest than have you struggle.",
   },
   {
     q: "What is the easiest tour in the park?",

@@ -319,7 +319,7 @@ export const blogPosts: BlogPost[] = [
 
       <h2>Staze do vrha</h2>
 
-      <p><strong>Sa Prijevora (najčešća).</strong> Prijevor je na oko 1.660 metara, sat vožnje od Foče terenskim vozilom. Odatle uspon do vrha traje 3 do 4 sata. Ovo nije šetnja. Maglić ima strme dionice i kamenit teren, a zadnji dio prema vrhu traži pažnju.</p>
+      <p><strong>Sa Prijevora (najčešća).</strong> Prijevor je na oko 1.660 metara, sat vožnje od Foče terenskim vozilom. Odatle uspon do vrha traje oko 2,5 sata. Ovo nije šetnja. Maglić ima strme dionice i kamenit teren, a zadnji dio prema vrhu traži pažnju.</p>
 
       <p><strong>Preko Trnovačkog jezera.</strong> Sa Prijevora sat i po do dva do <a href="/vodici/trnovacko-jezero-vodic" class="text-emerald-400 hover:text-emerald-300 underline">Trnovačkog jezera</a>, pa oko 2,5 sata od jezera do vrha. Ovo je najljepša varijanta ako kampuješ na jezeru i vrh napadaš drugi dan.</p>
 
@@ -327,7 +327,7 @@ export const blogPosts: BlogPost[] = [
 
       <h2>Koliko je težak uspon</h2>
 
-      <p>Težina zavisi od toga kako organizuješ posjetu. Ako kampuješ na Trnovačkom jezeru i na Maglić ideš drugi dan, tura je srednje zahtjevna, jer si već na visini i odmoran. Ako sve radiš u jednom danu iz Foče, to je 7 do 8 sati hoda sa velikom visinskom razlikom i tura postaje zahtjevna.</p>
+      <p>Težina zavisi od toga kako organizuješ posjetu. Ako kampuješ na Trnovačkom jezeru i na Maglić ideš drugi dan, tura je srednje zahtjevna, jer si već na visini i odmoran. Ako sve radiš u jednom danu, to je kružna tura od 8 do 9 sati hoda: oko 2,5 sata od Prijevora do vrha, 2,5 sata spusta do Trnovačkog jezera i 2 sata od jezera nazad do Prijevora. Tada je tura zahtjevna.</p>
 
       <p>Ne treba tehničko iskustvo, ali treba dobra kondicija. Ako se ne baviš redovno nekom fizičkom aktivnošću, iskreno ti preporučujemo da prvo odeš na Trnovačko jezero ili Zelengoru. Radije ćemo biti iskreni nego da se mučiš na stazi.</p>
 
@@ -377,7 +377,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "Koliko traje uspon na Maglić?",
-        a: "Sa Prijevora 3 do 4 sata do vrha. Sa Trnovačkog jezera oko 2,5 sata. Cijela tura u jednom danu iz Foče je 7 do 8 sati hoda.",
+        a: "Sa Prijevora oko 2,5 sata do vrha. Kružna tura u jednom danu (Prijevor – Maglić – Trnovačko jezero – Prijevor) je 8 do 9 sati hoda.",
       },
       {
         q: "Da li je uspon na Maglić težak?",
@@ -635,7 +635,9 @@ export const blogPosts: BlogPost[] = [
 
       <p>Perućica je strogi rezervat i ulazak u unutrašnjost prašume dozvoljen je samo uz licenciranog vodiča. To nije formalnost. Staze nisu svuda označene, spust prema vodopadu je strm i klizav, a mreže nema. Priča se da su dva Slovenca ušla sama i da ih nikad nisu pronašli.</p>
 
-      <p>Cijeli obilazak traje oko 5 sati. Polazimo iz Foče, a do ulaza u prašumu idemo terenskim vozilom kroz NP Sutjeska. Ulaz u park košta 10 € po osobi i na našim turama je uključen u cijenu.</p>
+      <p>Iz Foče idemo terenskim vozilom kroz NP Sutjeska do Dragoš sedla, gdje ostavljamo vozilo. Odatle se kroz srce Perućice do vodopada pješači oko dva sata, i isto toliko nazad. Cijela tura iz Foče traje 6 do 7 sati.</p>
+
+      <p>Taksa za ulazak u Perućicu je 35 € po osobi i plaća se na ulazu. Ona pokriva i ulaz u NP Sutjeska.</p>
 
       <h2>Čuvari prašume</h2>
 
@@ -664,7 +666,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "Koliko traje obilazak Perućice?",
-        a: "Oko 5 sati, sa spustom do vodopada Skakavac i povratkom.",
+        a: "Od Dragoš sedla do vodopada Skakavac oko 2 sata hoda, i isto toliko nazad. Cijela tura iz Foče traje 6 do 7 sati.",
+      },
+      {
+        q: "Koliko košta ulaz u Perućicu?",
+        a: "Taksa je 35 € po osobi, plaća se na ulazu i pokriva i ulaz u NP Sutjeska.",
       },
       {
         q: "Koliko je visok vodopad Skakavac?",
@@ -701,7 +707,7 @@ export const blogPosts: BlogPost[] = [
 
       <h2>Gdje se nalazi Skakavac?</h2>
       
-      <p>Vodopad Skakavac se nalazi unutar prašume Perućica, najstarije prašume u Evropi. Pristup je moguć samo uz licenciranog vodiča, jer je prašuma striktno zaštićena. Ruta od ulaza do vodopada traje oko 2–3 sata lagane šetnje kroz netaknutu prirodu.</p>
+      <p>Vodopad Skakavac se nalazi unutar prašume Perućica, jedne od posljednjih prašuma u Evropi. Pristup je moguć samo uz licenciranog vodiča, jer je prašuma striktno zaštićena. Od Dragoš sedla do vodopada pješači se oko dva sata kroz srce Perućice, i isto toliko nazad. Taksa za ulazak je 35 € po osobi i plaća se na ulazu.</p>
 
       <h2>Šta vidjeti na putu?</h2>
       
@@ -722,7 +728,7 @@ export const blogPosts: BlogPost[] = [
 
       <h2>Organizovane ture</h2>
       
-      <p>Pristup Perućici i Skakavcu je moguć samo uz vodiča. Naša <a href="/ture/prasuma-perucica-vodopad-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">jednodnevna tura Prašuma Perućica i vodopad Skakavac</a> uključuje transfer, vodiča, ručak i edukativni sadržaj. Pogledajte datume i <a href="/#kontakt" class="text-emerald-400 hover:text-emerald-300 underline">kontaktirajte nas</a> za rezervaciju.</p>
+      <p>Pristup Perućici i Skakavcu je moguć samo uz vodiča. Naša <a href="/ture/prasuma-perucica-vodopad-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">jednodnevna tura Prašuma Perućica i vodopad Skakavac</a> uključuje transfer, vodiča, lunch paket i edukativni sadržaj. Taksa za Perućicu (35 €) plaća se na ulazu. Pogledajte datume i <a href="/#kontakt" class="text-emerald-400 hover:text-emerald-300 underline">kontaktirajte nas</a> za rezervaciju.</p>
     `,
     author: "Udahni Avanturu",
     date: "2026-02-12",
@@ -844,7 +850,7 @@ export const blogPosts: BlogPost[] = [
     <p>Zatim silazimo direktno na Trnovačko jezero. Jezero u obliku srca, tirkizna voda, tišina. Kod Miloša i Ilije možeš popiti kafu, pivo ili rakiju — u kafani na skoro 1.520 metara, pivo hladi se u buretu od 100 litara na izvorskoj vodi.</p>
     <p>Tura traje cijeli dan. Fizički je zahtjevna ali nagrađujuća.</p>
 
-    <h3>Jednodnevni izlet — Prašuma Perućica i vodopad Skakavac (90€)</h3>
+    <h3>Jednodnevni izlet — Prašuma Perućica i vodopad Skakavac (70€)</h3>
     <p>Ako planinarenje nije tvoja stvar, ovo je alternativa koja ne prašta na impresivnosti.</p>
     <p>Perućica je jedna od dvije preostale prašume u Evropi. Stabla stara 300 godina, tišina kakvu u gradu nikad nisi čuo, i na kraju — Skakavac. Vodopad koji pada 75 metara slobodnog pada. Zvuk, prskanje, moć.</p>
     <p>Izlet traje oko 5-6 sati. Idealno za one koji žele prirodu bez zahtjevnog uspona.</p>
