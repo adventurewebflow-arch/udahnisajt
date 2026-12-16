@@ -327,7 +327,7 @@ export default function SutjeskaNationalParkPage() {
           </div>
           <div className="relative aspect-[3/4] rounded-2xl overflow-hidden">
             <Image
-              src="/images/tours/blog-trnovacko-perucica-rafting/ekipa-prasuma.webp"
+              src="/images/b2b-partner/petar-udahni-avanturu.webp"
               alt="Petar Kostić — licensed guide in Sutjeska National Park"
               fill
               className="object-cover"
