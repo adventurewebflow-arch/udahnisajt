@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { pathHreflang } from "@/lib/slugMap";
 import { socialMetadata } from "@/lib/seo";
@@ -20,7 +21,14 @@ export const metadata: Metadata = {
     canonical: `${BASE}/kalendar-2027`,
     languages: pathHreflang("/kalendar-2027", "/en/calendar-2027"),
   },
-  ...socialMetadata({ title, description, path: "/kalendar-2027", lang: "sr" }),
+  ...socialMetadata({
+    title,
+    description,
+    path: "/kalendar-2027",
+    lang: "sr",
+    image: "/images/og/og-sutjeska-np.jpg",
+    imageAlt: "Planinarka na livadi Zelengore, NP Sutjeska",
+  }),
 };
 
 function priceOf(text: string): string | null {
@@ -71,11 +79,25 @@ export default function Kalendar2027Page() {
   return (
     <main className="min-h-screen bg-slate-950 pt-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(events) }} />
-      <section className="mx-auto max-w-[960px] px-4 py-12 sm:px-6 lg:px-8">
-        <h1 className="mb-3 text-4xl font-bold text-white md:text-5xl">Kalendar sezone 2027</h1>
-        <p className="mb-8 max-w-2xl text-lg text-slate-400">
-          Svi grupni polasci na jednom mjestu. Izaberi termin i klikni „Rezerviši“: otvara se tura sa već izabranim datumom.
-        </p>
+      <section className="relative flex h-[42vh] min-h-[320px] items-end">
+        <Image
+          src="/images/tours/gallery/zelengora-djevojka-u-planini.webp"
+          alt="Planinarka na livadi Zelengore, NP Sutjeska"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[50%_30%]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-slate-950" />
+        <div className="relative z-10 mx-auto w-full max-w-[960px] px-4 pb-10 sm:px-6 lg:px-8">
+          <h1 className="mb-3 text-4xl font-bold text-white md:text-5xl">Kalendar sezone 2027</h1>
+          <p className="max-w-2xl text-lg text-slate-200">
+            Svi grupni polasci na jednom mjestu. Izaberi termin i klikni „Rezerviši“: otvara se tura sa već izabranim datumom.
+          </p>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-[960px] px-4 pb-12 pt-6 sm:px-6 lg:px-8">
 
         <SeasonCalendar entries={entries} lang="sr" />
 
