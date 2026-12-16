@@ -212,7 +212,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Na Prijevoru su katuni, ljetni pastirski stanovi gdje se i danas živi kao prije 300 godina: ovce, konji, kamene kućice, dim iz dimnjaka. I Miloš sa kafom.</p>
 
-      <p>Ulaz u NP Sutjeska košta 10 KM (oko 5 €) po osobi, a dnevna posjeta Parku prirode Piva 1 € po osobi. Na našim turama ulaznice su uključene u cijenu.</p>
+      <p>Ulaz u NP Sutjeska košta 10 € po osobi, a dnevna posjeta Parku prirode Piva 1 € po osobi. Na našim turama ulaznice su uključene u cijenu, osim na <a href="/ture/trnovacko-jezero-iz-sarajeva" class="text-emerald-400 hover:text-emerald-300 underline">nedjeljnom izletu iz Sarajeva</a>, gdje se plaćaju na ulazu.</p>
 
       <h2>Jezero</h2>
 
@@ -277,7 +277,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "Koliko košta ulaz?",
-        a: "NP Sutjeska 10 KM (oko 5 €) po osobi, Park prirode Piva 1 € po osobi za dnevnu posjetu. Na našim turama ulaznice su uključene.",
+        a: "NP Sutjeska 10 € po osobi, Park prirode Piva 1 € po osobi za dnevnu posjetu. Na našim turama ulaznice su uključene, osim na nedjeljnom izletu iz Sarajeva, gdje se plaćaju na ulazu.",
       },
       {
         q: "Koliko traje uspon na Maglić sa jezera?",
@@ -635,7 +635,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Perućica je strogi rezervat i ulazak u unutrašnjost prašume dozvoljen je samo uz licenciranog vodiča. To nije formalnost. Staze nisu svuda označene, spust prema vodopadu je strm i klizav, a mreže nema. Priča se da su dva Slovenca ušla sama i da ih nikad nisu pronašli.</p>
 
-      <p>Cijeli obilazak traje oko 5 sati. Polazimo iz Foče, a do ulaza u prašumu idemo terenskim vozilom kroz NP Sutjeska. Ulaz u park košta 10 KM (oko 5 €) po osobi i na našim turama je uključen u cijenu.</p>
+      <p>Cijeli obilazak traje oko 5 sati. Polazimo iz Foče, a do ulaza u prašumu idemo terenskim vozilom kroz NP Sutjeska. Ulaz u park košta 10 € po osobi i na našim turama je uključen u cijenu.</p>
 
       <h2>Čuvari prašume</h2>
 

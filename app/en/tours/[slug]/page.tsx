@@ -8,7 +8,7 @@ import TourSchema from "../../../components/TourSchema";
 import InquiryForm from "../../../components/InquiryForm";
 import Accordion from "../../../components/Accordion";
 import TourGallery from "../../../components/TourGallery";
-import { tourHreflang } from "@/lib/slugMap";
+import { tourHreflang, tourEnSlug, tourEnSlugs, tourSrSlugFromEn } from "@/lib/slugMap";
 import { GUIDES, TOUR_GUIDES } from "@/lib/destinationGuides";
 import type { Metadata } from "next";
 
@@ -73,7 +73,7 @@ function translateDifficulty(value: string): string {
 
 export async function generateStaticParams() {
   return adventuresEN.map((adventure) => ({
-    slug: adventure.slug,
+    slug: tourEnSlug(adventure.slug),
   }));
 }
 
@@ -83,11 +83,14 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const adventure = getAdventureENBySlug(slug);
+  const adventure = getAdventureENBySlug(tourSrSlugFromEn(slug));
 
   if (!adventure) {
     return { title: "Tour not found" };
   }
+  // Tours with an EN slug use it in the URL; the others keep the route param
+  // as it arrives (slugs with "č" arrive URL-encoded and must stay that way).
+  const urlSlug = tourEnSlugs[adventure.slug] ?? slug;
 
   const seoTitle = adventure.seoTitle ?? `${adventure.title} - Udahni Avanturu`;
   const ogFile = adventure.slug.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -96,13 +99,13 @@ export async function generateMetadata({
     title: seoTitle,
     description: adventure.shortDescription,
     alternates: {
-      canonical: `${BASE}/en/tours/${slug}`,
-      languages: tourHreflang(slug),
+      canonical: `${BASE}/en/tours/${urlSlug}`,
+      languages: tourHreflang(adventure.slug),
     },
     openGraph: {
       title: seoTitle,
       description: adventure.shortDescription,
-      url: `${BASE}/en/tours/${slug}`,
+      url: `${BASE}/en/tours/${urlSlug}`,
       siteName: "Udahni Avanturu",
       type: "website",
       locale: "en_US",
@@ -119,7 +122,7 @@ export async function generateMetadata({
 
 export default async function TourDetailPageEN({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const adventure = getAdventureENBySlug(slug);
+  const adventure = getAdventureENBySlug(tourSrSlugFromEn(slug));
 
   if (!adventure) {
     notFound();
@@ -155,7 +158,7 @@ export default async function TourDetailPageEN({ params }: { params: Promise<{ s
 
   return (
     <main className="min-h-screen pt-20">
-      <TourSchema adventure={adventure} slug={slug} lang="en" />
+      <TourSchema adventure={adventure} slug={tourEnSlugs[adventure.slug] ?? slug} lang="en" />
       <section className="relative h-[55vh] min-h-[360px] lg:h-[65vh] lg:min-h-[500px] flex items-end">
         <div className="absolute inset-0">
           {adventure.image ? (
@@ -212,7 +215,7 @@ export default async function TourDetailPageEN({ params }: { params: Promise<{ s
                   .map((para, i) => (
                     <p key={i}>{para.trim()}</p>
                   ))}
-                {slug === "prasuma-perucica-vodopad-skakavac" && (
+                {adventure.slug === "prasuma-perucica-vodopad-skakavac" && (
                   <p>
                     Read more about the destination on the{" "}
                     <Link href="/en/blog/perucica-rainforest-guide" className="text-emerald-400 hover:underline">

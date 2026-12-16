@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     q: "How much does the park entrance cost?",
-    a: "Sutjeska National Park entry is 10 KM (approximately €5) per person. Piva Nature Park (which you pass through on the way to Trnovačko Lake) is €1 per person for a day visit. Both are included in our tour prices.",
+    a: "Sutjeska National Park entry is €10 per person. Piva Nature Park (which you pass through on the way to Trnovačko Lake) is €1 per person for a day visit. Both are included in our tour prices, except the Sunday day trip from Sarajevo, where you pay them at the entrance.",
   },
   {
     q: "Is there mobile signal in Sutjeska National Park?",

@@ -11,6 +11,7 @@ import {
   spotsLabel,
   bookHref,
 } from "@/lib/seasonCalendar";
+import { tourPath } from "@/lib/slugMap";
 
 const T = {
   sr: {
@@ -137,7 +138,7 @@ export default function SeasonCalendar({ entries, lang }: { entries: CalEntry[];
                       <span className="block whitespace-nowrap text-sm text-slate-400 sm:mt-0.5">{d.small}</span>
                     </div>
                     <div className="min-w-0">
-                      <Link href={lang === "en" ? `/en/tours/${e.slug}` : `/ture/${e.slug}`} className="block text-[17px] font-bold leading-snug text-white hover:text-emerald-300">
+                      <Link href={tourPath(e.slug, lang)} className="block text-[17px] font-bold leading-snug text-white hover:text-emerald-300">
                         {e.title}
                       </Link>
                       <div className="mt-1 flex flex-wrap gap-x-3.5 gap-y-1 text-sm text-slate-400">

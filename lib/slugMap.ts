@@ -6,9 +6,10 @@
  *    prefix swap that 404s when SR and EN slugs differ)
  *  - hreflang generation (alternates.languages) on bilingual pages
  *
- * Tour detail pages intentionally SHARE their slug between SR and EN
- * (/ture/<slug> <-> /en/tours/<slug>), so they are NOT listed here — the
- * navbar prefix fallback handles them correctly.
+ * Tour detail pages share their slug between SR and EN (/ture/<slug> <->
+ * /en/tours/<slug>) unless the tour has an English slug in `tourEnSlugs`
+ * below. The SR slug stays the tour's id everywhere in the data (tour dates,
+ * booking form, calendar); only the public EN URL changes.
  */
 
 import type { Metadata } from "next";
@@ -67,10 +68,36 @@ export const landingPathPairs: PathPair[] = [
  */
 export const enOnlyPaths: string[] = ["/en/partners"];
 
-/** All full-path pairs (blog detail + landings) for lookups by pathname. */
+/**
+ * Tours with an English URL slug. Key = SR slug (the tour's id in app/data),
+ * value = EN slug served at /en/tours/<value>. Tours not listed here use the
+ * SR slug in both languages. The old /en/tours/<sr-slug> URL of every tour
+ * listed here 301-redirects to the EN slug (see next.config.ts).
+ */
+export const tourEnSlugs: Record<string, string> = {
+  "trnovacko-jezero": "trnovacko-lake-day-hike",
+  "maglic-trnovacko-jezero": "maglic-guided-hike",
+  "prasuma-perucica-vodopad-skakavac": "perucica-rainforest-tour",
+  "zelengora-jezera-vidikovci": "zelengora-lakes-day-tour",
+  "trnovacko-jezero-iz-sarajeva": "trnovacko-lake-day-trip-from-sarajevo",
+};
+
+/** EN URL slug of a tour, given its SR slug. */
+export function tourEnSlug(srSlug: string): string {
+  return tourEnSlugs[srSlug] ?? srSlug;
+}
+
+/** SR slug (data id) of a tour, given the slug from an /en/tours/<slug> URL. */
+export function tourSrSlugFromEn(enSlug: string): string {
+  const hit = Object.entries(tourEnSlugs).find(([, en]) => en === enSlug);
+  return hit ? hit[0] : enSlug;
+}
+
+/** All full-path pairs (blog detail + landings + tours with an EN slug). */
 export const pathPairs: PathPair[] = [
   ...blogSlugPairs.map((p) => ({ sr: `/vodici/${p.sr}`, en: `/en/blog/${p.en}` })),
   ...landingPathPairs,
+  ...Object.entries(tourEnSlugs).map(([sr, en]) => ({ sr: `/ture/${sr}`, en: `/en/tours/${en}` })),
 ];
 
 function normalizePath(pathname: string): string {
@@ -161,14 +188,17 @@ export function pathHreflang(srPath: string, enPath: string): LanguageAlternates
 }
 
 /**
- * hreflang alternates for a tour detail page. Tours share their slug between
- * languages: SR /ture/<slug> <-> EN /en/tours/<slug>.
+ * hreflang alternates for a tour detail page, given its SR slug:
+ * SR /ture/<slug> <-> EN /en/tours/<tourEnSlug(slug)>.
  */
 export function tourHreflang(slug: string): LanguageAlternates {
-  return buildAlternates(`/ture/${slug}`, `/en/tours/${slug}`);
+  return buildAlternates(tourPath(slug, "sr"), tourPath(slug, "en"));
 }
 
-/** Public path of a tour detail page. The only place that builds tour URLs. */
+/**
+ * Public path of a tour detail page, given its SR slug (the id used in
+ * app/data). The only place that builds tour URLs.
+ */
 export function tourPath(slug: string, lang: "sr" | "en"): string {
-  return lang === "en" ? `/en/tours/${slug}` : `/ture/${slug}`;
+  return lang === "en" ? `/en/tours/${tourEnSlug(slug)}` : `/ture/${slug}`;
 }

@@ -818,12 +818,12 @@ Every programme is built around the group. Get in touch with the number of peopl
     id: "7",
     slug: "zelengora-jezera-vidikovci",
     title: "Zelengora – Lakes and Viewpoints",
-    seoTitle: "Zelengora Lakes & Viewpoints Day Tour, Sutjeska NP | Udahni Avanturu",
+    seoTitle: "Zelengora Lakes & Viewpoints Day Tour from Foča",
     category: "day-trip",
     location: "Sutjeska NP – Zelengora",
     imagePosition: "center 70%",
-    shortDescription: "A day walk through the most beautiful lakes of Zelengora with stunning viewpoints and photography opportunities.",
-    aboutTour: "This tour is ideal for those who want a lighter day in nature, without major ascents. The focus is on the open spaces of Zelengora, the mountain lakes and viewpoints, with walking, rest and enjoyment of the clean air.",
+    shortDescription: "An easy guided day tour from Foča to the glacial lakes and viewpoints of Zelengora in Sutjeska National Park. No big climbs, suitable for families and all ages.",
+    aboutTour: "Zelengora is the green mountain of Sutjeska National Park, with nine glacial lakes, wide meadows and viewpoints over the Sutjeska canyon. This tour is the gentle way to see it: no big climbs, plenty of time at the water and at the viewpoints.\n\nWe drive from Foča by off-road vehicle onto the mountain and visit Orlovačko Lake, Donje Bare and the viewpoints, with the option of a short walk to Gornje Bare. From the Borić viewpoint you look straight down into the Sutjeska canyon with Maglić in front of you. In August wild blueberries grow along the trails, and chamois are a common sight.\n\nIt is a good choice for families, for older guests and for anyone who wants a day in the mountains without a hard hike.",
     duration: "1 day",
     difficulty: "Easy",
     price: "70€ per person",
@@ -855,24 +855,36 @@ Every programme is built around the group. Get in touch with the number of peopl
     faqs: [
       {
         q: "Is the tour suitable for beginners?",
-        a: "Yes, this tour is easy and suitable for all ages. The terrain is accessible and does not require any special physical fitness."
+        a: "Yes. It is easy and suitable for all ages. The terrain is accessible and needs no special fitness.",
       },
       {
-        q: "Is there the option of ascending to Uglješin vrh?",
-        a: "Yes, absolutely. If the group wants to ascend to Uglješin vrh, this can be arranged and organised."
-      }
-    ]
+        q: "How many lakes does Zelengora have?",
+        a: "Nine glacial lakes. On this tour we visit Orlovačko Lake and Donje Bare, with the option to walk to Gornje Bare.",
+      },
+      {
+        q: "Is there an option to climb Uglješin Vrh?",
+        a: "Yes. If the group wants to climb Uglješin Vrh, we can arrange it on the day.",
+      },
+      {
+        q: "Can we see the Bregoč summit too?",
+        a: "Bregoč, the highest peak of Zelengora, is a separate tour: the Zelengora and Bregoč summit hike.",
+      },
+      {
+        q: "When is the best time to go?",
+        a: "June to October. In August blueberries grow along the trails, and September has the best colours and the fewest people.",
+      },
+    ],
   },
   {
     id: "8",
     slug: "prasuma-perucica-vodopad-skakavac",
     title: "Perućica Rainforest and Skakavac Waterfall",
-    seoTitle: "Perućica Rainforest & Skakavac Waterfall Guided Hike | Udahni Avanturu",
+    seoTitle: "Perućica Rainforest & Skakavac Waterfall Guided Tour",
     category: "day-trip",
     location: "Sutjeska NP – Perućica Rainforest",
     imagePosition: "center 70%",
-    shortDescription: "A day tour through one of the oldest forests in Europe with a visit to the impressive Skakavac Waterfall.",
-    aboutTour: "A unique tour through one of the oldest and largest primeval forests in Europe. Perućica and Skakavac Waterfall offer a powerful experience of untouched nature, dense forest and an impressive waterfall. Ideal for those who love nature and want to explore one of the most fascinating destinations in Bosnia and Herzegovina.",
+    shortDescription: "A guided day tour from Foča into Perućica, one of the last primeval forests in Europe, down to the 75-metre Skakavac waterfall. Entry with a licensed guide only.",
+    aboutTour: "Perućica is a strict nature reserve of about 1,400 hectares in Sutjeska National Park, one of the last primeval forests in Europe. It has never been logged. Some beeches, firs and spruces are more than 300 years old and up to 60 metres tall, and fallen giants lie covered in moss where they dropped.\n\nWe drive from Foča by off-road vehicle to the edge of the forest and walk in with a licensed guide, which is the only way into the reserve. The trail leads through the forest to Skakavac, a 75-metre waterfall, and to a point right above its free fall. The descent towards the waterfall is steep and can be slippery, so good boots matter.\n\nPerućica is quiet, wet and green, and it feels like nothing else in Europe. Bears, wolves and chamois live here. We are the guests.",
     duration: "1 day",
     difficulty: "Moderate",
     price: "90€ per person",
@@ -903,14 +915,26 @@ Every programme is built around the group. Get in touch with the number of peopl
     ],
     faqs: [
       {
+        q: "Can I visit Perućica without a guide?",
+        a: "No. Perućica is a strict nature reserve and the forest interior can only be entered with a licensed guide.",
+      },
+      {
         q: "What makes the Perućica rainforest special?",
-        a: "Perućica is one of the oldest primeval forests in Europe, with trees over 300 years old. It is home to rare species of plants and animals. And the crown of Perućica is Skakavac Waterfall (75m)."
+        a: "It is one of the last primeval forests in Europe, never logged, with trees over 300 years old and up to 60 metres tall. Its crown is the 75-metre Skakavac waterfall.",
       },
       {
         q: "How long does the walk take?",
-        a: "The walk through the rainforest takes around 3–4 hours, including the visit to the waterfall. Total tour time is around 6–7 hours."
-      }
-    ]
+        a: "The walk through the forest takes around 3 to 4 hours, including the waterfall. The whole tour from Foča takes around 6 to 7 hours.",
+      },
+      {
+        q: "Is the trail difficult?",
+        a: "It is not technical, but the descent towards the waterfall is steep and can be slippery. Normal fitness and hiking boots with good grip are enough.",
+      },
+      {
+        q: "When is the best time to visit?",
+        a: "May to October. The forest is lushest in summer and the waterfall is strongest after rain.",
+      },
+    ],
   },
   {
     id: "9",
@@ -969,14 +993,15 @@ Every programme is built around the group. Get in touch with the number of peopl
     id: "10",
     slug: "trnovacko-jezero",
     title: "Trnovačko Lake",
-    seoTitle: "Trnovačko Lake Day Hike – the Heart-Shaped Lake | Udahni Avanturu",
+    seoTitle: "Trnovačko Lake Guided Day Hike from Foča",
     category: "day-trip",
     location: "Trnovačko Lake / Sutjeska NP",
-    shortDescription: "A day tour to one of the most beautiful lakes on the Bosnia–Montenegro border with stunning views and the option to swim.",
-    aboutTour: "Trnovačko Lake is one of the most beautiful mountain lakes in the Balkans, known for its heart shape and setting amid high peaks. This tour is perfect for those who want a combination of hiking and time beside the lake.",
+    shortDescription: "A guided day hike from Foča to Trnovačko Lake, the heart-shaped glacial lake beneath Maglić on the Bosnia–Montenegro border. Easy trail, time to swim, entry fees included.",
+    aboutTour: "Trnovačko Lake lies at 1,517 metres beneath Maglić, the highest peak in Bosnia and Herzegovina. The lake is on the Montenegrin side of the border, but you reach it through Sutjeska National Park in Bosnia, without a border crossing. It is a glacial lake shaped like a heart, surrounded by Maglić, Volujak and Bioč.\n\nWe drive from Foča by off-road vehicle to Prijevor, past the Perućica rainforest viewpoints, and walk 1.5 hours to the lake past shepherd huts that are still lived in every summer. At the lake there is time to swim, rest, have a coffee or a cold beer at the small mountain café, and climb to the viewpoint where the heart shape is clearest.\n\nThis is the relaxed way to see Trnovačko: no summit, no rush, a day on the mountain that anyone with normal fitness can enjoy.",
     duration: "1 day",
     difficulty: "Moderate",
     price: "75€ per person",
+    transport: "Off-road vehicle from Foča and back is included. Staying in Sarajevo? On Sundays in July and August we run a day trip from Sarajevo.",
     groupSize: "1–50 people",
     image: "/images/tours/day-trips/trnovacko-jezero.webp",
     highlights: [
@@ -1007,27 +1032,108 @@ Every programme is built around the group. Get in touch with the number of peopl
     faqs: [
       {
         q: "How long is the walk to the lake?",
-        a: "The walk to Trnovačko Lake takes around 1 hour 30 minutes, depending on the group's fitness. The return takes a similar amount of time."
+        a: "Around 1.5 hours from Prijevor, depending on the group's pace. The return takes about the same. The trail is not technical.",
+      },
+      {
+        q: "Is Trnovačko Lake in Bosnia or Montenegro?",
+        a: "The lake is on the Montenegrin side of the border, in Piva Nature Park. We reach it from Bosnia, through Sutjeska National Park, without a border crossing. Bring your ID card or passport.",
       },
       {
         q: "Can you swim in the lake?",
-        a: "Yes, the water in the lake is clean and refreshing, ideal for a swim during the summer months."
+        a: "Yes. The water is clean and cold even in summer, and in July and August many people swim.",
       },
       {
         q: "Is there somewhere to get a coffee?",
-        a: "Of course — there is a mountain café at Trnovačko Lake where you can have coffee, tea, beer or rakija."
-      }
-    ]
+        a: "Yes, there is a small mountain café at the lake with coffee, tea, beer and rakija.",
+      },
+      {
+        q: "Can I do this trip from Sarajevo?",
+        a: "Yes. On Sundays from late June to late August we run a day trip from Sarajevo with transport included. See the Trnovačko Lake day trip from Sarajevo.",
+      },
+      {
+        q: "Can I also climb Maglić?",
+        a: "This tour stays at the lake. If you want the summit too, take the Maglić and Trnovačko Lake day tour or the three-day camping tour.",
+      },
+    ],
+  },
+  {
+    id: "14",
+    slug: "trnovacko-jezero-iz-sarajeva",
+    title: "Trnovačko Lake Day Trip from Sarajevo",
+    seoTitle: "Trnovačko Lake Day Trip from Sarajevo – Sunday Departures with a Guide",
+    category: "day-trip",
+    location: "Sarajevo / Sutjeska NP / Trnovačko Lake",
+    imagePosition: "center 60%",
+    shortDescription: "A Sunday day trip from Sarajevo to Trnovačko Lake: transport through the Bistrica canyon and Sutjeska National Park, a stop at the Perućica rainforest viewpoint and a guided hike to the lake beneath Maglić.",
+    aboutTour: "This trip is for anyone staying in Sarajevo who wants one real day in the mountains without arranging transport or finding the trail. On Sundays at 06:30 we leave Sarajevo, drive through the Bistrica canyon towards Tjentište and Prijevor, and stop at the Perućica rainforest viewpoint on the way.\n\nFrom Prijevor a licensed guide leads the group to Trnovačko Lake, 1.5 to 2 hours of easy walking. At the lake there is time to swim, rest, have a coffee at the small mountain café and climb to the viewpoint where you see the heart shape of the lake. If you also want to summit Maglić, the highest peak in Bosnia and Herzegovina, you can hire a summit guide. The more people join, the lower the price per person.\n\nWe are back in Sarajevo around 21:00–22:00. If you have your own car, you can join us in Foča for €50.",
+    duration: "1 day",
+    difficulty: "Moderate",
+    price: "85€ per person",
+    groupSize: "5–15 people",
+    transport: "Transport from Sarajevo and back is included in the €85. With your own car to Foča: €50 per person.",
+    meetingPoint: "Sarajevo at 06:30. The exact address, and the meeting point and time in Foča for those with their own car, are shared in the participants' WhatsApp group.",
+    image: "/images/sezona2026/grupa-planinara-trnovacko-jezero-jutro.webp",
+    imageAlt: "Group of hikers at Trnovačko Lake on a Sunday day trip from Sarajevo",
+    highlights: [
+      "Transport from Sarajevo and back",
+      "Bistrica canyon and Sutjeska NP",
+      "Perućica rainforest viewpoint",
+      "Licensed guide to Trnovačko Lake",
+      "Swimming and a mountain café at the lake",
+      "Optional Maglić summit with a guide",
+    ],
+    itinerary: [
+      {
+        dayTitle: "Sunday: Sarajevo – Trnovačko Lake – Sarajevo",
+        description: "**06:30** departure from Sarajevo. We drive through the Bistrica canyon towards Tjentište. Those with their own car join the group in Foča.\n\nOn the way we stop at the **Perućica rainforest viewpoint**, one of the last primeval forests in Europe, then continue through Sutjeska National Park to **Prijevor**.\n\nFrom Prijevor we hike with the guide to **Trnovačko Lake**, 1.5 to 2 hours of easy walking past shepherd huts and mountain meadows. At the lake there is time to swim, rest, have a coffee at the mountain café and walk up to the viewpoint where you see the heart shape of the lake.\n\nIf you want to summit **Maglić** (2,386 m), you can hire a summit guide. The guide's fee is shared by everyone who goes.\n\nWe return the same way to Prijevor and drive back. Arrival in Sarajevo around **21:00–22:00**.",
+      },
+    ],
+    includes: [
+      "Transport Sarajevo – Prijevor – Sarajevo",
+      "Licensed guide from Prijevor to Trnovačko Lake and back",
+      "Stop at the Perućica rainforest viewpoint",
+    ],
+    excludes: [
+      "Sutjeska National Park entry (€10) and Piva Nature Park entry (€1), paid at the entrance",
+      "Summit guide for Maglić (on request, fee shared by the group)",
+      "Food and drinks (bring a packed lunch; there is a mountain café at the lake)",
+    ],
+    faqs: [
+      {
+        q: "Which days does the trip run?",
+        a: "On Sundays, from late June to late August. All dates are in the 2027 season calendar.",
+      },
+      {
+        q: "What if not enough people sign up?",
+        a: "The trip runs if at least 5 people have signed up by the Friday before. If not, the trip is cancelled and we let you know on Friday.",
+      },
+      {
+        q: "I have my own car. Can I join in Foča?",
+        a: "Yes. With your own transport to Foča the price is €50 per person. We share the address and meeting time in the WhatsApp group.",
+      },
+      {
+        q: "What should I bring?",
+        a: "Your ID card or passport (the lake is on the Montenegrin side of the border), cash for the park entries (€10 + €1), hiking boots, a windproof jacket, water, a packed lunch and swimwear if you want to swim.",
+      },
+      {
+        q: "Can I also climb Maglić?",
+        a: "Yes, with a separate summit guide. The guide's fee is shared by everyone in the group who goes, so the more people join, the lower the price per person. Let us know in advance.",
+      },
+      {
+        q: "How hard is the hike?",
+        a: "From Prijevor to the lake it is about 5 km, 1.5 to 2 hours of easy walking. The trail is not technical and anyone with normal fitness can do it.",
+      },
+    ],
   },
   {
     id: "11",
     slug: "maglic-trnovacko-jezero",
     title: "Maglić and Trnovačko Lake",
-    seoTitle: "Maglić Summit Hike via Trnovačko Lake – Day Tour | Udahni Avanturu",
+    seoTitle: "Guided Maglić Summit Hike – Bosnia's Highest Peak",
     category: "day-trip",
     location: "Sutjeska NP / Maglić / Trnovačko Lake",
-    shortDescription: "A demanding day tour combining an ascent to the highest peak in Bosnia and Herzegovina with a visit to the beautiful Trnovačko Lake.",
-    aboutTour: "This tour is a more demanding hiking adventure that combines a powerful ascent with the reward of spending time at one of the most beautiful mountain lakes in the region. We depart from Prijevor, climb toward Maglić, then descend directly to Trnovačko Lake. The tour is designed for physically fit participants who want a serious mountain day.",
+    shortDescription: "A demanding guided day hike from Foča on Maglić, the highest mountain in Bosnia and Herzegovina, with a descent to Trnovačko Lake. For fit hikers who want a serious mountain day.",
+    aboutTour: "Maglić is the highest mountain in Bosnia and Herzegovina, on the border with Montenegro, above Trnovačko Lake and the Perućica rainforest. Its name comes from the fog (magla) that so often wraps the summit, and even on a clear forecast the mountain can surprise you.\n\nWe start early from Foča, drive to Prijevor and climb at a steady pace with breaks, then descend to Trnovačko Lake for a long rest, lunch and a swim if the weather allows. It is a full and physically demanding day of around 7 hours of walking, with steep and rocky sections.\n\nThere is no mobile signal on most of the mountain and the trail is not marked everywhere. That is exactly why you go with a licensed guide who climbs Maglić every season.",
     duration: "1 day",
     difficulty: "Demanding",
     price: "95€ per person",
@@ -1061,17 +1167,29 @@ Every programme is built around the group. Get in touch with the number of peopl
     faqs: [
       {
         q: "Why is this tour demanding?",
-        a: "The tour combines a demanding ascent to Maglić and a descent to the lake in a single day. Total walking time is around 7 hours. Good physical fitness is required."
+        a: "It combines the ascent and a descent to the lake in a single day: around 7 hours of walking with a big elevation gain and steep, rocky sections. Good fitness is required.",
       },
       {
         q: "Is it suitable for beginners?",
-        a: "No, this tour is not suitable for beginners. We recommend hiking experience and excellent physical fitness."
+        a: "No. We recommend hiking experience and good fitness. If you are not sure, the three-day camping tour at Trnovačko Lake is easier, because you climb rested.",
       },
       {
         q: "When does the tour start?",
-        a: "The tour starts very early (6–7am) so that we have enough time for the ascent, descent and time to enjoy the lake."
-      }
-    ]
+        a: "Very early, between 6 and 7 in the morning, so that we have enough time for the ascent, the descent and the lake. The exact time is shared in the WhatsApp group.",
+      },
+      {
+        q: "How high is Maglić?",
+        a: "2,386 metres. It is the highest peak in Bosnia and Herzegovina.",
+      },
+      {
+        q: "Is there water on the route?",
+        a: "There is a spring at Carev Do, but it can dry up in summer. Bring at least 2 to 3 litres of water.",
+      },
+      {
+        q: "What is the best month for Maglić?",
+        a: "June to October. September usually has the most stable weather and the fewest people.",
+      },
+    ],
   },
   {
     id: "12",

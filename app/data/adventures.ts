@@ -303,7 +303,7 @@ export const adventures: Adventure[] = [
       "Transfer sa Tjentišta i povratak",
       "2 noći",
       "3 obroka",
-      "Sve takseS"
+      "Sve takse"
     ],
     excludes: [
       "Lična oprema",
@@ -1466,13 +1466,92 @@ Prevoz organizujemo po dogovoru iz Beograda, Sarajeva, Dubrovnika, Podgorice, Za
       },
       {
         q: "Može li se kupati u jezeru?",
-        a: "Da, voda u jezeru je čista i topla, idealna za osvježenje tokom ljetnih mjeseci."
+        a: "Da. Voda je čista i hladna i ljeti, ali u julu i avgustu mnogi se kupaju."
       },
       {
         q: "Da li se ima gdje kafa popiti?",
         a: "Naravno, na Trnovačkom jezeru se nalazi planinska kafana gdje možete popiti: kafu, čaj, pivo, rakiju."
       }
     ]
+  },
+  {
+    id: "14",
+    slug: "trnovacko-jezero-iz-sarajeva",
+    title: "Trnovačko jezero iz Sarajeva – nedjeljni izlet",
+    seoTitle: "Izlet iz Sarajeva na Trnovačko jezero – nedjeljom, sa vodičem | Udahni Avanturu",
+    category: "day-trip",
+    location: "Sarajevo / NP Sutjeska / Trnovačko jezero",
+    imagePosition: "center 60%",
+    shortDescription: "Nedjeljni izlet iz Sarajeva na Trnovačko jezero: prevoz kroz kanjon Bistrice i NP Sutjeska, vidikovac prašume Perućice i pješačenje sa licenciranim vodičem do jezera ispod Maglića.",
+    aboutTour: "Ovo je izlet za one koji su u Sarajevu i žele jedan pravi dan na planini, bez organizovanja prevoza i bez traženja staze. Nedjeljom u 06:30 krećemo iz Sarajeva, vozimo se kroz kanjon Bistrice prema Tjentištu i Prijevoru, a usput stajemo na vidikovcu prašume Perućice.\n\nSa Prijevora vodič vodi grupu do Trnovačkog jezera, sat i po do dva sata laganog hoda. Na jezeru ima vremena za kupanje, odmor, malu planinsku kafanu i vidikovac odakle se vidi oblik srca. Ko želi i na Maglić, najviši vrh BiH, može uzeti vodiča za vrh. Što vas ide više, cijena vodiča po osobi je manja.\n\nU Sarajevo se vraćamo oko 21–22h. Ako imaš svoj prevoz, možeš nam se priključiti u Foči za 50€.",
+    duration: "1 dan",
+    difficulty: "Srednja",
+    price: "85€ po osobi",
+    groupSize: "5–15 osoba",
+    transport: "Organizovan prevoz iz Sarajeva (uključen u 85€). Sa svojim prevozom do Foče: 50€ po osobi.",
+    meetingPoint: "Sarajevo u 06:30. Tačnu adresu, kao i mjesto i vrijeme sastanka u Foči za one sa svojim prevozom, šaljemo u WhatsApp grupi učesnika.",
+    image: "/images/sezona2026/grupa-planinara-trnovacko-jezero-jutro.webp",
+    imageAlt: "Grupa planinara na Trnovačkom jezeru, nedjeljni izlet iz Sarajeva",
+    images: [
+      { src: "/images/sezona2026/grupa-planinara-trnovacko-jezero-jutro.webp", alt: "Grupa planinara na Trnovačkom jezeru ujutro", altEn: "Group of hikers at Trnovačko Lake in the morning" },
+      { src: "/images/tours/gallery/trnovacko-jezero-najljepsa-slika.webp", alt: "Trnovačko jezero", altEn: "Trnovačko Lake" },
+      { src: "/images/sezona2026/planinari-na-obali-trnovackog-jezera.webp", alt: "Planinari na obali Trnovačkog jezera", altEn: "Hikers on the shore of Trnovačko Lake" },
+      { src: "/images/tours/gallery/put-na-trnovacko-jezero.webp", alt: "Staza do Trnovačkog jezera", altEn: "Trail to Trnovačko Lake" },
+      { src: "/images/tours/gallery/katuni-trnovacko-jezero.webp", alt: "Katuni na putu do Trnovačkog jezera", altEn: "Shepherd huts on the way to Trnovačko Lake" },
+      { src: "/images/tours/gallery/vidikovac-trnovackojezero.webp", alt: "Vidikovac iznad Trnovačkog jezera", altEn: "Viewpoint above Trnovačko Lake" },
+      { src: "/images/tours/gallery/kupanje-trnovacko-jezero.webp", alt: "Kupanje na Trnovačkom jezeru", altEn: "Swimming in Trnovačko Lake" },
+      { src: "/images/sezona2026/trnovacko-jezero-obala-borovi.webp", alt: "Obala Trnovačkog jezera ispod borova", altEn: "Trnovačko Lake shore under the pines" },
+    ],
+    highlights: [
+      "Prevoz iz Sarajeva i nazad",
+      "Kanjon Bistrice i NP Sutjeska",
+      "Vidikovac prašume Perućice",
+      "Licencirani vodič do Trnovačkog jezera",
+      "Kupanje i planinska kafana na jezeru",
+      "Opcija uspona na Maglić uz vodiča",
+    ],
+    itinerary: [
+      {
+        dayTitle: "Nedjelja: Sarajevo – Trnovačko jezero – Sarajevo",
+        description: "**06:30** polazak iz Sarajeva. Vozimo se kroz kanjon Bistrice prema Tjentištu. Ko ima svoj prevoz, priključuje se grupi u Foči.\n\nUsput stajemo na **vidikovcu prašume Perućice**, jedne od posljednjih prašuma u Evropi, pa nastavljamo kroz NP Sutjeska do **Prijevora**.\n\nSa Prijevora pješačimo sa vodičem do **Trnovačkog jezera**, sat i po do dva sata laganog hoda kroz katune i planinske livade. Na jezeru imamo vremena za kupanje, odmor, kafu u planinskoj kafani i vidikovac odakle se vidi oblik srca.\n\nKo želi na **Maglić** (2.386 m), može uzeti vodiča za vrh. Cijena vodiča se dijeli na sve koji idu.\n\nPovratak istom stazom do Prijevora i vožnja nazad. U Sarajevo stižemo oko **21–22h**.",
+      },
+    ],
+    includes: [
+      "Prevoz Sarajevo – Prijevor – Sarajevo",
+      "Licencirani vodič od Prijevora do Trnovačkog jezera i nazad",
+      "Stajanje na vidikovcu prašume Perućice",
+    ],
+    excludes: [
+      "Ulaz u NP Sutjeska (10€) i Park prirode Piva (1€), plaća se na ulazu",
+      "Vodič za uspon na Maglić (na upit, cijena se dijeli na grupu)",
+      "Hrana i piće (ponesi užinu, na jezeru je planinska kafana)",
+    ],
+    faqs: [
+      {
+        q: "Kojim danima ide izlet?",
+        a: "Nedjeljom, od kraja juna do kraja avgusta. Svi termini su u kalendaru sezone 2027.",
+      },
+      {
+        q: "Šta ako se ne skupi dovoljno ljudi?",
+        a: "Izlet ide ako do petka prije polaska bude najmanje 5 prijavljenih. Ako se ne skupi, izlet se otkazuje i javljamo ti u petak.",
+      },
+      {
+        q: "Imam svoj prevoz. Mogu li se priključiti u Foči?",
+        a: "Možeš. Sa svojim prevozom do Foče cijena je 50€ po osobi. Adresu i vrijeme sastanka šaljemo u WhatsApp grupi.",
+      },
+      {
+        q: "Šta treba ponijeti?",
+        a: "Ličnu kartu ili pasoš (jezero je na crnogorskoj strani granice), novac za ulaz u parkove (10€ + 1€), planinarske cipele, vjetrovku, vodu, užinu i kupaći ako planiraš kupanje.",
+      },
+      {
+        q: "Mogu li se popeti i na Maglić?",
+        a: "Možeš, uz posebnog vodiča za vrh. Cijena vodiča se dijeli na sve iz grupe koji idu na Maglić, pa je po osobi manja što vas ide više. Javi nam unaprijed.",
+      },
+      {
+        q: "Koliko je teško pješačenje?",
+        a: "Od Prijevora do jezera je oko 5 km, sat i po do dva sata laganog hoda. Staza nije tehnički zahtjevna i može je preći svako u normalnoj kondiciji.",
+      },
+    ],
   },
   {
     id: "11",

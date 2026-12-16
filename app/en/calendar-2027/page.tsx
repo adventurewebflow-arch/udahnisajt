@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { pathHreflang } from "@/lib/slugMap";
+import { pathHreflang, tourPath } from "@/lib/slugMap";
 import { socialMetadata } from "@/lib/seo";
 import { getSeasonEntries } from "@/lib/seasonCalendar";
 import SeasonCalendar from "@/app/components/SeasonCalendar";
@@ -70,7 +70,7 @@ export default function Calendar2027Page() {
               price,
               priceCurrency: "EUR",
               availability: "https://schema.org/InStock",
-              url: `${BASE}/en/tours/${entry.slug}`,
+              url: `${BASE}${tourPath(entry.slug, "en")}`,
             }
           : undefined,
       };

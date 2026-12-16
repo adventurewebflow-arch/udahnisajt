@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     q: "Koliko košta ulaz u park?",
-    a: "Ulaz u Nacionalni park Sutjeska je 10 KM (približno 5 €) po osobi. Park prirode Piva (kroz koji prolaziš na putu ka Trnovačkom jezeru) je 1 € po osobi za jednodnevnu posjetu. Oboje je uključeno u cijenu naših tura.",
+    a: "Ulaz u Nacionalni park Sutjeska je 10 € po osobi. Park prirode Piva (kroz koji prolaziš na putu ka Trnovačkom jezeru) je 1 € po osobi za jednodnevnu posjetu. Oboje je uključeno u cijenu naših tura, osim na nedjeljnom izletu iz Sarajeva, gdje se plaća na ulazu.",
   },
   {
     q: "Ima li mobilnog signala u NP Sutjeska?",

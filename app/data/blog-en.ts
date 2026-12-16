@@ -45,7 +45,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <p>Prijevor has katuns, summer shepherd settlements where people still live the way they did 300 years ago: sheep, horses, stone huts, smoke from the chimneys. And Miloš with his coffee.</p>
 
-      <p>Entry to Sutjeska National Park is 10 KM (about €5) per person, and a day visit to Piva Nature Park is €1 per person. Both are included in our tour prices.</p>
+      <p>Entry to Sutjeska National Park is €10 per person, and a day visit to Piva Nature Park is €1 per person. Both are included in our tour prices, except on the <a href="/en/tours/trnovacko-lake-day-trip-from-sarajevo" class="text-emerald-400 hover:text-emerald-300 underline">Sunday day trip from Sarajevo</a>, where you pay them at the entrance.</p>
 
       <h2>The lake</h2>
 
@@ -87,7 +87,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <h2>Guided tours to Trnovačko Lake</h2>
 
-      <p>We run three tours to the lake. The <a href="/en/tours/trnovacko-jezero" class="text-emerald-400 hover:text-emerald-300 underline">day hike</a> is the relaxed one: the lake only, no summit. <a href="/en/tours/maglic-trnovacko-jezero" class="text-emerald-400 hover:text-emerald-300 underline">Maglić and Trnovačko Lake</a> combines the summit and the lake in one harder day. <a href="/en/tours/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">Camping with the Maglić ascent</a> takes three days and includes a camp at the lake and breakfast at a katun. Dates for 2027 are in the <a href="/en/calendar-2027" class="text-emerald-400 hover:text-emerald-300 underline">season calendar</a>.</p>
+      <p>We run three tours to the lake. The <a href="/en/tours/trnovacko-lake-day-hike" class="text-emerald-400 hover:text-emerald-300 underline">day hike</a> is the relaxed one: the lake only, no summit. <a href="/en/tours/maglic-guided-hike" class="text-emerald-400 hover:text-emerald-300 underline">Maglić and Trnovačko Lake</a> combines the summit and the lake in one harder day. <a href="/en/tours/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">Camping with the Maglić ascent</a> takes three days and includes a camp at the lake and breakfast at a katun. Dates for 2027 are in the <a href="/en/calendar-2027" class="text-emerald-400 hover:text-emerald-300 underline">season calendar</a>.</p>
 
       <p>The <a href="/en/blog/perucica-rainforest-guide" class="text-emerald-400 hover:text-emerald-300 underline">Perućica rainforest</a> is in the same area, so many visitors combine both in one trip.</p>
     `,
@@ -110,7 +110,7 @@ export const blogPostsEN: BlogPostEN[] = [
       },
       {
         q: "How much is the entrance fee?",
-        a: "Sutjeska National Park is 10 KM (about €5) per person and Piva Nature Park €1 per person for a day visit. Both are included in our tours.",
+        a: "Sutjeska National Park is €10 per person and Piva Nature Park €1 per person for a day visit. Both are included in our tours, except the Sunday day trip from Sarajevo, where you pay them at the entrance.",
       },
       {
         q: "How long does it take to climb Maglić from the lake?",
@@ -201,7 +201,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <h2>Guided Maglić tours</h2>
 
-      <p><a href="/en/tours/maglic-trnovacko-jezero" class="text-emerald-400 hover:text-emerald-300 underline">Maglić and Trnovačko Lake</a> is a day tour from Foča: summit and lake in one day. <a href="/en/tours/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">Camping at Trnovačko Lake with the Maglić ascent</a> takes three days and is easier, because you climb rested. For more, there is <a href="/en/tours/tura-za-malo-jace-ljude-maglic-trnovacko-rafting" class="text-emerald-400 hover:text-emerald-300 underline">the tour for the stronger ones</a> with Tara rafting. Dates for 2027 are in the <a href="/en/calendar-2027" class="text-emerald-400 hover:text-emerald-300 underline">season calendar</a>.</p>
+      <p><a href="/en/tours/maglic-guided-hike" class="text-emerald-400 hover:text-emerald-300 underline">Maglić and Trnovačko Lake</a> is a day tour from Foča: summit and lake in one day. <a href="/en/tours/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">Camping at Trnovačko Lake with the Maglić ascent</a> takes three days and is easier, because you climb rested. For more, there is <a href="/en/tours/tura-za-malo-jace-ljude-maglic-trnovacko-rafting" class="text-emerald-400 hover:text-emerald-300 underline">the tour for the stronger ones</a> with Tara rafting. Dates for 2027 are in the <a href="/en/calendar-2027" class="text-emerald-400 hover:text-emerald-300 underline">season calendar</a>.</p>
     `,
     faqs: [
       {
@@ -444,7 +444,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <p>Perućica is a strict reserve, and entry into the forest interior is allowed only with a licensed guide. This is not a formality. The trails are not marked everywhere, the descent towards the waterfall is steep and slippery, and there is no mobile signal. The story goes that two Slovenian hikers went in alone and were never found.</p>
 
-      <p>The full visit takes around 5 hours. We start in Foča and drive to the edge of the forest by off-road vehicle through Sutjeska National Park. Park entry is 10 KM (about €5) per person and is included in our tour price.</p>
+      <p>The full visit takes around 5 hours. We start in Foča and drive to the edge of the forest by off-road vehicle through Sutjeska National Park. Park entry is €10 per person and is included in our tour price.</p>
 
       <h2>The guardians of the rainforest</h2>
 
@@ -464,7 +464,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <h2>Guided tours to Perućica</h2>
 
-      <p><a href="/en/tours/prasuma-perucica-vodopad-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">Perućica Rainforest and Skakavac Waterfall</a> is a day tour from Foča with a licensed guide. If you want some adrenaline too, <a href="/en/tours/hrcavka-perucica-kanjoning-prasuma-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">Hrčavka canyoning with Perućica</a> takes three days. <a href="/en/blog/trnovacko-lake-guide" class="text-emerald-400 hover:text-emerald-300 underline">Trnovačko Lake</a> and <a href="/en/blog/maglic-hike-guide" class="text-emerald-400 hover:text-emerald-300 underline">Maglić</a> are in the same park, so many visitors combine them in one trip.</p>
+      <p><a href="/en/tours/perucica-rainforest-tour" class="text-emerald-400 hover:text-emerald-300 underline">Perućica Rainforest and Skakavac Waterfall</a> is a day tour from Foča with a licensed guide. If you want some adrenaline too, <a href="/en/tours/hrcavka-perucica-kanjoning-prasuma-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">Hrčavka canyoning with Perućica</a> takes three days. <a href="/en/blog/trnovacko-lake-guide" class="text-emerald-400 hover:text-emerald-300 underline">Trnovačko Lake</a> and <a href="/en/blog/maglic-hike-guide" class="text-emerald-400 hover:text-emerald-300 underline">Maglić</a> are in the same park, so many visitors combine them in one trip.</p>
     `,
     faqs: [
       {
@@ -530,7 +530,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
       <h2>Organised Tours</h2>
 
-      <p>Access to Perućica and Skakavac is only possible with a guide. Our <a href="/en/tours/prasuma-perucica-vodopad-skakavac" class="text-emerald-400 hover:text-emerald-300 underline">Perućica Rainforest and Skakavac Waterfall day tour</a> includes transfer, a licensed guide, lunch and educational content about the forest. Check available dates and <a href="/en#contact" class="text-emerald-400 hover:text-emerald-300 underline">contact us</a> to book.</p>
+      <p>Access to Perućica and Skakavac is only possible with a guide. Our <a href="/en/tours/perucica-rainforest-tour" class="text-emerald-400 hover:text-emerald-300 underline">Perućica Rainforest and Skakavac Waterfall day tour</a> includes transfer, a licensed guide, lunch and educational content about the forest. Check available dates and <a href="/en#contact" class="text-emerald-400 hover:text-emerald-300 underline">contact us</a> to book.</p>
     `,
     author: "Petar & Nevena",
     date: "2026-02-12",
@@ -773,7 +773,7 @@ export const blogPostsEN: BlogPostEN[] = [
 
 <p><strong>Jeep Safari Zelengora</strong> (€70) — panoramic off-road tour with stops at lakes and viewpoints. Ideal for those who want to see the mountain without long walking. <a href="/en/tours/jeep-safari-zelengora" class="text-emerald-400 hover:text-emerald-300 underline">View tour →</a></p>
 
-<p><strong>Zelengora — Lakes and Viewpoints</strong> (€70) — an easy day walk through Zelengora. Donje Bare, Gornje Bare, Borić viewpoint. <a href="/en/tours/zelengora-jezera-vidikovci" class="text-emerald-400 hover:text-emerald-300 underline">View tour →</a></p>
+<p><strong>Zelengora — Lakes and Viewpoints</strong> (€70) — an easy day walk through Zelengora. Donje Bare, Gornje Bare, Borić viewpoint. <a href="/en/tours/zelengora-lakes-day-tour" class="text-emerald-400 hover:text-emerald-300 underline">View tour →</a></p>
 
 <p><strong>Zelengora — Bregoč Summit</strong> (€70) — for those who want the highest peak. An hour and forty minutes to the summit, panorama in every direction. <a href="/en/tours/zelengora-uspon-bregoč" class="text-emerald-400 hover:text-emerald-300 underline">View tour →</a></p>
 

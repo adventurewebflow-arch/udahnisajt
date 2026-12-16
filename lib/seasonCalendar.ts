@@ -1,6 +1,7 @@
 import { tourDates, isUpcoming, isSoldOut } from "@/app/data/tour-dates";
 import { adventures } from "@/app/data/adventures";
 import { adventuresEN } from "@/app/data/adventures-en";
+import { tourPath } from "@/lib/slugMap";
 
 export type CalKind = "weekend" | "day" | "multi";
 
@@ -76,9 +77,18 @@ export function monthName(i: number, lang: "sr" | "en"): string {
 }
 
 /** Big numbers + small line, e.g. { big: "04–06.", small: "jun · pet–ned" }. */
+const DAY_NAMES = {
+  sr: ["nedjelja", "ponedjeljak", "utorak", "srijeda", "četvrtak", "petak", "subota"],
+  en: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+};
+
 export function dateBlock(start: string, end: string, lang: "sr" | "en") {
   const [, sm, sd] = parts(start);
   const [, em, ed] = parts(end);
+  if (start === end) {
+    // One-day departure: "27." + "jun · nedjelja"
+    return { big: `${pad(sd)}.`, small: `${MONTHS[lang][sm - 1]} · ${DAY_NAMES[lang][weekday(start)]}`, cross: false };
+  }
   const days = `${DAYS[lang][weekday(start)]}–${DAYS[lang][weekday(end)]}`;
   if (sm === em) {
     return { big: `${pad(sd)}–${pad(ed)}.`, small: `${MONTHS[lang][sm - 1]} · ${days}`, cross: false };
@@ -98,7 +108,5 @@ export function spotsLabel(n: number, lang: "sr" | "en"): string {
 }
 
 export function bookHref(slug: string, start: string, lang: "sr" | "en"): string {
-  return lang === "en"
-    ? `/en/tours/${slug}?termin=${start}#contact-form`
-    : `/ture/${slug}?termin=${start}#kontakt-form`;
+  return `${tourPath(slug, lang)}?termin=${start}${lang === "en" ? "#contact-form" : "#kontakt-form"}`;
 }

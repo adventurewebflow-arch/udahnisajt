@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { blogSlugPairs, landingPathPairs } from "./lib/slugMap";
+import { blogSlugPairs, landingPathPairs, tourEnSlugs } from "./lib/slugMap";
 
 type Redirect = { source: string; destination: string; permanent: boolean };
 
@@ -200,17 +200,6 @@ const manualRedirects: Redirect[] = [
         permanent: true,
       },
 
-      // EN ture bez zapisa u adventures-en.ts — privremeno na EN početnu (izbjegava 404)
-      {
-        source: "/en/tours/vikend-na-durmitoru",
-        destination: "/en",
-        permanent: true,
-      },
-      {
-        source: "/en/tours/teambuilding-sutjeska",
-        destination: "/en",
-        permanent: true,
-      },
       {
         source: "/en/sutjeska",
         destination: "/en/sutjeska-national-park",
@@ -300,6 +289,9 @@ const manualRedirects: Redirect[] = [
  * Landing pairs:
  *   /<en-slug>          -> <sr-path>
  *   /en/<sr-slug>       -> <en-path>
+ * Tours with an EN slug:
+ *   /en/tours/<sr-slug> -> /en/tours/<en-slug>   (the old EN URL)
+ *   /ture/<en-slug>     -> /ture/<sr-slug>
  */
 function languageSlugRedirects(): Redirect[] {
   const out: Redirect[] = [];
@@ -314,6 +306,11 @@ function languageSlugRedirects(): Redirect[] {
     const enSlug = en.replace(/^\/en\//, "");
     out.push({ source: `/${enSlug}`, destination: sr, permanent: true });
     out.push({ source: `/en/${srSlug}`, destination: en, permanent: true });
+  }
+
+  for (const [sr, en] of Object.entries(tourEnSlugs)) {
+    out.push({ source: `/en/tours/${sr}`, destination: `/en/tours/${en}`, permanent: true });
+    out.push({ source: `/ture/${en}`, destination: `/ture/${sr}`, permanent: true });
   }
 
   return out;

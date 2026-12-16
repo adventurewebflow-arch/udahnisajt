@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Adventure } from "../data/adventures";
 import { getBookableTourDates } from "../data/tour-dates";
+import { tourPath } from "@/lib/slugMap";
 
 interface AdventureCardProps {
   adventure: Adventure;
@@ -69,7 +70,7 @@ export default function AdventureCard({ adventure, linkPrefix = "/ture" }: Adven
         : "";
 
   return (
-    <Link href={`${linkPrefix}/${adventure.slug}`}>
+    <Link href={linkPrefix === "/en/tours" ? tourPath(adventure.slug, "en") : `${linkPrefix}/${adventure.slug}`}>
       <div className="group rounded-2xl border border-white/10 bg-white/5 shadow-lg backdrop-blur-sm overflow-hidden hover:scale-[1.02] hover:shadow-xl hover:border-emerald-500/30 transition-all duration-300 cursor-pointer h-full flex flex-col">
         {/* Image Section */}
         <div className="relative h-64 w-full overflow-hidden bg-slate-900">

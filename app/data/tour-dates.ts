@@ -3,7 +3,7 @@
  *
  * Keyed by tour slug, which SR (/ture/<slug>) and EN (/en/tours/<slug>) share,
  * so a departure can never drift between the two languages. Tours that run only
- * on request (private groups, multi-day programmes, day trips) have no entry.
+ * on request (private groups, multi-day programmes, most day trips) have no entry.
  *
  * Dates are stored as ISO ranges and formatted on render, which means the site
  * has exactly one date format and past departures disappear on their own.
@@ -37,6 +37,18 @@ export const tourDates: Record<string, TourDate[]> = {
     { start: "2027-08-20", end: "2027-08-22", spotsLeft: 15 },
     { start: "2027-08-27", end: "2027-08-29", spotsLeft: 15 },
     { start: "2027-09-03", end: "2027-09-05", spotsLeft: 15 },
+  ],
+  // Nedjeljni izlet iz Sarajeva. Ide od 5 prijavljenih do petka prije polaska.
+  "trnovacko-jezero-iz-sarajeva": [
+    { start: "2027-06-27", end: "2027-06-27", spotsLeft: 15 },
+    { start: "2027-07-04", end: "2027-07-04", spotsLeft: 15 },
+    { start: "2027-07-11", end: "2027-07-11", spotsLeft: 15 },
+    { start: "2027-07-18", end: "2027-07-18", spotsLeft: 15 },
+    { start: "2027-07-25", end: "2027-07-25", spotsLeft: 15 },
+    { start: "2027-08-01", end: "2027-08-01", spotsLeft: 15 },
+    { start: "2027-08-08", end: "2027-08-08", spotsLeft: 15 },
+    { start: "2027-08-15", end: "2027-08-15", spotsLeft: 15 },
+    { start: "2027-08-22", end: "2027-08-22", spotsLeft: 15 },
   ],
   "kampovanje-zelengora-bregoč-jeep-safari": [
     { start: "2026-09-11", end: "2026-09-13" },

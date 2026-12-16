@@ -4,7 +4,7 @@ import { adventuresEN } from "./data/adventures-en";
 import { blogPosts } from "./data/blog";
 import { blogPostsEN } from "./data/blog-en";
 import { partnerExperiences } from "@/lib/partnerExperiences";
-import { getBlogPairBySrSlug, getBlogPairByEnSlug } from "@/lib/slugMap";
+import { getBlogPairBySrSlug, getBlogPairByEnSlug, tourPath } from "@/lib/slugMap";
 
 const BASE = "https://www.udahniavanturu.com";
 const u = (path: string) => encodeURI(`${BASE}${path}`);
@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const tours: Entry[] = adventures.flatMap((a) =>
     enSlugs.has(a.slug)
-      ? pair(`/ture/${a.slug}`, `/en/tours/${a.slug}`, 0.8)
+      ? pair(tourPath(a.slug, "sr"), tourPath(a.slug, "en"), 0.8)
       : [{ url: u(`/ture/${a.slug}`), priority: 0.8 }]
   );
 

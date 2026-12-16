@@ -15,7 +15,7 @@ export const GUIDE_TOURS: GuideTours[] = [
     sr: "trnovacko-jezero-vodic",
     en: "trnovacko-lake-guide",
     main: "trnovacko-jezero",
-    more: ["maglic-trnovacko-jezero", "kampovanje-trnovacko-jezero-maglic"],
+    more: ["trnovacko-jezero-iz-sarajeva", "maglic-trnovacko-jezero", "kampovanje-trnovacko-jezero-maglic"],
   },
   {
     sr: "uspon-na-maglic-savjeti",
@@ -34,6 +34,12 @@ export const GUIDE_TOURS: GuideTours[] = [
     en: "skakavac-waterfall-guide",
     main: "prasuma-perucica-vodopad-skakavac",
     more: ["hrcavka-perucica-kanjoning-prasuma-skakavac"],
+  },
+  {
+    sr: "izlet-iz-sarajeva-sutjeska-maglic",
+    en: "day-trip-sarajevo-maglic-sutjeska",
+    main: "trnovacko-jezero-iz-sarajeva",
+    more: ["maglic-trnovacko-jezero", "prasuma-perucica-vodopad-skakavac"],
   },
   {
     sr: "zelengora-vodic-planina-bih",
