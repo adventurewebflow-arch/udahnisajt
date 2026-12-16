@@ -582,6 +582,7 @@ Accommodation is also your choice — a bungalow with shared bathroom or a tent 
       "Safety briefing and support during activities"
     ],
     excludes: [
+      "Perućica entry fee, €35 per person (paid at the entrance, also covers Sutjeska NP entry)",
       "Drinks",
       "Personal equipment",
       "Costs outside the programme"

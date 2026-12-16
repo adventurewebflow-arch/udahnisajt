@@ -620,6 +620,7 @@ Smještaj biraš ti — bungalov sa zajedničkim kupatilom ili šator (oprema ob
       "Sigurnosni brifing i podrška tokom aktivnosti"
     ],
     excludes: [
+      "Taksa za ulazak u Perućicu 35€ po osobi (plaća se na ulazu, pokriva i ulaz u NP Sutjeska)",
       "Piće",
       "Lična oprema",
       "Troškovi van programa"
