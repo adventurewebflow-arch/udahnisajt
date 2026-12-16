@@ -20,6 +20,119 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "14",
+    title: "Planinarenje u BiH: najbolje jednodnevne ture u NP Sutjeska",
+    slug: "planinarenje-bih-najbolji-usponi-sutjeska",
+    excerpt:
+      "Ako u Bosni i Hercegovini planinariš samo na jednom mjestu, neka to bude NP Sutjeska. Najviši vrh BiH, prašuma, glacijalna jezera i planinske livade, sve na sat vožnje od Foče. Evo četiri ture na koje bismo poslali prijatelja i kako da izabereš pravu.",
+    metadataTitle: "Planinarenje u BiH: najbolje jednodnevne ture u NP Sutjeska",
+    metadataDescription:
+      "Najbolje jednodnevne planinarske ture u BiH: Maglić, Trnovačko jezero, prašuma Perućica i Zelengora. Težina, trajanje, sezona i kako doći iz Sarajeva.",
+    content: `
+      <p>Bosna i Hercegovina je jedna od najmirnijih planinskih zemalja u Evropi. Možeš hodati cijeli dan i sresti samo čobanina, par konja i nikog više. Ako imaš vremena za samo jedno planinarsko područje, neka to bude Nacionalni park Sutjeska, na jugoistoku zemlje, na granici sa Crnom Gorom. To je najstariji nacionalni park u BiH, a u njemu su najviši vrh, jedna od posljednjih prašuma u Evropi i planina puna glacijalnih jezera, sve na sat vožnje od Foče.</p>
+
+      <p>Mi smo mala ekipa licenciranih vodiča iz Foče i ove staze hodamo svake sezone. Ovo su četiri ture na koje bismo poslali prijatelja.</p>
+
+      <h2>Četiri najbolje jednodnevne ture u Sutjesci</h2>
+
+      <h3>1. Trnovačko jezero: laki klasik</h3>
+
+      <p>Glacijalno jezero u obliku srca na 1.517 metara, ispod Maglića, tačno na granici sa Crnom Gorom. Sa Prijevora je oko 5 km i sat i po do dva sata hoda, stazom koju može preći svako u normalnoj kondiciji. Prolaziš pored katuna gdje ljudi i danas ljetuju sa ovcama, a na jezeru je mala planinska kafana gdje se pivo hladi u buretu izvorske vode. U julu i avgustu može se kupati.</p>
+
+      <p><strong>Težina:</strong> laka do srednja. <strong>Za koga:</strong> za one koji prvi put idu na planinu, porodice sa starijom djecom i sve koji žele lijep dan bez vrha. Pročitaj cijeli <a href="/vodici/trnovacko-jezero-vodic" class="text-emerald-400 hover:text-emerald-300 underline">vodič za Trnovačko jezero</a>.</p>
+
+      <h3>2. Maglić: najviši vrh Bosne i Hercegovine</h3>
+
+      <p>Sa 2.386 metara Maglić je krov zemlje. Klasična jednodnevna tura je kružna: sa Prijevora do vrha oko 2,5 sata, spust do Trnovačkog jezera još 2,5 sata i povratak na Prijevor 2 sata. To je 8 do 9 sati hoda, sa strmim i kamenitim dionicama pred vrhom. Sa vrha se vide Durmitor, Zelengora, Volujak, Bioč i jezero duboko ispod.</p>
+
+      <p><strong>Težina:</strong> zahtjevna. <strong>Za koga:</strong> za spremne planinare koji žele vrh. Ako nisi siguran, kampuj na jezeru i penji se drugi dan. Pročitaj cijeli <a href="/vodici/uspon-na-maglic-savjeti" class="text-emerald-400 hover:text-emerald-300 underline">vodič za uspon na Maglić</a>.</p>
+
+      <h3>3. Prašuma Perućica i vodopad Skakavac</h3>
+
+      <p>Perućica je strogi prirodni rezervat u kojem se nikad nije sjeklo. Bukve, jele i smrče starije od 300 godina stoje visoke do 60 metara, a pala stabla leže obrasla mahovinom tamo gdje su pala. Od Dragoš sedla je oko dva sata hoda kroz srce prašume do Skakavca, vodopada od 75 metara, i dva sata nazad. Ulazi se samo uz licenciranog vodiča, a taksa je 35 € po osobi.</p>
+
+      <p><strong>Težina:</strong> srednja, sa strmim i klizavim spustom prema vodopadu. <strong>Za koga:</strong> za sve koji žele vidjeti nešto čega nema nigdje drugo u Evropi. Pročitaj cijeli <a href="/vodici/prasuma-perucica-sta-treba-znati" class="text-emerald-400 hover:text-emerald-300 underline">vodič za Perućicu</a>.</p>
+
+      <h3>4. Zelengora: jezera i vidikovci</h3>
+
+      <p>Zelengora je zelena planina parka, sa devet glacijalnih jezera, širokim livadama i vidikovcima nad kanjonom Sutjeske. Do jezera se stiže terenskim vozilom, a između njih se pješači, pa nema velikih uspona. Sa vidikovca Borić gledaš pravo u kanjon, a Maglić ti je pred čelom. U avgustu uz staze rastu divlje borovnice, a divokoze se viđaju često.</p>
+
+      <p><strong>Težina:</strong> laka. <strong>Za koga:</strong> za porodice, starije planinare i fotografe. Ako želiš vrh, dodaj Bregoč, najviši vrh Zelengore. Pročitaj cijeli <a href="/vodici/zelengora-vodic-planina-bih" class="text-emerald-400 hover:text-emerald-300 underline">vodič za Zelengoru</a>.</p>
+
+      <h2>Koju turu izabrati?</h2>
+
+      <table>
+        <thead>
+          <tr><th>Tura</th><th>Hod</th><th>Težina</th><th>Glavni doživljaj</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Trnovačko jezero</td><td>3–4 h u oba smjera</td><td>Laka do srednja</td><td>Jezero u obliku srca, kupanje</td></tr>
+          <tr><td>Maglić, kružna</td><td>8–9 h</td><td>Zahtjevna</td><td>Najviši vrh BiH</td></tr>
+          <tr><td>Perućica i Skakavac</td><td>Oko 4 h u oba smjera</td><td>Srednja</td><td>Prašuma, vodopad od 75 m</td></tr>
+          <tr><td>Zelengora, jezera</td><td>Kratke šetnje</td><td>Laka</td><td>Glacijalna jezera, pogled na kanjon</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Kada ići na planinarenje u BiH</h2>
+
+      <p>Planinarska sezona u Sutjesci traje od juna do oktobra. U junu se na Magliću topi zadnji snijeg i sve je zeleno. Jul i avgust su najtopliji i najbolji za kupanje u jezerima, ali popodnevno nevrijeme na visokim vrhovima zna doći brzo. Septembar nam je najdraži: stabilno vrijeme, manje ljudi i zlatne padine. Zimsko planinarenje je samo za iskusne, sa punom zimskom opremom.</p>
+
+      <h2>Kako doći</h2>
+
+      <p>Foča je polazna tačka za sve četiri ture. Od Sarajeva je udaljena sat i po do dva sata vožnje, a od crnogorske granice oko sat. Od Foče su Tjentište i ulaz u park na 25 minuta. Polazne tačke na Prijevoru, Dragoš sedlu i Zelengori su na planinskim makadamima, zato grupe vozimo terenskim vozilima.</p>
+
+      <p>Ako si u Sarajevu i nemaš auto, u julu i avgustu imamo <a href="/ture/trnovacko-jezero-iz-sarajeva" class="text-emerald-400 hover:text-emerald-300 underline">nedjeljni izlet iz Sarajeva na Trnovačko jezero</a>, sa prevozom i vodičem.</p>
+
+      <h2>Treba li ti vodič?</h2>
+
+      <p>Za Perućicu da, jer se u rezervat ulazi samo uz licenciranog vodiča. Za ostale ture nije obavezan, ali ima dobrih razloga da ga povedeš. Na većem dijelu planine nema mreže, magla se spusti za par minuta, a staze nisu svuda označene. Na Magliću su ljudi stradali. Lokalni vodič zna i čobane, i izvore, i kafanu na jezeru, a to je pola doživljaja.</p>
+
+      <p>Još nešto o planinarenju bilo gdje u BiH: u nekim dijelovima zemlje i dalje ima neočišćenih mina iz devedesetih. Drži se označenih staza, ne skraćuj put kroz napuštene njive i ruševine i pitaj lokalce prije nego skreneš sa staze. Staze iz ovog vodiča hodamo svake sezone.</p>
+
+      <h2>Šta ponijeti</h2>
+
+      <p>Planinarske cipele sa dobrim đonom, ne patike. Slojevitu odjeću, vjetrovku i u avgustu i nešto toplo za vrh. Najmanje litar i po vode za jezero i 2 do 3 litre za Maglić, plus hranu za cijeli dan. Kremu za sunce i kapu. Gotovinu za takse parka i kafanu, i ličnu kartu ili pasoš, jer je Trnovačko jezero na crnogorskoj strani granice.</p>
+
+      <h2>Želiš više od jednog dana?</h2>
+
+      <p>Najbolji način da doživiš Sutjesku je da ostaneš na planini. Na našem <a href="/ture/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">trodnevnom kampovanju na Trnovačkom jezeru</a> spavaš u Crnoj Gori, na Maglić se penješ odmoran i doručkuješ na katunu. Svi grupni polasci za 2027. su u <a href="/kalendar-2027" class="text-emerald-400 hover:text-emerald-300 underline">kalendaru sezone</a>.</p>
+    `,
+    faqs: [
+      {
+        q: "Da li je BiH dobra za planinarenje?",
+        a: "Jeste. Ima visoke krečnjačke planine, glacijalna jezera i prašumu, a mnogo manje planinara nego Alpi. NP Sutjeska je najbolje mjesto za početak.",
+      },
+      {
+        q: "Koji je najviši vrh Bosne i Hercegovine?",
+        a: "Maglić, 2.386 metara, u NP Sutjeska na granici sa Crnom Gorom.",
+      },
+      {
+        q: "Koja je najlakša tura u Sutjesci?",
+        a: "Jezera Zelengore i staza do Trnovačkog jezera. Obje može preći svako u normalnoj kondiciji.",
+      },
+      {
+        q: "Mogu li na planinarenje u jednom danu iz Sarajeva?",
+        a: "Možeš. Foča je sat i po do dva od Sarajeva, a u julu i avgustu imamo nedjeljni izlet iz Sarajeva na Trnovačko jezero sa prevozom.",
+      },
+      {
+        q: "Da li je bezbjedno planinariti u BiH?",
+        a: "Na poznatim stazama sa lokalnim vodičem, jeste. U nekim dijelovima još ima mina iz devedesetih, zato se drži označenih staza i pitaj lokalce prije nego skreneš.",
+      },
+      {
+        q: "Kada je najbolje vrijeme za planinarenje u BiH?",
+        a: "Od juna do oktobra. Septembar obično ima najstabilnije vrijeme i najmanje ljudi.",
+      },
+    ],
+    author: "Petar Kostić",
+    date: "2026-12-16",
+    image: "/images/sezona2026/planinarka-greben-maglic-pogled.webp",
+    imageAlt: "Planinarka na grebenu Maglića, pogled na NP Sutjeska",
+    coverImage: "/images/sezona2026/planinarka-greben-maglic-pogled.webp",
+    coverAlt: "Planinarka na grebenu Maglića, pogled na NP Sutjeska",
+    ogImage: "/images/og/og-sutjeska-np.jpg",
+    tags: ["BiH", "planinarenje", "NP Sutjeska", "Maglić"],
+  },
+  {
     id: "13",
     slug: "vranovina-kanjon-tare",
     title: "Vranovina: selo na ivici kanjona Tare, najdubljeg kanjona Evrope",

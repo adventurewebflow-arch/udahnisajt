@@ -46,6 +46,7 @@ export const blogSlugPairs: SlugPair[] = [
   { sr: "zelengora-vodic-planina-bih", en: "zelengora-mountain-complete-guide" }, // id 11
   { sr: "perucica-zelengora-rafting-tara-iskustvo", en: "tara-rafting-perucica-rainforest-bosnia" }, // id 12
   { sr: "vranovina-kanjon-tare", en: "tara-canyon-bosnia-vranovina" }, // id 13
+  { sr: "planinarenje-bih-najbolji-usponi-sutjeska", en: "hiking-in-bosnia-sutjeska-day-hikes" }, // id 14
 ];
 
 /** Localized landing pages whose SR and EN paths differ. */

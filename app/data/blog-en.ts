@@ -20,6 +20,119 @@ export interface BlogPostEN {
 
 export const blogPostsEN: BlogPostEN[] = [
   {
+    id: "14",
+    title: "Hiking in Bosnia and Herzegovina: The Best Day Hikes in Sutjeska",
+    slug: "hiking-in-bosnia-sutjeska-day-hikes",
+    excerpt:
+      "If you want one place to hike in Bosnia and Herzegovina, make it Sutjeska National Park. The country's highest peak, a primeval forest, glacial lakes and mountain meadows, all within an hour of Foča. Here are the four day hikes we would send a friend on, and how to pick the right one.",
+    metadataTitle: "Hiking in Bosnia and Herzegovina: The Best Day Hikes in Sutjeska",
+    metadataDescription:
+      "The best day hikes in Bosnia and Herzegovina: Maglić, Trnovačko Lake, the Perućica rainforest and Zelengora. Difficulty, time, season and how to get there from Sarajevo.",
+    content: `
+      <p>Bosnia and Herzegovina is one of the least crowded mountain countries in Europe. You can walk all day and meet a shepherd, a few horses and nobody else. If you have time for only one hiking area, make it Sutjeska National Park in the south-east, on the border with Montenegro. It is the oldest national park in the country, and it holds the highest peak, one of the last primeval forests in Europe and a mountain full of glacial lakes, all within an hour of Foča.</p>
+
+      <p>We are a small team of licensed guides from Foča and we walk these trails every season. These are the four day hikes we would send a friend on.</p>
+
+      <h2>The four best day hikes in Sutjeska</h2>
+
+      <h3>1. Trnovačko Lake: the easy classic</h3>
+
+      <p>A heart-shaped glacial lake at 1,517 metres beneath Maglić, right on the border with Montenegro. From Prijevor it is about 5 km and 1.5 to 2 hours on foot, on a trail that anyone with normal fitness can walk. You pass shepherd huts where people still spend the summer with their sheep, and at the lake there is a small mountain café where the beer chills in a barrel of spring water. In July and August you can swim.</p>
+
+      <p><strong>Difficulty:</strong> easy to moderate. <strong>Best for:</strong> first-timers, families with older kids, anyone who wants a beautiful day without a summit. Read the full <a href="/en/blog/trnovacko-lake-guide" class="text-emerald-400 hover:text-emerald-300 underline">Trnovačko Lake guide</a>.</p>
+
+      <h3>2. Maglić: the highest mountain in Bosnia and Herzegovina</h3>
+
+      <p>At 2,386 metres, Maglić is the roof of the country. The classic day hike is a loop: from Prijevor to the summit in around 2.5 hours, down to Trnovačko Lake in another 2.5 hours, and back to Prijevor in 2 hours. That is 8 to 9 hours of walking with steep and rocky sections near the top. From the summit you see Durmitor, Zelengora, Volujak, Bioč and the lake far below.</p>
+
+      <p><strong>Difficulty:</strong> demanding. <strong>Best for:</strong> fit hikers who want the summit. If you are not sure, camp at the lake and climb on the second day. Read the full <a href="/en/blog/maglic-hike-guide" class="text-emerald-400 hover:text-emerald-300 underline">Maglić hike guide</a>.</p>
+
+      <h3>3. Perućica rainforest and Skakavac waterfall</h3>
+
+      <p>Perućica is a strict nature reserve that has never been logged. Beeches, firs and spruces more than 300 years old stand up to 60 metres tall, and fallen giants lie covered in moss where they dropped. From Dragoš Sedlo it is about two hours on foot through the heart of the forest to Skakavac, a 75-metre waterfall, and two hours back. You can enter only with a licensed guide, and the entry fee is €35 per person.</p>
+
+      <p><strong>Difficulty:</strong> moderate, with a steep and slippery descent towards the waterfall. <strong>Best for:</strong> anyone who wants something you cannot see anywhere else in Europe. Read the full <a href="/en/blog/perucica-rainforest-guide" class="text-emerald-400 hover:text-emerald-300 underline">Perućica rainforest guide</a>.</p>
+
+      <h3>4. Zelengora: lakes and viewpoints</h3>
+
+      <p>Zelengora is the green mountain of the park, with nine glacial lakes, wide meadows and viewpoints over the Sutjeska canyon. You reach the lakes by off-road vehicle and walk between them, so there are no big climbs. From the Borić viewpoint you look straight down into the canyon with Maglić in front of you. In August wild blueberries grow along the trails, and chamois are a common sight.</p>
+
+      <p><strong>Difficulty:</strong> easy. <strong>Best for:</strong> families, older hikers and photographers. For a summit, add Bregoč, the highest peak of Zelengora. Read the full <a href="/en/blog/zelengora-mountain-complete-guide" class="text-emerald-400 hover:text-emerald-300 underline">Zelengora guide</a>.</p>
+
+      <h2>Which hike should you choose?</h2>
+
+      <table>
+        <thead>
+          <tr><th>Hike</th><th>Walking time</th><th>Difficulty</th><th>Highlight</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Trnovačko Lake</td><td>3–4 h return</td><td>Easy to moderate</td><td>Heart-shaped lake, swimming</td></tr>
+          <tr><td>Maglić loop</td><td>8–9 h</td><td>Demanding</td><td>Highest peak in Bosnia</td></tr>
+          <tr><td>Perućica and Skakavac</td><td>About 4 h return</td><td>Moderate</td><td>Primeval forest, 75 m waterfall</td></tr>
+          <tr><td>Zelengora lakes</td><td>Short walks</td><td>Easy</td><td>Glacial lakes, canyon views</td></tr>
+        </tbody>
+      </table>
+
+      <h2>When to go hiking in Bosnia</h2>
+
+      <p>The hiking season in Sutjeska runs from June to October. In June the last snow is melting on Maglić and everything is green. July and August are the warmest and best for swimming in the lakes, but afternoon storms can come quickly on the high peaks. September is our favourite month: stable weather, fewer people and golden slopes. Winter hiking is only for experienced mountaineers with full winter gear.</p>
+
+      <h2>How to get there</h2>
+
+      <p>Foča is the base for all four hikes. It is about 1.5 to 2 hours by car from Sarajevo and about an hour from the Montenegrin border. From Foča, Tjentište and the park entrance are 25 minutes away. The trailheads at Prijevor, Dragoš Sedlo and on Zelengora are on gravel mountain roads, which is why we drive our groups in off-road vehicles.</p>
+
+      <p>If you are staying in Sarajevo and do not have a car, we run a <a href="/en/tours/trnovacko-lake-day-trip-from-sarajevo" class="text-emerald-400 hover:text-emerald-300 underline">Sunday day trip from Sarajevo to Trnovačko Lake</a> in July and August, with transport and a guide included.</p>
+
+      <h2>Do you need a guide?</h2>
+
+      <p>For Perućica, yes: the reserve can only be entered with a licensed guide. For the other hikes it is not required, but there are good reasons to take one. There is no mobile signal on most of the mountain, fog can come down in minutes, and the trails are not marked everywhere. On Maglić people have lost their lives. A local guide also knows the shepherds, the springs and the café at the lake, which is half the experience.</p>
+
+      <p>One more thing about hiking anywhere in Bosnia and Herzegovina: some areas of the country still have uncleared landmines from the 1990s. Stay on marked trails, never take shortcuts through abandoned fields or ruined houses, and ask locals before you go off-trail. The trails in this guide are ones we walk every season.</p>
+
+      <h2>What to bring</h2>
+
+      <p>Hiking boots with good grip, not trainers. Layers, a windproof jacket even in August, and a warm layer for the summit. At least 1.5 litres of water for the lake and 2 to 3 litres for Maglić, plus food for the day. Sun cream and a hat. Cash for park fees and the café, and your ID or passport, because Trnovačko Lake is on the Montenegrin side of the border.</p>
+
+      <h2>Want more than a day?</h2>
+
+      <p>The finest way to see Sutjeska is to stay on the mountain. On our <a href="/en/tours/kampovanje-trnovacko-jezero-maglic" class="text-emerald-400 hover:text-emerald-300 underline">three-day camping trip at Trnovačko Lake</a> you sleep in Montenegro, climb Maglić rested and have breakfast at a shepherd's hut. All group departures for 2027 are in our <a href="/en/calendar-2027" class="text-emerald-400 hover:text-emerald-300 underline">season calendar</a>.</p>
+    `,
+    faqs: [
+      {
+        q: "Is Bosnia and Herzegovina good for hiking?",
+        a: "Yes. It has high limestone mountains, glacial lakes and primeval forest, and far fewer hikers than the Alps. Sutjeska National Park is the best place to start.",
+      },
+      {
+        q: "What is the highest mountain in Bosnia and Herzegovina?",
+        a: "Maglić, at 2,386 metres, in Sutjeska National Park on the border with Montenegro.",
+      },
+      {
+        q: "What is the easiest hike in Sutjeska?",
+        a: "The Zelengora lakes and the trail to Trnovačko Lake. Both are suitable for anyone with normal fitness.",
+      },
+      {
+        q: "Can I do a hiking day trip from Sarajevo?",
+        a: "Yes. Foča is 1.5 to 2 hours from Sarajevo, and in July and August we run a Sunday day trip from Sarajevo to Trnovačko Lake with transport included.",
+      },
+      {
+        q: "Is it safe to hike in Bosnia?",
+        a: "On well-known trails with a local guide, yes. Some areas still have landmines from the 1990s, so stay on marked trails and ask locals before going off-trail.",
+      },
+      {
+        q: "When is the best time to hike in Bosnia?",
+        a: "June to October. September usually has the most stable weather and the fewest people.",
+      },
+    ],
+    author: "Petar & Nevena",
+    date: "2026-12-16",
+    image: "/images/sezona2026/planinarka-greben-maglic-pogled.webp",
+    imageAlt: "Hiker on a ridge of Maglić looking out over Sutjeska National Park",
+    coverImage: "/images/sezona2026/planinarka-greben-maglic-pogled.webp",
+    coverAlt: "Hiker on a ridge of Maglić looking out over Sutjeska National Park",
+    ogImage: "/images/og/og-sutjeska-np.jpg",
+    tags: ["Bosnia and Herzegovina", "hiking", "Sutjeska NP", "Maglić"],
+  },
+  {
     id: "1",
     title: "Trnovačko Lake Hike: Route, Maglić Views & Tips (2027)",
     slug: "trnovacko-lake-guide",

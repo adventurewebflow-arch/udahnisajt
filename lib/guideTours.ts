@@ -47,6 +47,17 @@ export const GUIDE_TOURS: GuideTours[] = [
     main: "zelengora-jezera-vidikovci",
     more: ["zelengora-uspon-bregoč", "jeep-safari-zelengora", "kampovanje-zelengora-bregoč-jeep-safari"],
   },
+  {
+    sr: "planinarenje-bih-najbolji-usponi-sutjeska",
+    en: "hiking-in-bosnia-sutjeska-day-hikes",
+    main: "trnovacko-jezero",
+    more: [
+      "maglic-trnovacko-jezero",
+      "prasuma-perucica-vodopad-skakavac",
+      "zelengora-jezera-vidikovci",
+      "trnovacko-jezero-iz-sarajeva",
+    ],
+  },
 ];
 
 export function getGuideTours(slug: string, lang: "sr" | "en"): GuideTours | undefined {
